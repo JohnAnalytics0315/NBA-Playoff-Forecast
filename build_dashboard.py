@@ -439,7 +439,7 @@ def build_model():
     d = SM / "definition"
     write(SM / ".platform", platform("SemanticModel"))
     write(SM / "definition.pbism", {"version": "4.0", "settings": {}})
-    write(d / "database.tmdl", "database\n\tcompatibilityLevel: 1601\n")
+    write(d / "database.tmdl", "database\n\tcompatibilityLevel: 1606\n")
     order = json.dumps(["DataSource", "LoadTable", *TABLES, MEASURE_TABLE])
     write(d / "model.tmdl", "model Model\n\tculture: en-US\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n\tdiscourageImplicitMeasures\n"
           "\tsourceQueryCulture: en-US\n\tdataAccessOptions\n\t\tlegacyRedirects\n\t\treturnErrorValuesAsNull\n\n"
@@ -634,7 +634,7 @@ def navigation():
 
 
 def header(title, subtitle):
-    return [text((86, 15, 280, 32), [(title, 16, INK, True)]), card(90, 55, 280, subtitle, 9, MUTED, bold=False), navigation()]
+    return [text((102, 15, 268, 32), [(title, 16, INK, True)]), card(106, 55, 264, subtitle, 9, MUTED, bold=False), navigation()]      # the NBA logo is part of the background
 
 
 def season_chip():
@@ -812,11 +812,11 @@ POPUP = "popup"
 
 def page_popup():
     """Shown when pointing at a team in the standings on the first page."""
-    v = [card(14, 24, 292, "Hovered title", 14), card(14, 50, 292, "Hovered subtitle", 9, MUTED, bold=False)]
+    v = [card(14, 24, 292, "Hovered title", 14, h=34), card(14, 53, 292, "Hovered subtitle", 9, MUTED, bold=False, h=24)]      # heights keep the cards from overlapping
     for i, (label, measure) in enumerate((("Projected wins (likely range)", "Hovered wins"), ("Top 6, no play-in needed", "Hovered top 6"),
                                           ("Goes through the play-in", "Hovered play-in"), ("If missing players were back", "Hovered if back"))):
-        v += [text((11, 69 + 25 * i, 200, 24), [(label, 9, MUTED, False)]), card(206, 80 + 25 * i, 100, measure, 10, align="right")]
-    return v + [card(14, 192, 292, "Hovered missing", 9, "#FFD2B8", bold=False, wrap=True, h=40)], {}
+        v += [text((11, 69 + 25 * i, 194, 24), [(label, 9, MUTED, False)]), card(206, 80 + 25 * i, 100, measure, 10, align="right", h=24)]
+    return v + [card(14, 195, 292, "Hovered missing", 9, "#FFD2B8", bold=False, wrap=True, h=40)], {}
 
 
 PAGES = [("playoffs", "Playoff picture", "bg_playoff_picture.jpg", page_playoff_picture), ("eda", "Season in context", "bg_eda.jpg", page_eda),
@@ -863,7 +863,7 @@ def build_report():
             "$schema": rs + "definition/page/2.0.0/schema.json", "name": pid, "displayName": title, "displayOption": "ActualSize" if popup else "FitToPage",
             "height": 220 if popup else 900, "width": 320 if popup else 1600, **({"type": "Tooltip", "visibility": "HiddenInViewMode"} if popup else {}),
             "visualInteractions": [{"source": name[s], "target": name[t], "type": "NoFilter"} for s, ts in apart.items() for t in ts],
-            "objects": {"background": [{"properties": {"color": fill("#1B2230"), "transparency": num(0)}}]} if popup else {"background": [{"properties": {"color": fill("#060910"), "transparency": num(0), "image": {"image": {
+            "objects": {"background": [{"properties": {"color": fill(PANEL), "transparency": num(0)}}]} if popup else {"background": [{"properties": {"color": fill("#060910"), "transparency": num(0), "image": {"image": {
                 "name": lit(picture), "url": {"expr": {"ResourcePackageItem": {"PackageName": "RegisteredResources", "PackageType": 1, "ItemName": picture}}}, "scaling": lit("Fit")}}}}],
                 "outspace": [{"properties": {"color": fill("#060910"), "transparency": num(0)}}]}})
         cards = sorted((i for i, v in enumerate(visuals) if v["visual"]["visualType"] == "cardVisual"), key=lambda i: -visuals[i]["box"][3])

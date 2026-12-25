@@ -1,5 +1,4 @@
-**/.pbi/localSettings.json
-**/.pbi/cache.abf
+**/.pbi/
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/

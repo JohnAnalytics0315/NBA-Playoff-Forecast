@@ -77,18 +77,22 @@ seasons. So it is **not** used: `src/compare.py` keeps the evidence.
 3. **Team trend:** one team's chance by week, likely final place, strengths, and next 8 games
 4. **Model:** accuracy by stage and season, and whether the percentages come true
 
-The pictures show results up to 23 December 2026, in a slightly earlier layout.
+The pictures show results up to 23 December 2026. The live forecast moves on from there.
 
 ### Open it
-1. Download this repository (**Code → Download ZIP**) and unzip it.
-2. Open **`NBA Playoff Forecast.pbip`** in Power BI Desktop.
-3. Choose **Refresh**. If asked how to sign in to the data, choose **Anonymous**.
+You need a recent version of [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (Windows, free).
+
+1. Download this repository (**Code → Download ZIP**) and unzip all of it. The `.pbip` file needs the `.Report` and
+   `.SemanticModel` folders next to it.
+2. Open **`NBA Playoff Forecast.pbip`**. The charts are empty at first, because the data is not stored in the report.
+3. Choose **Home → Refresh**. If asked how to sign in to the data, choose **Anonymous**.
 
 The dashboard reads its tables from this repository, so a refresh always gets the latest forecast.
 To put it online, choose **Publish** in Power BI Desktop, then switch on scheduled refresh in the
 Power BI service.
 
-To read the tables from your own folder instead, run `python build_dashboard.py --local`.
+To read the tables from your own folder instead, close Power BI and run `python build_dashboard.py --local`. This writes
+your folder's path into the report, so run `python build_dashboard.py` again before sharing it.
 
 ## Daily update
 [`update-forecast.yml`](.github/workflows/update-forecast.yml) runs at about 13:17 UTC, and again at
@@ -126,10 +130,16 @@ good the model really was.
 |---|---|
 | `src/` | The pipeline. `update.py` runs `extract`, `forecast`, `eda` and `dashboard`; `backtest.py` tests the model and `compare.py` tests the alternatives |
 | `tests/` | Quick checks: no use of later results, totals that add up, a dashboard that matches its tables |
-| `outputs/` | Forecast, exploratory and test tables; `outputs/dashboard/` holds the ones Power BI reads |
+| `outputs/` | Forecast, exploratory and test tables; `outputs/dashboard/` holds the 18 that Power BI reads |
+| `models/` | The tuned model settings |
 | `notebooks/analysis.ipynb` | The full analysis with charts (made by `build_notebook.py`) |
 | `NBA Playoff Forecast.pbip` | The Power BI project, with its `.Report` and `.SemanticModel` folders |
 | `build_dashboard.py` | Writes the Power BI project. Running it replaces changes made by hand in Power BI Desktop |
+| `assets/`, `docs/` | Dashboard backgrounds, theme and logos; the pictures on this page |
+| `.github/workflows/` | The daily update |
+| `update_forecast.bat` | The same update on a Windows computer |
+
+Downloaded results are kept in `data/`, which is not in this repository; the first update creates it.
 
 ## Limits
 - Missing players come from box scores, not injury reports, so the reason and return date are unknown.
@@ -143,4 +153,4 @@ Results and box scores come from ESPN through
 [SportsDataverse](https://github.com/sportsdataverse/sportsdataverse-data). Results before 2015-16 come from
 [FiveThirtyEight](https://github.com/fivethirtyeight/data).
 
-The code is under the [MIT licence](LICENSE); the data belongs to its sources. This is an independent portfolio project. It is not affiliated with or endorsed by the NBA, and the emblem is original.
+The code is under the [MIT licence](LICENSE); the data belongs to its sources. This is an independent portfolio project. It is not affiliated with or endorsed by the NBA. The emblem above is original; the NBA logo in the dashboard is a trademark of its owner and is not covered by the licence.
