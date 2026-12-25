@@ -1,0 +1,9 @@
+order,fact,on_first_page,on_team_page
+1,Record,1,1
+2,Last 10 games,0,1
+3,Projected wins (likely range),1,1
+4,"Top 6, no play-in needed",1,1
+5,Goes through the play-in,0,1
+6,If missing players were back,1,0
+7,Change in 7 days,0,1
+8,Games left,0,1

@@ -1,0 +1,59 @@
+table 'Team strengths'
+	lineageTag: 7f880940-fef3-5743-a81f-2221c2271c38
+
+	column Team
+		dataType: string
+		lineageTag: 144d58a6-380b-5d8a-9ff2-85871c3d0b82
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Statistic
+		dataType: string
+		lineageTag: 8783a3ab-c555-51d5-926f-96f95c640b38
+		summarizeBy: none
+		sourceColumn: Statistic
+		sortByColumn: Order
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 44adcbea-e582-5b56-92c8-92c7fa60dd13
+		summarizeBy: none
+		sourceColumn: Order
+
+	column Value
+		dataType: double
+		formatString: 0.0
+		lineageTag: 2d41336a-59fe-57c1-8ab8-0f10dff9a273
+		summarizeBy: none
+		sourceColumn: Value
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: f21fe8e4-6480-5db7-90e3-96a92ce06044
+		summarizeBy: none
+		sourceColumn: Rank
+
+	column 'Rank text'
+		dataType: string
+		lineageTag: 67d4a166-1ebc-5e03-b33b-125d982e8826
+		summarizeBy: none
+		sourceColumn: Rank text
+
+	column Band
+		dataType: string
+		lineageTag: 70fcba28-c22e-590c-96d1-226c9c49bb74
+		summarizeBy: none
+		sourceColumn: Band
+
+	partition 'Team strengths' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("team_strengths.csv"),
+				    Named = Table.RenameColumns(Source, {{"team", "Team"}, {"statistic", "Statistic"}, {"order", "Order"}, {"value", "Value"}, {"rank", "Rank"}, {"rank_text", "Rank text"}, {"band", "Band"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Statistic", type text}, {"Order", Int64.Type}, {"Value", type number}, {"Rank", Int64.Type}, {"Rank text", type text}, {"Band", type text}}, "en-US")
+				in
+				    Typed

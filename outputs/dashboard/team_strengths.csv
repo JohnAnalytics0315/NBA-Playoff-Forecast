@@ -1,0 +1,241 @@
+team,statistic,order,value,rank,rank_text,band
+Bucks,Offence (points per 100),1,107.2,28,28th,Bottom 10
+Bulls,Offence (points per 100),1,111.1,17,17th,Middle
+Cavaliers,Offence (points per 100),1,113.5,8,8th,Top 10
+Celtics,Offence (points per 100),1,113.7,7,7th,Top 10
+Clippers,Offence (points per 100),1,106.6,29,29th,Bottom 10
+Grizzlies,Offence (points per 100),1,114.8,3,3rd,Top 10
+Hawks,Offence (points per 100),1,110.6,20,20th,Middle
+Heat,Offence (points per 100),1,113.7,6,6th,Top 10
+Hornets,Offence (points per 100),1,108.0,27,27th,Bottom 10
+Jazz,Offence (points per 100),1,108.1,26,26th,Bottom 10
+Kings,Offence (points per 100),1,104.8,30,30th,Bottom 10
+Knicks,Offence (points per 100),1,110.7,19,19th,Middle
+Lakers,Offence (points per 100),1,115.1,2,2nd,Top 10
+Magic,Offence (points per 100),1,111.0,18,18th,Middle
+Mavericks,Offence (points per 100),1,113.4,9,9th,Top 10
+Nets,Offence (points per 100),1,109.3,23,23rd,Bottom 10
+Nuggets,Offence (points per 100),1,113.8,5,5th,Top 10
+Pacers,Offence (points per 100),1,111.8,14,14th,Middle
+Pelicans,Offence (points per 100),1,108.1,25,25th,Bottom 10
+Pistons,Offence (points per 100),1,111.9,12,12th,Middle
+Raptors,Offence (points per 100),1,111.6,16,16th,Middle
+Rockets,Offence (points per 100),1,118.2,1,1st,Top 10
+Sixers,Offence (points per 100),1,110.5,21,21st,Bottom 10
+Spurs,Offence (points per 100),1,114.3,4,4th,Top 10
+Suns,Offence (points per 100),1,111.6,15,15th,Middle
+Thunder,Offence (points per 100),1,113.0,10,10th,Top 10
+Timberwolves,Offence (points per 100),1,112.8,11,11th,Middle
+Trail Blazers,Offence (points per 100),1,110.1,22,22nd,Bottom 10
+Warriors,Offence (points per 100),1,111.9,13,13th,Middle
+Wizards,Offence (points per 100),1,108.1,24,24th,Bottom 10
+Bucks,Defence (allowed per 100),2,117.7,30,30th,Bottom 10
+Bulls,Defence (allowed per 100),2,113.9,24,24th,Bottom 10
+Cavaliers,Defence (allowed per 100),2,115.0,28,28th,Bottom 10
+Celtics,Defence (allowed per 100),2,104.6,2,2nd,Top 10
+Clippers,Defence (allowed per 100),2,114.0,25,25th,Bottom 10
+Grizzlies,Defence (allowed per 100),2,108.1,6,6th,Top 10
+Hawks,Defence (allowed per 100),2,107.9,5,5th,Top 10
+Heat,Defence (allowed per 100),2,112.0,16,16th,Middle
+Hornets,Defence (allowed per 100),2,112.0,15,15th,Middle
+Jazz,Defence (allowed per 100),2,113.9,23,23rd,Bottom 10
+Kings,Defence (allowed per 100),2,116.5,29,29th,Bottom 10
+Knicks,Defence (allowed per 100),2,108.8,7,7th,Top 10
+Lakers,Defence (allowed per 100),2,110.4,10,10th,Top 10
+Magic,Defence (allowed per 100),2,110.6,11,11th,Middle
+Mavericks,Defence (allowed per 100),2,110.9,14,14th,Middle
+Nets,Defence (allowed per 100),2,113.6,22,22nd,Bottom 10
+Nuggets,Defence (allowed per 100),2,112.5,18,18th,Middle
+Pacers,Defence (allowed per 100),2,110.8,13,13th,Middle
+Pelicans,Defence (allowed per 100),2,114.2,26,26th,Bottom 10
+Pistons,Defence (allowed per 100),2,109.0,8,8th,Top 10
+Raptors,Defence (allowed per 100),2,112.7,20,20th,Middle
+Rockets,Defence (allowed per 100),2,109.0,9,9th,Top 10
+Sixers,Defence (allowed per 100),2,112.6,19,19th,Middle
+Spurs,Defence (allowed per 100),2,104.5,1,1st,Top 10
+Suns,Defence (allowed per 100),2,113.2,21,21st,Bottom 10
+Thunder,Defence (allowed per 100),2,110.6,12,12th,Middle
+Timberwolves,Defence (allowed per 100),2,105.9,3,3rd,Top 10
+Trail Blazers,Defence (allowed per 100),2,107.7,4,4th,Top 10
+Warriors,Defence (allowed per 100),2,112.3,17,17th,Middle
+Wizards,Defence (allowed per 100),2,114.3,27,27th,Bottom 10
+Bucks,Shooting (eFG%),3,52.4,25,25th,Bottom 10
+Bulls,Shooting (eFG%),3,54.5,10,10th,Top 10
+Cavaliers,Shooting (eFG%),3,55.2,7,7th,Top 10
+Celtics,Shooting (eFG%),3,54.6,9,9th,Top 10
+Clippers,Shooting (eFG%),3,52.9,21,21st,Bottom 10
+Grizzlies,Shooting (eFG%),3,55.3,5,5th,Top 10
+Hawks,Shooting (eFG%),3,52.6,23,23rd,Bottom 10
+Heat,Shooting (eFG%),3,55.4,4,4th,Top 10
+Hornets,Shooting (eFG%),3,51.2,29,29th,Bottom 10
+Jazz,Shooting (eFG%),3,54.1,15,15th,Middle
+Kings,Shooting (eFG%),3,51.5,28,28th,Bottom 10
+Knicks,Shooting (eFG%),3,53.2,20,20th,Middle
+Lakers,Shooting (eFG%),3,56.1,2,2nd,Top 10
+Magic,Shooting (eFG%),3,54.2,13,13th,Middle
+Mavericks,Shooting (eFG%),3,54.4,11,11th,Middle
+Nets,Shooting (eFG%),3,53.9,17,17th,Middle
+Nuggets,Shooting (eFG%),3,55.2,6,6th,Top 10
+Pacers,Shooting (eFG%),3,54.6,8,8th,Top 10
+Pelicans,Shooting (eFG%),3,50.4,30,30th,Bottom 10
+Pistons,Shooting (eFG%),3,54.3,12,12th,Middle
+Raptors,Shooting (eFG%),3,51.8,27,27th,Bottom 10
+Rockets,Shooting (eFG%),3,56.5,1,1st,Top 10
+Sixers,Shooting (eFG%),3,52.3,26,26th,Bottom 10
+Spurs,Shooting (eFG%),3,53.2,19,19th,Middle
+Suns,Shooting (eFG%),3,54.0,16,16th,Middle
+Thunder,Shooting (eFG%),3,53.3,18,18th,Middle
+Timberwolves,Shooting (eFG%),3,55.8,3,3rd,Top 10
+Trail Blazers,Shooting (eFG%),3,52.8,22,22nd,Bottom 10
+Warriors,Shooting (eFG%),3,54.1,14,14th,Middle
+Wizards,Shooting (eFG%),3,52.5,24,24th,Bottom 10
+Bucks,Opponent shooting,4,55.4,28,28th,Bottom 10
+Bulls,Opponent shooting,4,54.3,17,17th,Middle
+Cavaliers,Opponent shooting,4,55.1,24,24th,Bottom 10
+Celtics,Opponent shooting,4,50.9,2,2nd,Top 10
+Clippers,Opponent shooting,4,55.4,27,27th,Bottom 10
+Grizzlies,Opponent shooting,4,52.0,5,5th,Top 10
+Hawks,Opponent shooting,4,53.7,11,11th,Middle
+Heat,Opponent shooting,4,55.0,23,23rd,Bottom 10
+Hornets,Opponent shooting,4,55.2,25,25th,Bottom 10
+Jazz,Opponent shooting,4,53.7,12,12th,Middle
+Kings,Opponent shooting,4,55.8,29,29th,Bottom 10
+Knicks,Opponent shooting,4,52.3,6,6th,Top 10
+Lakers,Opponent shooting,4,54.1,16,16th,Middle
+Magic,Opponent shooting,4,53.6,10,10th,Top 10
+Mavericks,Opponent shooting,4,54.0,15,15th,Middle
+Nets,Opponent shooting,4,54.8,22,22nd,Bottom 10
+Nuggets,Opponent shooting,4,54.3,17,17th,Middle
+Pacers,Opponent shooting,4,53.8,14,14th,Middle
+Pelicans,Opponent shooting,4,55.2,26,26th,Bottom 10
+Pistons,Opponent shooting,4,52.5,8,8th,Top 10
+Raptors,Opponent shooting,4,56.2,30,30th,Bottom 10
+Rockets,Opponent shooting,4,52.5,7,7th,Top 10
+Sixers,Opponent shooting,4,54.8,20,20th,Middle
+Spurs,Opponent shooting,4,50.9,3,3rd,Top 10
+Suns,Opponent shooting,4,54.4,19,19th,Middle
+Thunder,Opponent shooting,4,52.8,9,9th,Top 10
+Timberwolves,Opponent shooting,4,50.9,4,4th,Top 10
+Trail Blazers,Opponent shooting,4,50.5,1,1st,Top 10
+Warriors,Opponent shooting,4,54.8,20,20th,Middle
+Wizards,Opponent shooting,4,53.7,12,12th,Middle
+Bucks,"Offensive rebounds, %",5,27.2,17,17th,Middle
+Bulls,"Offensive rebounds, %",5,26.8,18,18th,Middle
+Cavaliers,"Offensive rebounds, %",5,26.0,21,21st,Bottom 10
+Celtics,"Offensive rebounds, %",5,30.2,4,4th,Top 10
+Clippers,"Offensive rebounds, %",5,23.3,28,28th,Bottom 10
+Grizzlies,"Offensive rebounds, %",5,30.2,5,5th,Top 10
+Hawks,"Offensive rebounds, %",5,28.6,11,11th,Middle
+Heat,"Offensive rebounds, %",5,25.4,23,23rd,Bottom 10
+Hornets,"Offensive rebounds, %",5,33.4,1,1st,Top 10
+Jazz,"Offensive rebounds, %",5,25.3,24,24th,Bottom 10
+Kings,"Offensive rebounds, %",5,25.7,22,22nd,Bottom 10
+Knicks,"Offensive rebounds, %",5,26.6,19,19th,Middle
+Lakers,"Offensive rebounds, %",5,28.8,10,10th,Top 10
+Magic,"Offensive rebounds, %",5,28.4,12,12th,Middle
+Mavericks,"Offensive rebounds, %",5,30.2,3,3rd,Top 10
+Nets,"Offensive rebounds, %",5,27.7,14,14th,Middle
+Nuggets,"Offensive rebounds, %",5,22.9,29,29th,Bottom 10
+Pacers,"Offensive rebounds, %",5,23.8,26,26th,Bottom 10
+Pelicans,"Offensive rebounds, %",5,26.0,20,20th,Middle
+Pistons,"Offensive rebounds, %",5,25.2,25,25th,Bottom 10
+Raptors,"Offensive rebounds, %",5,29.6,7,7th,Top 10
+Rockets,"Offensive rebounds, %",5,31.7,2,2nd,Top 10
+Sixers,"Offensive rebounds, %",5,22.1,30,30th,Bottom 10
+Spurs,"Offensive rebounds, %",5,27.7,15,15th,Middle
+Suns,"Offensive rebounds, %",5,27.3,16,16th,Middle
+Thunder,"Offensive rebounds, %",5,27.8,13,13th,Middle
+Timberwolves,"Offensive rebounds, %",5,29.5,8,8th,Top 10
+Trail Blazers,"Offensive rebounds, %",5,29.4,9,9th,Top 10
+Warriors,"Offensive rebounds, %",5,30.0,6,6th,Top 10
+Wizards,"Offensive rebounds, %",5,23.3,27,27th,Bottom 10
+Bucks,"Defensive rebounds, %",6,70.5,27,27th,Bottom 10
+Bulls,"Defensive rebounds, %",6,70.8,25,25th,Bottom 10
+Cavaliers,"Defensive rebounds, %",6,73.6,11,11th,Middle
+Celtics,"Defensive rebounds, %",6,72.7,14,14th,Middle
+Clippers,"Defensive rebounds, %",6,71.5,23,23rd,Bottom 10
+Grizzlies,"Defensive rebounds, %",6,73.2,12,12th,Middle
+Hawks,"Defensive rebounds, %",6,73.7,10,10th,Top 10
+Heat,"Defensive rebounds, %",6,72.6,15,15th,Middle
+Hornets,"Defensive rebounds, %",6,75.7,2,2nd,Top 10
+Jazz,"Defensive rebounds, %",6,74.2,6,6th,Top 10
+Kings,"Defensive rebounds, %",6,72.6,16,16th,Middle
+Knicks,"Defensive rebounds, %",6,75.4,4,4th,Top 10
+Lakers,"Defensive rebounds, %",6,69.8,28,28th,Bottom 10
+Magic,"Defensive rebounds, %",6,76.2,1,1st,Top 10
+Mavericks,"Defensive rebounds, %",6,70.7,26,26th,Bottom 10
+Nets,"Defensive rebounds, %",6,72.9,13,13th,Middle
+Nuggets,"Defensive rebounds, %",6,71.8,21,21st,Bottom 10
+Pacers,"Defensive rebounds, %",6,74.4,5,5th,Top 10
+Pelicans,"Defensive rebounds, %",6,71.6,22,22nd,Bottom 10
+Pistons,"Defensive rebounds, %",6,69.6,29,29th,Bottom 10
+Raptors,"Defensive rebounds, %",6,72.5,17,17th,Middle
+Rockets,"Defensive rebounds, %",6,73.9,8,8th,Top 10
+Sixers,"Defensive rebounds, %",6,72.3,18,18th,Middle
+Spurs,"Defensive rebounds, %",6,75.5,3,3rd,Top 10
+Suns,"Defensive rebounds, %",6,68.9,30,30th,Bottom 10
+Thunder,"Defensive rebounds, %",6,72.0,20,20th,Middle
+Timberwolves,"Defensive rebounds, %",6,74.1,7,7th,Top 10
+Trail Blazers,"Defensive rebounds, %",6,73.8,9,9th,Top 10
+Warriors,"Defensive rebounds, %",6,72.1,19,19th,Middle
+Wizards,"Defensive rebounds, %",6,71.5,23,23rd,Bottom 10
+Bucks,"Turnovers, %",7,15.6,20,20th,Middle
+Bulls,"Turnovers, %",7,15.4,19,19th,Middle
+Cavaliers,"Turnovers, %",7,14.2,10,10th,Top 10
+Celtics,"Turnovers, %",7,15.1,16,16th,Middle
+Clippers,"Turnovers, %",7,16.0,24,24th,Bottom 10
+Grizzlies,"Turnovers, %",7,16.2,26,26th,Bottom 10
+Hawks,"Turnovers, %",7,14.3,13,13th,Middle
+Heat,"Turnovers, %",7,14.0,7,7th,Top 10
+Hornets,"Turnovers, %",7,17.7,30,30th,Bottom 10
+Jazz,"Turnovers, %",7,16.8,28,28th,Bottom 10
+Kings,"Turnovers, %",7,16.2,25,25th,Bottom 10
+Knicks,"Turnovers, %",7,14.1,8,8th,Top 10
+Lakers,"Turnovers, %",7,15.9,22,22nd,Bottom 10
+Magic,"Turnovers, %",7,15.8,21,21st,Bottom 10
+Mavericks,"Turnovers, %",7,15.2,17,17th,Middle
+Nets,"Turnovers, %",7,17.3,29,29th,Bottom 10
+Nuggets,"Turnovers, %",7,13.4,4,4th,Top 10
+Pacers,"Turnovers, %",7,13.6,6,6th,Top 10
+Pelicans,"Turnovers, %",7,14.5,14,14th,Middle
+Pistons,"Turnovers, %",7,14.1,9,9th,Top 10
+Raptors,"Turnovers, %",7,13.6,5,5th,Top 10
+Rockets,"Turnovers, %",7,14.6,15,15th,Middle
+Sixers,"Turnovers, %",7,12.1,1,1st,Top 10
+Spurs,"Turnovers, %",7,12.9,3,3rd,Top 10
+Suns,"Turnovers, %",7,14.2,12,12th,Middle
+Thunder,"Turnovers, %",7,12.6,2,2nd,Top 10
+Timberwolves,"Turnovers, %",7,15.2,18,18th,Middle
+Trail Blazers,"Turnovers, %",7,15.9,23,23rd,Bottom 10
+Warriors,"Turnovers, %",7,16.4,27,27th,Bottom 10
+Wizards,"Turnovers, %",7,14.2,10,10th,Top 10
+Bucks,"Forced turnovers, %",8,13.3,30,30th,Bottom 10
+Bulls,"Forced turnovers, %",8,14.4,19,19th,Middle
+Cavaliers,"Forced turnovers, %",8,13.4,27,27th,Bottom 10
+Celtics,"Forced turnovers, %",8,16.5,5,5th,Top 10
+Clippers,"Forced turnovers, %",8,14.8,13,13th,Middle
+Grizzlies,"Forced turnovers, %",8,14.5,17,17th,Middle
+Hawks,"Forced turnovers, %",8,16.6,4,4th,Top 10
+Heat,"Forced turnovers, %",8,15.4,10,10th,Top 10
+Hornets,"Forced turnovers, %",8,14.0,23,23rd,Bottom 10
+Jazz,"Forced turnovers, %",8,13.3,29,29th,Bottom 10
+Kings,"Forced turnovers, %",8,13.8,25,25th,Bottom 10
+Knicks,"Forced turnovers, %",8,13.5,26,26th,Bottom 10
+Lakers,"Forced turnovers, %",8,17.0,3,3rd,Top 10
+Magic,"Forced turnovers, %",8,14.1,22,22nd,Bottom 10
+Mavericks,"Forced turnovers, %",8,16.0,6,6th,Top 10
+Nets,"Forced turnovers, %",8,14.8,15,15th,Middle
+Nuggets,"Forced turnovers, %",8,14.9,12,12th,Middle
+Pacers,"Forced turnovers, %",8,14.6,16,16th,Middle
+Pelicans,"Forced turnovers, %",8,15.4,11,11th,Middle
+Pistons,"Forced turnovers, %",8,17.2,2,2nd,Top 10
+Raptors,"Forced turnovers, %",8,17.2,1,1st,Top 10
+Rockets,"Forced turnovers, %",8,14.3,21,21st,Bottom 10
+Sixers,"Forced turnovers, %",8,14.8,14,14th,Middle
+Spurs,"Forced turnovers, %",8,14.5,18,18th,Middle
+Suns,"Forced turnovers, %",8,15.8,7,7th,Top 10
+Thunder,"Forced turnovers, %",8,14.3,20,20th,Middle
+Timberwolves,"Forced turnovers, %",8,15.6,8,8th,Top 10
+Trail Blazers,"Forced turnovers, %",8,14.0,24,24th,Bottom 10
+Warriors,"Forced turnovers, %",8,15.4,9,9th,Top 10
+Wizards,"Forced turnovers, %",8,13.4,28,28th,Bottom 10

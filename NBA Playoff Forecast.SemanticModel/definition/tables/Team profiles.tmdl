@@ -1,0 +1,58 @@
+table 'Team profiles'
+	lineageTag: 80b8d0bb-8fc1-5b67-83e3-53b1b58e6962
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d33db1e-0319-5164-a59c-9b7e4dcc2ef9
+		summarizeBy: none
+		sourceColumn: Season
+
+	column Team
+		dataType: string
+		lineageTag: 85e3d6dc-d253-5eae-ae1c-504f4183aeaf
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Status
+		dataType: string
+		lineageTag: 62e59f6b-7866-5bac-8ddc-92b16d6835aa
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Offence
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4b6ea277-965c-5438-8246-bce883e0dfe6
+		summarizeBy: none
+		sourceColumn: Offence
+
+	column Defence
+		dataType: double
+		formatString: 0.0
+		lineageTag: 066c3c5c-61d3-59ec-b53a-ebc3f8d7a8ea
+		summarizeBy: none
+		sourceColumn: Defence
+
+	column 'Win pct'
+		dataType: double
+		formatString: 0%
+		lineageTag: 739f09ff-616f-57f6-b15c-02a2b7f58007
+		summarizeBy: none
+		sourceColumn: Win pct
+
+	column 'In or out'
+		dataType: string
+		lineageTag: fde7575a-43f9-540b-b5d3-796b67fb8d72
+		summarizeBy: none
+		sourceColumn: In or out
+
+	partition 'Team profiles' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("team_profiles.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"team", "Team"}, {"status", "Status"}, {"offence", "Offence"}, {"defence", "Defence"}, {"win_pct", "Win pct"}, {"in_or_out", "In or out"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Team", type text}, {"Status", type text}, {"Offence", type number}, {"Defence", type number}, {"Win pct", type number}, {"In or out", type text}}, "en-US")
+				in
+				    Typed

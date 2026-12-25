@@ -1,0 +1,44 @@
+relationship c27b1cec-bf8b-50e0-89ed-2c4d6a406dfe
+	isActive: false
+	fromColumn: Forecast.Team
+	toColumn: Team.Team
+
+relationship c83f4400-a2af-54e7-b50b-ba1802b9065a
+	fromColumn: Games.Team
+	toColumn: Team.Team
+
+relationship c2f87611-f74a-5105-92bc-330ec7770a6b
+	fromColumn: 'Final places'.Team
+	toColumn: Team.Team
+
+relationship 9bcb8033-0371-5a59-8ced-d2a69cf004f7
+	fromColumn: 'Missing players'.Team
+	toColumn: Team.Team
+
+relationship c8c9c337-6859-5a6f-82c2-31a3d87fff53
+	fromColumn: 'Team strengths'.Team
+	toColumn: Team.Team
+
+relationship 0286c48e-d438-5527-85f8-d9cc5743a690
+	fromColumn: 'Team profiles'.Season
+	toColumn: Season.Season
+
+relationship 1e8a7409-cd41-5729-9fdb-ad54df877beb
+	fromColumn: 'League stats'.Season
+	toColumn: Season.Season
+
+relationship 4a392d78-4152-5e49-98d7-167d9d6817ae
+	fromColumn: 'Win correlations'.Season
+	toColumn: Season.Season
+
+relationship 50b4b0f3-b53f-5ce8-961b-dbe84ba4757b
+	fromColumn: 'Season leaders'.Season
+	toColumn: Season.Season
+
+relationship 6d840b6d-b257-5f23-ae32-6e2e539f478c
+	fromColumn: Backtest.Season
+	toColumn: Season.Season
+
+relationship deefe960-2b31-5a14-a4a5-5d2eedf14b28
+	fromColumn: Backtest.'Games stage'
+	toColumn: Stage.Stage

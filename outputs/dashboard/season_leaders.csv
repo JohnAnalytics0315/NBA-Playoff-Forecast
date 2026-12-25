@@ -1,0 +1,201 @@
+season,statistic,order,best_team,value_text
+2003,Point margin per 100,1,Mavericks,+8.1
+2003,"Offence, points per 100",2,Mavericks,107.8
+2003,"Defence, allowed per 100",3,Nets,95.3
+2003,Shooting (eFG%),4,Bucks,50.0%
+2003,Fewest turnovers,5,Mavericks,12.1%
+2003,Forced turnovers,6,Nuggets,18.2%
+2003,Offensive rebounds,7,Warriors,35.0%
+2003,Defensive rebounds,8,Pistons,74.0%
+2004,Point margin per 100,1,Spurs,+7.9
+2004,"Offence, points per 100",2,Mavericks,109.3
+2004,"Defence, allowed per 100",3,Spurs,91.7
+2004,Shooting (eFG%),4,Kings,50.7%
+2004,Fewest turnovers,5,Mavericks,12.7%
+2004,Forced turnovers,6,Grizzlies,17.9%
+2004,Offensive rebounds,7,Jazz,34.1%
+2004,Defensive rebounds,8,Spurs,74.6%
+2005,Point margin per 100,1,Spurs,+8.5
+2005,"Offence, points per 100",2,Suns,111.4
+2005,"Defence, allowed per 100",3,Spurs,96.1
+2005,Shooting (eFG%),4,Suns,53.4%
+2005,Fewest turnovers,5,Kings,13.6%
+2005,Forced turnovers,6,Grizzlies,17.4%
+2005,Offensive rebounds,7,Cavaliers,32.5%
+2005,Defensive rebounds,8,Rockets,74.5%
+2006,Point margin per 100,1,Spurs,+7.5
+2006,"Offence, points per 100",2,Suns,108.9
+2006,"Defence, allowed per 100",3,Spurs,97.3
+2006,Shooting (eFG%),4,Suns,53.7%
+2006,Fewest turnovers,5,Pistons,12.6%
+2006,Forced turnovers,6,Hornets,18.4%
+2006,Offensive rebounds,7,Jazz,32.4%
+2006,Defensive rebounds,8,Heat,76.4%
+2007,Point margin per 100,1,Spurs,+9.1
+2007,"Offence, points per 100",2,Suns,111.1
+2007,"Defence, allowed per 100",3,Bulls,97.1
+2007,Shooting (eFG%),4,Suns,55.1%
+2007,Fewest turnovers,5,Pistons,13.5%
+2007,Forced turnovers,6,Warriors,18.2%
+2007,Offensive rebounds,7,Jazz,31.7%
+2007,Defensive rebounds,8,Rockets,77.0%
+2008,Point margin per 100,1,Celtics,+11.0
+2008,"Offence, points per 100",2,Jazz,111.0
+2008,"Defence, allowed per 100",3,Celtics,96.4
+2008,Shooting (eFG%),4,Suns,55.1%
+2008,Fewest turnovers,5,Raptors,12.6%
+2008,Forced turnovers,6,Celtics,17.0%
+2008,Offensive rebounds,7,Sixers,31.8%
+2008,Defensive rebounds,8,Spurs,77.1%
+2009,Point margin per 100,1,Cavaliers,+9.7
+2009,"Offence, points per 100",2,Suns,110.8
+2009,"Defence, allowed per 100",3,Magic,99.5
+2009,Shooting (eFG%),4,Suns,54.5%
+2009,Fewest turnovers,5,Spurs,12.8%
+2009,Forced turnovers,6,Bucks,17.2%
+2009,Offensive rebounds,7,Trail Blazers,32.6%
+2009,Defensive rebounds,8,Spurs,78.0%
+2010,Point margin per 100,1,Magic,+7.9
+2010,"Offence, points per 100",2,Suns,112.3
+2010,"Defence, allowed per 100",3,Hornets,100.1
+2010,Shooting (eFG%),4,Suns,54.6%
+2010,Fewest turnovers,5,Hawks,12.8%
+2010,Forced turnovers,6,Warriors,17.1%
+2010,Offensive rebounds,7,Grizzlies,31.3%
+2010,Defensive rebounds,8,Magic,77.4%
+2011,Point margin per 100,1,Heat,+8.0
+2011,"Offence, points per 100",2,Nuggets,109.6
+2011,"Defence, allowed per 100",3,Bulls,97.5
+2011,Shooting (eFG%),4,Spurs,52.7%
+2011,Fewest turnovers,5,Sixers,13.6%
+2011,Forced turnovers,6,Grizzlies,17.5%
+2011,Offensive rebounds,7,Kings,29.9%
+2011,Defensive rebounds,8,Magic,76.9%
+2012,Point margin per 100,1,Bulls,+8.9
+2012,"Offence, points per 100",2,Spurs,108.3
+2012,"Defence, allowed per 100",3,Bulls,95.5
+2012,Shooting (eFG%),4,Spurs,52.8%
+2012,Fewest turnovers,5,Sixers,12.1%
+2012,Forced turnovers,6,Grizzlies,18.2%
+2012,Offensive rebounds,7,Bulls,32.6%
+2012,Defensive rebounds,8,Spurs,76.0%
+2013,Point margin per 100,1,Thunder,+9.7
+2013,"Offence, points per 100",2,Heat,109.5
+2013,"Defence, allowed per 100",3,Pacers,97.0
+2013,Shooting (eFG%),4,Heat,55.3%
+2013,Fewest turnovers,5,Knicks,13.1%
+2013,Forced turnovers,6,Clippers,17.2%
+2013,Offensive rebounds,7,Nuggets,31.4%
+2013,Defensive rebounds,8,Warriors,75.6%
+2014,Point margin per 100,1,Spurs,+7.9
+2014,"Offence, points per 100",2,Clippers,109.3
+2014,"Defence, allowed per 100",3,Pacers,97.1
+2014,Shooting (eFG%),4,Heat,55.4%
+2014,Fewest turnovers,5,Hornets,12.8%
+2014,Forced turnovers,6,Heat,17.7%
+2014,Offensive rebounds,7,Pistons,31.4%
+2014,Defensive rebounds,8,Hornets,77.7%
+2015,Point margin per 100,1,Warriors,+10.0
+2015,"Offence, points per 100",2,Clippers,109.8
+2015,"Defence, allowed per 100",3,Warriors,98.9
+2015,Shooting (eFG%),4,Warriors,54.0%
+2015,Fewest turnovers,5,Hornets,12.3%
+2015,Forced turnovers,6,Bucks,17.8%
+2015,Offensive rebounds,7,Jazz,29.1%
+2015,Defensive rebounds,8,Hornets,79.3%
+2016,Point margin per 100,1,Spurs,+11.1
+2016,"Offence, points per 100",2,Warriors,111.9
+2016,"Defence, allowed per 100",3,Spurs,96.9
+2016,Shooting (eFG%),4,Warriors,56.3%
+2016,Fewest turnovers,5,Hornets,12.7%
+2016,Forced turnovers,6,Grizzlies,16.8%
+2016,Offensive rebounds,7,Thunder,31.1%
+2016,Defensive rebounds,8,Hornets,79.8%
+2017,Point margin per 100,1,Warriors,+11.3
+2017,"Offence, points per 100",2,Warriors,112.8
+2017,"Defence, allowed per 100",3,Spurs,101.1
+2017,Shooting (eFG%),4,Warriors,56.3%
+2017,Fewest turnovers,5,Hornets,11.7%
+2017,Forced turnovers,6,Mavericks,15.8%
+2017,Offensive rebounds,7,Thunder,28.0%
+2017,Defensive rebounds,8,Pistons,81.2%
+2018,Point margin per 100,1,Rockets,+8.5
+2018,"Offence, points per 100",2,Rockets,112.9
+2018,"Defence, allowed per 100",3,Celtics,102.2
+2018,Shooting (eFG%),4,Warriors,56.9%
+2018,Fewest turnovers,5,Timberwolves,11.9%
+2018,Forced turnovers,6,Thunder,15.2%
+2018,Offensive rebounds,7,Thunder,27.7%
+2018,Defensive rebounds,8,Hornets,80.8%
+2019,Point margin per 100,1,Bucks,+8.4
+2019,"Offence, points per 100",2,Warriors,113.3
+2019,"Defence, allowed per 100",3,Bucks,103.1
+2019,Shooting (eFG%),4,Warriors,56.5%
+2019,Fewest turnovers,5,Hornets,12.0%
+2019,Forced turnovers,6,Thunder,15.8%
+2019,Offensive rebounds,7,Trail Blazers,26.6%
+2019,Defensive rebounds,8,Bucks,80.3%
+2020,Point margin per 100,1,Bucks,+9.4
+2020,"Offence, points per 100",2,Mavericks,114.0
+2020,"Defence, allowed per 100",3,Bucks,100.8
+2020,Shooting (eFG%),4,Bucks,55.2%
+2020,Fewest turnovers,5,Spurs,12.2%
+2020,Forced turnovers,6,Bulls,17.8%
+2020,Offensive rebounds,7,Knicks,25.8%
+2020,Defensive rebounds,8,Bucks,81.7%
+2021,Point margin per 100,1,Jazz,+9.1
+2021,"Offence, points per 100",2,Nets,115.7
+2021,"Defence, allowed per 100",3,Lakers,104.8
+2021,Shooting (eFG%),4,Nets,57.5%
+2021,Fewest turnovers,5,Trail Blazers,11.0%
+2021,Forced turnovers,6,Raptors,15.9%
+2021,Offensive rebounds,7,Pelicans,26.3%
+2021,Defensive rebounds,8,Bulls,80.3%
+2022,Point margin per 100,1,Suns,+7.3
+2022,"Offence, points per 100",2,Jazz,113.9
+2022,"Defence, allowed per 100",3,Celtics,104.4
+2022,Shooting (eFG%),4,Nuggets,55.6%
+2022,Fewest turnovers,5,Hawks,11.8%
+2022,Forced turnovers,6,Raptors,15.9%
+2022,Offensive rebounds,7,Grizzlies,30.0%
+2022,Defensive rebounds,8,Knicks,78.8%
+2023,Point margin per 100,1,Celtics,+6.4
+2023,"Offence, points per 100",2,Kings,116.8
+2023,"Defence, allowed per 100",3,Cavaliers,108.0
+2023,Shooting (eFG%),4,Nuggets,57.3%
+2023,Fewest turnovers,5,Raptors,11.6%
+2023,Forced turnovers,6,Raptors,16.6%
+2023,Offensive rebounds,7,Rockets,30.2%
+2023,Defensive rebounds,8,Celtics,78.5%
+2024,Point margin per 100,1,Celtics,+11.3
+2024,"Offence, points per 100",2,Celtics,120.2
+2024,"Defence, allowed per 100",3,Timberwolves,106.4
+2024,Shooting (eFG%),4,Pacers,57.9%
+2024,Fewest turnovers,5,Celtics,11.9%
+2024,Forced turnovers,6,Thunder,15.2%
+2024,Offensive rebounds,7,Knicks,29.4%
+2024,Defensive rebounds,8,Kings,78.5%
+2025,Point margin per 100,1,Thunder,+12.5
+2025,"Offence, points per 100",2,Cavaliers,118.6
+2025,"Defence, allowed per 100",3,Thunder,104.7
+2025,Shooting (eFG%),4,Cavaliers,57.8%
+2025,Fewest turnovers,5,Thunder,11.4%
+2025,Forced turnovers,6,Thunder,16.6%
+2025,Offensive rebounds,7,Rockets,31.7%
+2025,Defensive rebounds,8,Clippers,77.5%
+2026,Point margin per 100,1,Thunder,+10.9
+2026,"Offence, points per 100",2,Nuggets,119.6
+2026,"Defence, allowed per 100",3,Thunder,105.1
+2026,Shooting (eFG%),4,Nuggets,57.7%
+2026,Fewest turnovers,5,Thunder,12.2%
+2026,Forced turnovers,6,Pistons,16.4%
+2026,Offensive rebounds,7,Rockets,34.8%
+2026,Defensive rebounds,8,Spurs,77.3%
+2027,Point margin per 100,1,Spurs,+9.8
+2027,"Offence, points per 100",2,Rockets,118.2
+2027,"Defence, allowed per 100",3,Spurs,104.5
+2027,Shooting (eFG%),4,Rockets,56.5%
+2027,Fewest turnovers,5,Sixers,12.1%
+2027,Forced turnovers,6,Raptors,17.2%
+2027,Offensive rebounds,7,Hornets,33.4%
+2027,Defensive rebounds,8,Magic,76.2%

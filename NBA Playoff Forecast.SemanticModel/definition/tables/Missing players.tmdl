@@ -1,0 +1,58 @@
+table 'Missing players'
+	lineageTag: 2f71e8e1-5157-5740-aed2-d6d260fe5230
+
+	column Team
+		dataType: string
+		lineageTag: e5130070-3e86-58d0-a0d8-f50889eaaffc
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Player
+		dataType: string
+		lineageTag: a086fcc8-e8db-5b88-b027-e0507fffd2bb
+		summarizeBy: none
+		sourceColumn: Player
+
+	column 'Last played'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: fa0e4a23-b179-5b75-bf5a-fe4fde1c0f68
+		summarizeBy: none
+		sourceColumn: Last played
+
+	column 'Last played text'
+		dataType: string
+		lineageTag: 0f51075d-b119-528c-9a7b-4c156a1e34fe
+		summarizeBy: none
+		sourceColumn: Last played text
+
+	column 'Games missed'
+		dataType: int64
+		formatString: 0
+		lineageTag: d1fc388e-607b-58a0-9c57-cbac6a9aafea
+		summarizeBy: none
+		sourceColumn: Games missed
+
+	column Value
+		dataType: double
+		formatString: 0.0
+		lineageTag: 277b9268-ccc3-5e11-bbe6-c8b32f9a631e
+		summarizeBy: none
+		sourceColumn: Value
+
+	column 'Is star'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ac8d268-b965-558e-a5a4-714a34c8e544
+		summarizeBy: none
+		sourceColumn: Is star
+
+	partition 'Missing players' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("missing_players.csv"),
+				    Named = Table.RenameColumns(Source, {{"team", "Team"}, {"player", "Player"}, {"last_played", "Last played"}, {"last_played_text", "Last played text"}, {"games_missed", "Games missed"}, {"value", "Value"}, {"is_star", "Is star"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Player", type text}, {"Last played", type date}, {"Last played text", type text}, {"Games missed", Int64.Type}, {"Value", type number}, {"Is star", Int64.Type}}, "en-US")
+				in
+				    Typed

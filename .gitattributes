@@ -1,0 +1,4 @@
+# Same line endings everywhere, so the daily update on GitHub only shows real changes
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jpg binary

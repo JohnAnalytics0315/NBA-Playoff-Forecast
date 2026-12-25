@@ -1,0 +1,56 @@
+table Team
+	lineageTag: 6d992ea6-e04b-5bf0-b9e4-3aee20ea362d
+
+	column Team
+		dataType: string
+		lineageTag: d3e259f4-d414-5872-bc39-a9616452ee58
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Conference
+		dataType: string
+		lineageTag: 3f4b2217-2327-583f-a451-c0522e570b76
+		summarizeBy: none
+		sourceColumn: Conference
+
+	column 'Players missing'
+		dataType: string
+		lineageTag: d6d9b8cf-85f4-50dc-a775-29208b47a8e8
+		summarizeBy: none
+		sourceColumn: Players missing
+
+	column 'Chance now text'
+		dataType: string
+		lineageTag: 733531ec-e7cb-5def-a9c6-5adf3345bff2
+		summarizeBy: none
+		sourceColumn: Chance now text
+
+	column 'Chance back text'
+		dataType: string
+		lineageTag: 739edd7b-a9cf-5080-ba21-7c3e38077deb
+		summarizeBy: none
+		sourceColumn: Chance back text
+
+	column 'Gain if back'
+		dataType: double
+		formatString: 0%
+		lineageTag: 808f3268-0f10-53e1-9894-31154c9a874f
+		summarizeBy: none
+		sourceColumn: Gain if back
+
+	column 'Gain rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 36fc44e0-0296-55f8-9a07-fba966c36178
+		summarizeBy: none
+		sourceColumn: Gain rank
+
+	partition Team = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("teams.csv"),
+				    Named = Table.RenameColumns(Source, {{"team", "Team"}, {"conference", "Conference"}, {"players_missing", "Players missing"}, {"chance_now_text", "Chance now text"}, {"chance_back_text", "Chance back text"}, {"gain_if_back", "Gain if back"}, {"gain_rank", "Gain rank"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Conference", type text}, {"Players missing", type text}, {"Chance now text", type text}, {"Chance back text", type text}, {"Gain if back", type number}, {"Gain rank", Int64.Type}}, "en-US")
+				in
+				    Typed

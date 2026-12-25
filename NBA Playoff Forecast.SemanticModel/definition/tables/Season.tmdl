@@ -1,0 +1,62 @@
+table Season
+	lineageTag: 4e41c72a-f384-5bd6-a36b-baa669f0a9c2
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 33fe05dd-737d-57fc-8563-82857862370e
+		summarizeBy: none
+		sourceColumn: Season
+
+	column 'Season label'
+		dataType: string
+		lineageTag: 249e20d5-c56b-5797-886a-00f0f299e43c
+		summarizeBy: none
+		sourceColumn: Season label
+		sortByColumn: Season
+
+	column 'Short label'
+		dataType: string
+		lineageTag: f4803823-c212-592c-8e10-9c1cfbbdbac0
+		summarizeBy: none
+		sourceColumn: Short label
+		sortByColumn: Season
+
+	column Choice
+		dataType: string
+		lineageTag: 535da74f-dbe4-5ffa-b932-c6fbccbf49e6
+		summarizeBy: none
+		sourceColumn: Choice
+		sortByColumn: 'Newest first'
+
+	column 'Is current'
+		dataType: int64
+		formatString: 0
+		lineageTag: cc126595-59cc-548d-8305-507efba8e4ad
+		summarizeBy: none
+		sourceColumn: Is current
+
+	column 'Is tested'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2699e439-c2ca-5bff-bdd6-70343160c0eb
+		summarizeBy: none
+		sourceColumn: Is tested
+
+	column 'Newest first'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9f6b43bf-00ce-5927-b71b-0abc46015613
+		summarizeBy: none
+		sourceColumn: Newest first
+
+	partition Season = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("seasons.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"season_label", "Season label"}, {"short_label", "Short label"}, {"choice", "Choice"}, {"is_current", "Is current"}, {"is_tested", "Is tested"}, {"newest_first", "Newest first"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Season label", type text}, {"Short label", type text}, {"Choice", type text}, {"Is current", Int64.Type}, {"Is tested", Int64.Type}, {"Newest first", Int64.Type}}, "en-US")
+				in
+				    Typed

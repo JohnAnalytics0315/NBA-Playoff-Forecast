@@ -1,0 +1,46 @@
+table 'Season leaders'
+	lineageTag: c8cb0b85-df49-574c-938e-27a4b9b69093
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a64e4cd-4810-55d4-9a39-e32b4fd35db2
+		summarizeBy: none
+		sourceColumn: Season
+
+	column Statistic
+		dataType: string
+		lineageTag: 17feb8ca-e473-5885-a149-d0c3d65240e0
+		summarizeBy: none
+		sourceColumn: Statistic
+		sortByColumn: Order
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c104ce27-914a-5364-ba35-6d29a22e1823
+		summarizeBy: none
+		sourceColumn: Order
+
+	column 'Best team'
+		dataType: string
+		lineageTag: b499141f-4af4-5470-92ff-39bae436b669
+		summarizeBy: none
+		sourceColumn: Best team
+
+	column 'Value text'
+		dataType: string
+		lineageTag: 30060b0e-31fd-5e41-9f6f-63f9d5b7a81f
+		summarizeBy: none
+		sourceColumn: Value text
+
+	partition 'Season leaders' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("season_leaders.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"statistic", "Statistic"}, {"order", "Order"}, {"best_team", "Best team"}, {"value_text", "Value text"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Order", Int64.Type}, {"Best team", type text}, {"Value text", type text}}, "en-US")
+				in
+				    Typed

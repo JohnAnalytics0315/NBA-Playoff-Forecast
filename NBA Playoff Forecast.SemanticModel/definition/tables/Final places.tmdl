@@ -1,0 +1,53 @@
+table 'Final places'
+	lineageTag: 95847628-b88b-5d14-b548-846c3c8c56c1
+
+	column Team
+		dataType: string
+		lineageTag: 2d4ebac6-cfd3-5bd0-a9f3-3357702dee25
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Place
+		dataType: int64
+		formatString: 0
+		lineageTag: f660ce13-3c5b-5555-8b72-b4ef3ad58e2e
+		summarizeBy: none
+		sourceColumn: Place
+
+	column Probability
+		dataType: double
+		formatString: 0%
+		lineageTag: 64a24b5d-9339-5c0b-a53c-8831770d9d40
+		summarizeBy: none
+		sourceColumn: Probability
+
+	column Zone
+		dataType: string
+		lineageTag: 61dfaf7e-51b8-587a-b371-661165e82dd4
+		summarizeBy: none
+		sourceColumn: Zone
+		sortByColumn: 'Zone order'
+
+	column 'Probability text'
+		dataType: string
+		lineageTag: 1799fc50-d6e8-5316-b954-928b0532c8dc
+		summarizeBy: none
+		sourceColumn: Probability text
+
+	column 'Zone order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5d3b92b8-7f11-51ea-a866-4a3628fc79a6
+		summarizeBy: none
+		sourceColumn: Zone order
+
+	partition 'Final places' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("final_places.csv"),
+				    Named = Table.RenameColumns(Source, {{"team", "Team"}, {"place", "Place"}, {"probability", "Probability"}, {"zone", "Zone"}, {"probability_text", "Probability text"}, {"zone_order", "Zone order"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Place", Int64.Type}, {"Probability", type number}, {"Zone", type text}, {"Probability text", type text}, {"Zone order", Int64.Type}}, "en-US")
+				in
+				    Typed

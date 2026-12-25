@@ -1,0 +1,77 @@
+{
+  "name": "NBAPlayoffForecast.json",
+  "dataColors": [
+    "#FF7A2F",
+    "#4A9BF5",
+    "#7D889C",
+    "#46D186",
+    "#FF7B7B",
+    "#F2C14E",
+    "#B48CF2",
+    "#5AD1C8"
+  ],
+  "background": "#10151F",
+  "foreground": "#F3F5F9",
+  "tableAccent": "#FF7A2F",
+  "foregroundNeutralSecondary": "#A4AEC0",
+  "foregroundNeutralTertiary": "#6E788C",
+  "backgroundLight": "#2A303C",
+  "backgroundNeutral": "#3A4252",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#A4AEC0",
+      "fontSize": 9
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F3F5F9",
+      "fontSize": 10.5
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F3F5F9",
+      "fontSize": 27
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F3F5F9",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "visualTooltip": [
+          {
+            "background": {
+              "solid": {
+                "color": "#1B2230"
+              }
+            },
+            "titleFontColor": {
+              "solid": {
+                "color": "#A4AEC0"
+              }
+            },
+            "valueFontColor": {
+              "solid": {
+                "color": "#F3F5F9"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

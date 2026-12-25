@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataSource", "LoadTable", "Forecast", "Team", "Season", "Stage", "Games", "Final places", "Missing players", "Team strengths", "Team profiles", "League stats", "Win correlations", "Season leaders", "Record odds", "Star absence", "Backtest", "Team facts", "Model notes", "Info", "Key measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table 'Key measures'
+ref table Forecast
+ref table Team
+ref table Season
+ref table Stage
+ref table Games
+ref table 'Final places'
+ref table 'Missing players'
+ref table 'Team strengths'
+ref table 'Team profiles'
+ref table 'League stats'
+ref table 'Win correlations'
+ref table 'Season leaders'
+ref table 'Record odds'
+ref table 'Star absence'
+ref table Backtest
+ref table 'Team facts'
+ref table 'Model notes'
+ref table Info

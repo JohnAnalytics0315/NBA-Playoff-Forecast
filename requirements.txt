@@ -1,0 +1,10 @@
+# Versions the project was last tested with (Python 3.13). ~= allows bug fixes only.
+pandas~=3.1.2
+numpy~=2.5.5
+pyarrow~=27.0
+requests~=2.34
+scipy~=1.18.1
+scikit-learn~=1.10.0
+matplotlib~=3.11.2
+notebook
+pytest

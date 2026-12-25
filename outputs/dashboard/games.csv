@@ -1,0 +1,2461 @@
+team,game,date,date_text,opponent,score,result,margin,win_chance,win_chance_text,games_ago,games_ahead
+Bucks,1,2026-10-21,Oct 21,at Wizards,L 116-128,L,-12.0,,,32,
+Bucks,2,2026-10-23,Oct 23,vs Bulls,L 125-132,L,-7.0,,,31,
+Bucks,3,2026-10-24,Oct 24,at Sixers,L 116-127,L,-11.0,,,30,
+Bucks,4,2026-10-26,Oct 26,vs Pacers,W 110-102,W,8.0,,,29,
+Bucks,5,2026-10-28,Oct 28,vs Rockets,L 100-132,L,-32.0,,,28,
+Bucks,6,2026-10-31,Oct 31,vs Cavaliers,L 111-136,L,-25.0,,,27,
+Bucks,7,2026-11-02,Nov 2,at Timberwolves,L 100-112,L,-12.0,,,26,
+Bucks,8,2026-11-04,Nov 4,at Celtics,L 102-109,L,-7.0,,,25,
+Bucks,9,2026-11-06,Nov 6,vs Raptors,L 107-121,L,-14.0,,,24,
+Bucks,10,2026-11-08,Nov 8,vs Celtics,L 97-117,L,-20.0,,,23,
+Bucks,11,2026-11-10,Nov 10,at Knicks,L 85-117,L,-32.0,,,22,
+Bucks,12,2026-11-11,Nov 11,vs Lakers,L 112-123,L,-11.0,,,21,
+Bucks,13,2026-11-13,Nov 13,at Magic,L 99-107,L,-8.0,,,20,
+Bucks,14,2026-11-15,Nov 15,vs Hawks,L 106-113,L,-7.0,,,19,
+Bucks,15,2026-11-18,Nov 18,at Heat,L 130-137,L,-7.0,,,18,
+Bucks,16,2026-11-19,Nov 19,vs Trail Blazers,L 114-124,L,-10.0,,,17,
+Bucks,17,2026-11-21,Nov 21,at Sixers,L 129-132,L,-3.0,,,16,
+Bucks,18,2026-11-23,Nov 23,at Raptors,W 116-111,W,5.0,,,15,
+Bucks,19,2026-11-25,Nov 25,vs Nets,L 97-104,L,-7.0,,,14,
+Bucks,20,2026-11-27,Nov 27,at Pistons,L 98-113,L,-15.0,,,13,
+Bucks,21,2026-11-28,Nov 28,vs Thunder,W 119-111,W,8.0,,,12,
+Bucks,22,2026-11-30,Nov 30,vs Spurs,W 132-125,W,7.0,,,11,
+Bucks,23,2026-12-02,Dec 2,vs Knicks,W 114-103,W,11.0,,,10,
+Bucks,24,2026-12-06,Dec 6,at Jazz,L 109-136,L,-27.0,,,9,
+Bucks,25,2026-12-10,Dec 10,vs Raptors,L 119-130,L,-11.0,,,8,
+Bucks,26,2026-12-12,Dec 12,at Grizzlies,L 103-136,L,-33.0,,,7,
+Bucks,27,2026-12-14,Dec 14,at Mavericks,L 104-119,L,-15.0,,,6,
+Bucks,28,2026-12-16,Dec 16,at Rockets,L 111-122,L,-11.0,,,5,
+Bucks,29,2026-12-18,Dec 18,vs Suns,L 113-119,L,-6.0,,,4,
+Bucks,30,2026-12-20,Dec 20,vs Warriors,L 101-116,L,-15.0,,,3,
+Bucks,31,2026-12-21,Dec 21,at Spurs,L 103-118,L,-15.0,,,2,
+Bucks,32,2026-12-23,Dec 23,vs Timberwolves,L 96-104,L,-8.0,,,1,
+Bucks,33,2026-12-27,Dec 27,at Magic,,,,0.247,25%,,1
+Bucks,34,2026-12-29,Dec 29,at Thunder,,,,0.167,17%,,2
+Bucks,35,2026-12-31,Dec 31,at Hawks,,,,0.159,16%,,3
+Bucks,36,2027-01-01,Jan 1,vs Sixers,,,,0.255,26%,,4
+Bucks,37,2027-01-03,Jan 3,vs Hornets,,,,0.372,37%,,5
+Bucks,38,2027-01-05,Jan 5,at Bulls,,,,0.246,25%,,6
+Bucks,39,2027-01-07,Jan 7,vs Clippers,,,,0.432,43%,,7
+Bucks,40,2027-01-09,Jan 9,at Pacers,,,,0.223,22%,,8
+Bucks,41,2027-01-12,Jan 12,vs Nuggets,,,,0.266,27%,,9
+Bucks,42,2027-01-13,Jan 13,at Pacers,,,,0.186,19%,,10
+Bucks,43,2027-01-15,Jan 15,vs Cavaliers,,,,0.274,27%,,11
+Bucks,44,2027-01-17,Jan 17,at Lakers,,,,0.11,11%,,12
+Bucks,45,2027-01-20,Jan 20,at Kings,,,,0.476,48%,,13
+Bucks,46,2027-01-22,Jan 22,at Warriors,,,,0.264,26%,,14
+Bucks,47,2027-01-23,Jan 23,at Nuggets,,,,0.12,12%,,15
+Bucks,48,2027-01-26,Jan 26,at Jazz,,,,0.285,28%,,16
+Bucks,49,2027-01-28,Jan 28,vs Heat,,,,0.254,25%,,17
+Bucks,50,2027-01-30,Jan 30,vs Hawks,,,,0.242,24%,,18
+Bucks,51,2027-02-01,Feb 1,vs Grizzlies,,,,0.267,27%,,19
+Bucks,52,2027-02-04,Feb 4,at Heat,,,,0.168,17%,,20
+Bucks,53,2027-02-06,Feb 6,at Raptors,,,,0.253,25%,,21
+Bucks,54,2027-02-08,Feb 8,vs Magic,,,,0.305,30%,,22
+Bucks,55,2027-02-09,Feb 9,vs Kings,,,,0.491,49%,,23
+Bucks,56,2027-02-11,Feb 11,at Hornets,,,,0.219,22%,,24
+Bucks,57,2027-02-13,Feb 13,at Wizards,,,,0.442,44%,,25
+Bucks,58,2027-02-16,Feb 16,at Cavaliers,,,,0.183,18%,,26
+Bucks,59,2027-02-17,Feb 17,at Cavaliers,,,,0.183,18%,,27
+Bucks,60,2027-02-25,Feb 25,vs Wizards,,,,0.514,51%,,28
+Bucks,61,2027-02-28,Feb 28,at Knicks,,,,0.177,18%,,29
+Bucks,62,2027-03-02,Mar 2,vs Pistons,,,,0.285,28%,,30
+Bucks,63,2027-03-03,Mar 3,vs Jazz,,,,0.348,35%,,31
+Bucks,64,2027-03-05,Mar 5,at Pelicans,,,,0.367,37%,,32
+Bucks,65,2027-03-09,Mar 9,at Nets,,,,0.31,31%,,33
+Bucks,66,2027-03-11,Mar 11,at Pistons,,,,0.159,16%,,34
+Bucks,67,2027-03-12,Mar 12,vs Heat,,,,0.213,21%,,35
+Bucks,68,2027-03-16,Mar 16,vs Magic,,,,0.356,36%,,36
+Bucks,69,2027-03-18,Mar 18,vs Pistons,,,,0.241,24%,,37
+Bucks,70,2027-03-20,Mar 20,vs Pacers,,,,0.326,33%,,38
+Bucks,71,2027-03-22,Mar 22,vs Wizards,,,,0.514,51%,,39
+Bucks,72,2027-03-24,Mar 24,at Clippers,,,,0.311,31%,,40
+Bucks,73,2027-03-26,Mar 26,at Suns,,,,0.204,20%,,41
+Bucks,74,2027-03-27,Mar 27,at Trail Blazers,,,,0.196,20%,,42
+Bucks,75,2027-03-29,Mar 29,vs Mavericks,,,,0.331,33%,,43
+Bucks,76,2027-03-31,Mar 31,vs Pelicans,,,,0.494,49%,,44
+Bucks,77,2027-04-02,Apr 2,vs Hornets,,,,0.372,37%,,45
+Bucks,78,2027-04-04,Apr 4,vs Nets,,,,0.43,43%,,46
+Bucks,79,2027-04-06,Apr 6,vs Bulls,,,,0.304,30%,,47
+Bucks,80,2027-04-08,Apr 8,vs Knicks,,,,0.223,22%,,48
+Bucks,81,2027-04-09,Apr 9,at Bulls,,,,0.171,17%,,49
+Bucks,82,2027-04-11,Apr 11,at Celtics,,,,0.088,9%,,50
+Bulls,1,2026-10-21,Oct 21,at Raptors,L 92-135,L,-43.0,,,30,
+Bulls,2,2026-10-23,Oct 23,at Bucks,W 132-125,W,7.0,,,29,
+Bulls,3,2026-10-24,Oct 24,vs Wizards,L 120-124,L,-4.0,,,28,
+Bulls,4,2026-10-26,Oct 26,at Celtics,L 99-134,L,-35.0,,,27,
+Bulls,5,2026-10-28,Oct 28,vs Knicks,L 127-133,L,-6.0,,,26,
+Bulls,6,2026-10-30,Oct 30,at Celtics,L 111-125,L,-14.0,,,25,
+Bulls,7,2026-11-02,Nov 2,at Sixers,L 107-126,L,-19.0,,,24,
+Bulls,8,2026-11-04,Nov 4,at Knicks,L 105-135,L,-30.0,,,23,
+Bulls,9,2026-11-08,Nov 8,vs Sixers,L 121-127,L,-6.0,,,22,
+Bulls,10,2026-11-11,Nov 11,vs Spurs,L 119-124,L,-5.0,,,21,
+Bulls,11,2026-11-13,Nov 13,vs Hawks,W 125-117,W,8.0,,,20,
+Bulls,12,2026-11-14,Nov 14,at Timberwolves,W 117-106,W,11.0,,,19,
+Bulls,13,2026-11-16,Nov 16,at Cavaliers,L 115-126,L,-11.0,,,18,
+Bulls,14,2026-11-18,Nov 18,at Nets,W 137-107,W,30.0,,,17,
+Bulls,15,2026-11-20,Nov 20,vs Wizards,L 94-98,L,-4.0,,,16,
+Bulls,16,2026-11-22,Nov 22,vs Nuggets,L 145-151,L,-6.0,,,15,
+Bulls,17,2026-11-23,Nov 23,vs Cavaliers,W 122-108,W,14.0,,,14,
+Bulls,18,2026-11-25,Nov 25,at Hornets,W 107-105,W,2.0,,,13,
+Bulls,19,2026-11-28,Nov 28,vs Pacers,W 108-107,W,1.0,,,12,
+Bulls,20,2026-12-01,Dec 1,vs Knicks,W 123-117,W,6.0,,,11,
+Bulls,21,2026-12-03,Dec 3,vs Cavaliers,L 104-116,L,-12.0,,,10,
+Bulls,22,2026-12-07,Dec 7,vs Nets,L 91-118,L,-27.0,,,9,
+Bulls,23,2026-12-10,Dec 10,at Magic,W 106-101,W,5.0,,,8,
+Bulls,24,2026-12-13,Dec 13,vs Rockets,W 115-107,W,8.0,,,7,
+Bulls,25,2026-12-14,Dec 14,vs Heat,L 120-125,L,-5.0,,,6,
+Bulls,26,2026-12-16,Dec 16,vs Jazz,W 131-96,W,35.0,,,5,
+Bulls,27,2026-12-18,Dec 18,at Spurs,W 111-107,W,4.0,,,4,
+Bulls,28,2026-12-19,Dec 19,at Mavericks,L 107-128,L,-21.0,,,3,
+Bulls,29,2026-12-21,Dec 21,at Heat,L 122-128,L,-6.0,,,2,
+Bulls,30,2026-12-23,Dec 23,at Heat,W 143-110,W,33.0,,,1,
+Bulls,31,2026-12-26,Dec 26,vs Pistons,,,,0.485,48%,,1
+Bulls,32,2026-12-29,Dec 29,at Hawks,,,,0.36,36%,,2
+Bulls,33,2026-12-30,Dec 30,vs Celtics,,,,0.276,28%,,3
+Bulls,34,2027-01-02,Jan 2,vs Lakers,,,,0.382,38%,,4
+Bulls,35,2027-01-04,Jan 4,at Pacers,,,,0.46,46%,,5
+Bulls,36,2027-01-05,Jan 5,vs Bucks,,,,0.754,75%,,6
+Bulls,37,2027-01-07,Jan 7,at Kings,,,,0.682,68%,,7
+Bulls,38,2027-01-09,Jan 9,at Warriors,,,,0.458,46%,,8
+Bulls,39,2027-01-10,Jan 10,at Suns,,,,0.377,38%,,9
+Bulls,40,2027-01-12,Jan 12,at Jazz,,,,0.542,54%,,10
+Bulls,41,2027-01-14,Jan 14,vs Timberwolves,,,,0.454,45%,,11
+Bulls,42,2027-01-17,Jan 17,vs Raptors,,,,0.628,63%,,12
+Bulls,43,2027-01-19,Jan 19,at Raptors,,,,0.501,50%,,13
+Bulls,44,2027-01-20,Jan 20,at Nets,,,,0.515,52%,,14
+Bulls,45,2027-01-23,Jan 23,vs Sixers,,,,0.562,56%,,15
+Bulls,46,2027-01-25,Jan 25,vs Mavericks,,,,0.539,54%,,16
+Bulls,47,2027-01-26,Jan 26,at Pacers,,,,0.404,40%,,17
+Bulls,48,2027-01-28,Jan 28,at Magic,,,,0.437,44%,,18
+Bulls,49,2027-01-31,Jan 31,at Thunder,,,,0.428,43%,,19
+Bulls,50,2027-02-02,Feb 2,at Pistons,,,,0.359,36%,,20
+Bulls,51,2027-02-04,Feb 4,vs Thunder,,,,0.5,50%,,21
+Bulls,52,2027-02-06,Feb 6,vs Pelicans,,,,0.743,74%,,22
+Bulls,53,2027-02-08,Feb 8,at Wizards,,,,0.651,65%,,23
+Bulls,54,2027-02-09,Feb 9,vs Warriors,,,,0.531,53%,,24
+Bulls,55,2027-02-11,Feb 11,at Nuggets,,,,0.337,34%,,25
+Bulls,56,2027-02-14,Feb 14,at Trail Blazers,,,,0.476,48%,,26
+Bulls,57,2027-02-16,Feb 16,at Lakers,,,,0.269,27%,,27
+Bulls,58,2027-02-17,Feb 17,at Clippers,,,,0.573,57%,,28
+Bulls,59,2027-02-25,Feb 25,vs Hawks,,,,0.486,49%,,29
+Bulls,60,2027-02-27,Feb 27,vs Nets,,,,0.692,69%,,30
+Bulls,61,2027-03-01,Mar 1,at Pistons,,,,0.359,36%,,31
+Bulls,62,2027-03-03,Mar 3,at Hawks,,,,0.36,36%,,32
+Bulls,63,2027-03-06,Mar 6,vs Hornets,,,,0.583,58%,,33
+Bulls,64,2027-03-07,Mar 7,vs Trail Blazers,,,,0.492,49%,,34
+Bulls,65,2027-03-09,Mar 9,vs Celtics,,,,0.325,32%,,35
+Bulls,66,2027-03-11,Mar 11,vs Suns,,,,0.562,56%,,36
+Bulls,67,2027-03-13,Mar 13,vs Grizzlies,,,,0.52,52%,,37
+Bulls,68,2027-03-15,Mar 15,vs Magic,,,,0.566,57%,,38
+Bulls,69,2027-03-17,Mar 17,at Sixers,,,,0.433,43%,,39
+Bulls,70,2027-03-20,Mar 20,at Cavaliers,,,,0.4,40%,,40
+Bulls,71,2027-03-22,Mar 22,vs Kings,,,,0.819,82%,,41
+Bulls,72,2027-03-24,Mar 24,vs Magic,,,,0.566,57%,,42
+Bulls,73,2027-03-25,Mar 25,at Grizzlies,,,,0.391,39%,,43
+Bulls,74,2027-03-27,Mar 27,vs Clippers,,,,0.74,74%,,44
+Bulls,75,2027-03-29,Mar 29,vs Pacers,,,,0.589,59%,,45
+Bulls,76,2027-03-31,Mar 31,at Wizards,,,,0.651,65%,,46
+Bulls,77,2027-04-02,Apr 2,vs Pistons,,,,0.485,48%,,47
+Bulls,78,2027-04-04,Apr 4,at Rockets,,,,0.251,25%,,48
+Bulls,79,2027-04-06,Apr 6,at Bucks,,,,0.696,70%,,49
+Bulls,80,2027-04-07,Apr 7,vs Hornets,,,,0.583,58%,,50
+Bulls,81,2027-04-09,Apr 9,vs Bucks,,,,0.829,83%,,51
+Bulls,82,2027-04-11,Apr 11,at Pelicans,,,,0.633,63%,,52
+Cavaliers,1,2026-10-22,Oct 22,at Sixers,L 106-114,L,-8.0,,,31,
+Cavaliers,2,2026-10-24,Oct 24,vs Nets,W 125-121,W,4.0,,,30,
+Cavaliers,3,2026-10-26,Oct 26,vs Timberwolves,W 127-125,W,2.0,,,29,
+Cavaliers,4,2026-10-28,Oct 28,vs Wizards,W 121-111,W,10.0,,,28,
+Cavaliers,5,2026-10-29,Oct 29,at Hawks,L 111-114,L,-3.0,,,27,
+Cavaliers,6,2026-10-31,Oct 31,at Bucks,W 136-111,W,25.0,,,26,
+Cavaliers,7,2026-11-02,Nov 2,vs Thunder,L 112-117,L,-5.0,,,25,
+Cavaliers,8,2026-11-04,Nov 4,at Thunder,L 116-124,L,-8.0,,,24,
+Cavaliers,9,2026-11-06,Nov 6,vs Sixers,W 119-95,W,24.0,,,23,
+Cavaliers,10,2026-11-07,Nov 7,vs Knicks,L 97-109,L,-12.0,,,22,
+Cavaliers,11,2026-11-09,Nov 9,at Hornets,L 112-124,L,-12.0,,,21,
+Cavaliers,12,2026-11-11,Nov 11,at Knicks,W 115-107,W,8.0,,,20,
+Cavaliers,13,2026-11-13,Nov 13,at Heat,L 121-133,L,-12.0,,,19,
+Cavaliers,14,2026-11-14,Nov 14,vs Mavericks,W 127-117,W,10.0,,,18,
+Cavaliers,15,2026-11-16,Nov 16,vs Bulls,W 126-115,W,11.0,,,17,
+Cavaliers,16,2026-11-18,Nov 18,vs Grizzlies,L 121-124,L,-3.0,,,16,
+Cavaliers,17,2026-11-20,Nov 20,vs Pacers,W 128-119,W,9.0,,,15,
+Cavaliers,18,2026-11-23,Nov 23,at Bulls,L 108-122,L,-14.0,,,14,
+Cavaliers,19,2026-11-25,Nov 25,at Knicks,L 102-121,L,-19.0,,,13,
+Cavaliers,20,2026-11-29,Nov 29,vs Heat,L 119-124,L,-5.0,,,12,
+Cavaliers,21,2026-12-01,Dec 1,vs Pacers,L 107-124,L,-17.0,,,11,
+Cavaliers,22,2026-12-03,Dec 3,at Bulls,W 116-104,W,12.0,,,10,
+Cavaliers,23,2026-12-06,Dec 6,vs Magic,L 105-118,L,-13.0,,,9,
+Cavaliers,24,2026-12-10,Dec 10,at Heat,L 89-139,L,-50.0,,,8,
+Cavaliers,25,2026-12-12,Dec 12,vs Warriors,L 106-116,L,-10.0,,,7,
+Cavaliers,26,2026-12-15,Dec 15,vs Spurs,L 113-117,L,-4.0,,,6,
+Cavaliers,27,2026-12-16,Dec 16,at Magic,W 130-112,W,18.0,,,5,
+Cavaliers,28,2026-12-18,Dec 18,at Pistons,L 109-118,L,-9.0,,,4,
+Cavaliers,29,2026-12-20,Dec 20,vs Jazz,W 119-115,W,4.0,,,3,
+Cavaliers,30,2026-12-21,Dec 21,vs Knicks,W 107-100,W,7.0,,,2,
+Cavaliers,31,2026-12-23,Dec 23,at Wizards,W 125-112,W,13.0,,,1,
+Cavaliers,32,2026-12-27,Dec 27,vs Wizards,,,,0.82,82%,,1
+Cavaliers,33,2026-12-28,Dec 28,at Celtics,,,,0.208,21%,,2
+Cavaliers,34,2026-12-31,Dec 31,vs Clippers,,,,0.723,72%,,3
+Cavaliers,35,2027-01-02,Jan 2,at Hornets,,,,0.49,49%,,4
+Cavaliers,36,2027-01-03,Jan 3,at Rockets,,,,0.236,24%,,5
+Cavaliers,37,2027-01-05,Jan 5,vs Raptors,,,,0.661,66%,,6
+Cavaliers,38,2027-01-07,Jan 7,at Magic,,,,0.472,47%,,7
+Cavaliers,39,2027-01-09,Jan 9,vs Nuggets,,,,0.497,50%,,8
+Cavaliers,40,2027-01-11,Jan 11,at Timberwolves,,,,0.363,36%,,9
+Cavaliers,41,2027-01-13,Jan 13,at Hawks,,,,0.394,39%,,10
+Cavaliers,42,2027-01-15,Jan 15,at Bucks,,,,0.726,73%,,11
+Cavaliers,43,2027-01-16,Jan 16,at Grizzlies,,,,0.371,37%,,12
+Cavaliers,44,2027-01-18,Jan 18,vs Pistons,,,,0.521,52%,,13
+Cavaliers,45,2027-01-21,Jan 21,at Nets,,,,0.66,66%,,14
+Cavaliers,46,2027-01-23,Jan 23,at Mavericks,,,,0.502,50%,,15
+Cavaliers,47,2027-01-25,Jan 25,at Pelicans,,,,0.665,66%,,16
+Cavaliers,48,2027-01-27,Jan 27,vs Pistons,,,,0.578,58%,,17
+Cavaliers,49,2027-01-29,Jan 29,at Raptors,,,,0.537,54%,,18
+Cavaliers,50,2027-01-30,Jan 30,vs Pelicans,,,,0.727,73%,,19
+Cavaliers,51,2027-02-01,Feb 1,at Jazz,,,,0.578,58%,,20
+Cavaliers,52,2027-02-03,Feb 3,at Suns,,,,0.468,47%,,21
+Cavaliers,53,2027-02-04,Feb 4,at Trail Blazers,,,,0.399,40%,,22
+Cavaliers,54,2027-02-06,Feb 6,vs Magic,,,,0.601,60%,,23
+Cavaliers,55,2027-02-09,Feb 9,vs Raptors,,,,0.661,66%,,24
+Cavaliers,56,2027-02-10,Feb 10,at Pacers,,,,0.439,44%,,25
+Cavaliers,57,2027-02-12,Feb 12,at Raptors,,,,0.537,54%,,26
+Cavaliers,58,2027-02-14,Feb 14,vs Suns,,,,0.597,60%,,27
+Cavaliers,59,2027-02-16,Feb 16,vs Bucks,,,,0.817,82%,,28
+Cavaliers,60,2027-02-17,Feb 17,vs Bucks,,,,0.817,82%,,29
+Cavaliers,61,2027-02-25,Feb 25,vs Kings,,,,0.806,81%,,30
+Cavaliers,62,2027-02-26,Feb 26,at Celtics,,,,0.208,21%,,31
+Cavaliers,63,2027-03-01,Mar 1,vs Sixers,,,,0.597,60%,,32
+Cavaliers,64,2027-03-04,Mar 4,vs Trail Blazers,,,,0.584,58%,,33
+Cavaliers,65,2027-03-06,Mar 6,vs Hawks,,,,0.522,52%,,34
+Cavaliers,66,2027-03-09,Mar 9,at Pistons,,,,0.393,39%,,35
+Cavaliers,67,2027-03-11,Mar 11,at Clippers,,,,0.661,66%,,36
+Cavaliers,68,2027-03-12,Mar 12,at Lakers,,,,0.298,30%,,37
+Cavaliers,69,2027-03-14,Mar 14,at Kings,,,,0.712,71%,,38
+Cavaliers,70,2027-03-16,Mar 16,at Warriors,,,,0.494,49%,,39
+Cavaliers,71,2027-03-18,Mar 18,at Nuggets,,,,0.37,37%,,40
+Cavaliers,72,2027-03-20,Mar 20,vs Bulls,,,,0.6,60%,,41
+Cavaliers,73,2027-03-22,Mar 22,vs Rockets,,,,0.395,40%,,42
+Cavaliers,74,2027-03-25,Mar 25,vs Lakers,,,,0.416,42%,,43
+Cavaliers,75,2027-03-29,Mar 29,vs Heat,,,,0.538,54%,,44
+Cavaliers,76,2027-03-31,Mar 31,at Nets,,,,0.606,61%,,45
+Cavaliers,77,2027-04-01,Apr 1,vs Celtics,,,,0.306,31%,,46
+Cavaliers,78,2027-04-04,Apr 4,vs Hornets,,,,0.618,62%,,47
+Cavaliers,79,2027-04-05,Apr 5,vs Nets,,,,0.722,72%,,48
+Cavaliers,80,2027-04-07,Apr 7,at Spurs,,,,0.277,28%,,49
+Cavaliers,81,2027-04-09,Apr 9,at Pacers,,,,0.496,50%,,50
+Cavaliers,82,2027-04-11,Apr 11,vs Hawks,,,,0.522,52%,,51
+Celtics,1,2026-10-20,Oct 20,at Pistons,L 113-121,L,-8.0,,,30,
+Celtics,2,2026-10-23,Oct 23,vs Knicks,W 107-103,W,4.0,,,29,
+Celtics,3,2026-10-26,Oct 26,vs Bulls,W 134-99,W,35.0,,,28,
+Celtics,4,2026-10-27,Oct 27,vs Nets,W 125-124,W,1.0,,,27,
+Celtics,5,2026-10-30,Oct 30,vs Bulls,W 125-111,W,14.0,,,26,
+Celtics,6,2026-11-01,Nov 1,at Magic,W 108-97,W,11.0,,,25,
+Celtics,7,2026-11-02,Nov 2,at Rockets,L 93-109,L,-16.0,,,24,
+Celtics,8,2026-11-04,Nov 4,vs Bucks,W 109-102,W,7.0,,,23,
+Celtics,9,2026-11-06,Nov 6,at Hornets,W 119-80,W,39.0,,,22,
+Celtics,10,2026-11-08,Nov 8,at Bucks,W 117-97,W,20.0,,,21,
+Celtics,11,2026-11-10,Nov 10,at Sixers,W 123-101,W,22.0,,,20,
+Celtics,12,2026-11-11,Nov 11,at Raptors,W 98-93,W,5.0,,,19,
+Celtics,13,2026-11-15,Nov 15,vs Mavericks,W 131-94,W,37.0,,,18,
+Celtics,14,2026-11-16,Nov 16,vs Magic,L 105-115,L,-10.0,,,17,
+Celtics,15,2026-11-18,Nov 18,at Nuggets,L 101-105,L,-4.0,,,16,
+Celtics,16,2026-11-21,Nov 21,at Kings,L 96-97,L,-1.0,,,15,
+Celtics,17,2026-11-22,Nov 22,at Warriors,L 87-88,L,-1.0,,,14,
+Celtics,18,2026-11-24,Nov 24,at Wizards,W 131-116,W,15.0,,,13,
+Celtics,19,2026-11-27,Nov 27,vs Hawks,L 86-87,L,-1.0,,,12,
+Celtics,20,2026-11-29,Nov 29,at Spurs,L 105-126,L,-21.0,,,11,
+Celtics,21,2026-11-30,Nov 30,at Mavericks,W 125-101,W,24.0,,,10,
+Celtics,22,2026-12-02,Dec 2,vs Hornets,W 105-99,W,6.0,,,9,
+Celtics,23,2026-12-05,Dec 5,at Pistons,W 117-103,W,14.0,,,8,
+Celtics,24,2026-12-08,Dec 8,at Hawks,W 111-97,W,14.0,,,7,
+Celtics,25,2026-12-13,Dec 13,at Nets,W 115-105,W,10.0,,,6,
+Celtics,26,2026-12-14,Dec 14,vs Wizards,W 134-103,W,31.0,,,5,
+Celtics,27,2026-12-16,Dec 16,vs Wizards,W 119-114,W,5.0,,,4,
+Celtics,28,2026-12-18,Dec 18,vs Jazz,W 144-129,W,15.0,,,3,
+Celtics,29,2026-12-20,Dec 20,vs Pistons,W 118-115,W,3.0,,,2,
+Celtics,30,2026-12-23,Dec 23,vs Trail Blazers,W 107-104,W,3.0,,,1,
+Celtics,31,2026-12-25,Dec 25,vs Heat,,,,0.732,73%,,1
+Celtics,32,2026-12-28,Dec 28,vs Cavaliers,,,,0.792,79%,,2
+Celtics,33,2026-12-30,Dec 30,at Bulls,,,,0.724,72%,,3
+Celtics,34,2027-01-01,Jan 1,at Jazz,,,,0.762,76%,,4
+Celtics,35,2027-01-02,Jan 2,at Trail Blazers,,,,0.608,61%,,5
+Celtics,36,2027-01-04,Jan 4,at Suns,,,,0.673,67%,,6
+Celtics,37,2027-01-07,Jan 7,at Lakers,,,,0.498,50%,,7
+Celtics,38,2027-01-09,Jan 9,at Clippers,,,,0.784,78%,,8
+Celtics,39,2027-01-11,Jan 11,vs Rockets,,,,0.604,60%,,9
+Celtics,40,2027-01-13,Jan 13,vs Knicks,,,,0.697,70%,,10
+Celtics,41,2027-01-16,Jan 16,vs Nets,,,,0.858,86%,,11
+Celtics,42,2027-01-18,Jan 18,at Wizards,,,,0.864,86%,,12
+Celtics,43,2027-01-20,Jan 20,vs Pacers,,,,0.83,83%,,13
+Celtics,44,2027-01-21,Jan 21,vs Sixers,,,,0.733,73%,,14
+Celtics,45,2027-01-23,Jan 23,vs Hornets,,,,0.826,83%,,15
+Celtics,46,2027-01-25,Jan 25,vs Raptors,,,,0.82,82%,,16
+Celtics,47,2027-01-27,Jan 27,vs Clippers,,,,0.859,86%,,17
+Celtics,48,2027-01-29,Jan 29,vs Suns,,,,0.776,78%,,18
+Celtics,49,2027-01-31,Jan 31,at Raptors,,,,0.731,73%,,19
+Celtics,50,2027-02-02,Feb 2,vs Lakers,,,,0.625,62%,,20
+Celtics,51,2027-02-04,Feb 4,at Hornets,,,,0.692,69%,,21
+Celtics,52,2027-02-05,Feb 5,at Hawks,,,,0.547,55%,,22
+Celtics,53,2027-02-07,Feb 7,at Sixers,,,,0.673,67%,,23
+Celtics,54,2027-02-09,Feb 9,vs Nuggets,,,,0.698,70%,,24
+Celtics,55,2027-02-10,Feb 10,vs Warriors,,,,0.794,79%,,25
+Celtics,56,2027-02-12,Feb 12,vs Timberwolves,,,,0.692,69%,,26
+Celtics,57,2027-02-14,Feb 14,vs Raptors,,,,0.82,82%,,27
+Celtics,58,2027-02-17,Feb 17,at Thunder,,,,0.616,62%,,28
+Celtics,59,2027-02-18,Feb 18,at Grizzlies,,,,0.635,64%,,29
+Celtics,60,2027-02-26,Feb 26,vs Cavaliers,,,,0.792,79%,,30
+Celtics,61,2027-02-28,Feb 28,at Timberwolves,,,,0.571,57%,,31
+Celtics,62,2027-03-02,Mar 2,at Pacers,,,,0.697,70%,,32
+Celtics,63,2027-03-05,Mar 5,at Pistons,,,,0.602,60%,,33
+Celtics,64,2027-03-07,Mar 7,vs Sixers,,,,0.776,78%,,34
+Celtics,65,2027-03-09,Mar 9,at Bulls,,,,0.675,68%,,35
+Celtics,66,2027-03-11,Mar 11,vs Grizzlies,,,,0.745,74%,,36
+Celtics,67,2027-03-12,Mar 12,vs Thunder,,,,0.682,68%,,37
+Celtics,68,2027-03-14,Mar 14,at Knicks,,,,0.578,58%,,38
+Celtics,69,2027-03-16,Mar 16,vs Kings,,,,0.907,91%,,39
+Celtics,70,2027-03-18,Mar 18,vs Magic,,,,0.779,78%,,40
+Celtics,71,2027-03-21,Mar 21,vs Pelicans,,,,0.887,89%,,41
+Celtics,72,2027-03-23,Mar 23,at Nets,,,,0.783,78%,,42
+Celtics,73,2027-03-24,Mar 24,vs Spurs,,,,0.487,49%,,43
+Celtics,74,2027-03-27,Mar 27,at Heat,,,,0.618,62%,,44
+Celtics,75,2027-03-28,Mar 28,at Pelicans,,,,0.787,79%,,45
+Celtics,76,2027-03-30,Mar 30,at Pacers,,,,0.743,74%,,46
+Celtics,77,2027-04-01,Apr 1,at Cavaliers,,,,0.694,69%,,47
+Celtics,78,2027-04-02,Apr 2,vs Heat,,,,0.684,68%,,48
+Celtics,79,2027-04-04,Apr 4,at Knicks,,,,0.578,58%,,49
+Celtics,80,2027-04-07,Apr 7,at Magic,,,,0.677,68%,,50
+Celtics,81,2027-04-09,Apr 9,at Hawks,,,,0.603,60%,,51
+Celtics,82,2027-04-11,Apr 11,vs Bucks,,,,0.912,91%,,52
+Clippers,1,2026-10-21,Oct 21,vs Kings,W 121-96,W,25.0,,,29,
+Clippers,2,2026-10-23,Oct 23,at Lakers,L 117-125,L,-8.0,,,28,
+Clippers,3,2026-10-25,Oct 25,at Thunder,L 101-108,L,-7.0,,,27,
+Clippers,4,2026-10-28,Oct 28,vs Lakers,L 87-103,L,-16.0,,,26,
+Clippers,5,2026-10-30,Oct 30,at Timberwolves,L 101-127,L,-26.0,,,25,
+Clippers,6,2026-11-01,Nov 1,at Warriors,L 112-124,L,-12.0,,,24,
+Clippers,7,2026-11-02,Nov 2,vs Raptors,L 118-125,L,-7.0,,,23,
+Clippers,8,2026-11-04,Nov 4,vs Heat,L 116-117,L,-1.0,,,22,
+Clippers,9,2026-11-08,Nov 8,vs Pelicans,W 139-123,W,16.0,,,21,
+Clippers,10,2026-11-10,Nov 10,at Suns,L 110-133,L,-23.0,,,20,
+Clippers,11,2026-11-13,Nov 13,vs Thunder,W 113-112,W,1.0,,,19,
+Clippers,12,2026-11-15,Nov 15,vs Hornets,W 113-105,W,8.0,,,18,
+Clippers,13,2026-11-17,Nov 17,vs Jazz,L 107-132,L,-25.0,,,17,
+Clippers,14,2026-11-19,Nov 19,at Spurs,L 112-124,L,-12.0,,,16,
+Clippers,15,2026-11-21,Nov 21,at Mavericks,L 100-110,L,-10.0,,,15,
+Clippers,16,2026-11-23,Nov 23,at Rockets,L 104-116,L,-12.0,,,14,
+Clippers,17,2026-11-25,Nov 25,at Grizzlies,L 97-115,L,-18.0,,,13,
+Clippers,18,2026-11-27,Nov 27,vs Pelicans,L 104-105,L,-1.0,,,12,
+Clippers,19,2026-11-29,Nov 29,at Warriors,L 103-105,L,-2.0,,,11,
+Clippers,20,2026-12-01,Dec 1,at Suns,W 104-94,W,10.0,,,10,
+Clippers,21,2026-12-02,Dec 2,vs Timberwolves,L 122-124,L,-2.0,,,9,
+Clippers,22,2026-12-06,Dec 6,at Timberwolves,L 104-105,L,-1.0,,,8,
+Clippers,23,2026-12-10,Dec 10,vs Rockets,L 113-127,L,-14.0,,,7,
+Clippers,24,2026-12-13,Dec 13,at Spurs,L 106-111,L,-5.0,,,6,
+Clippers,25,2026-12-16,Dec 16,at Hornets,L 86-109,L,-23.0,,,5,
+Clippers,26,2026-12-18,Dec 18,at Heat,L 106-117,L,-11.0,,,4,
+Clippers,27,2026-12-20,Dec 20,vs Pacers,L 124-132,L,-8.0,,,3,
+Clippers,28,2026-12-21,Dec 21,vs Nuggets,L 88-126,L,-38.0,,,2,
+Clippers,29,2026-12-23,Dec 23,vs Warriors,W 114-109,W,5.0,,,1,
+Clippers,30,2026-12-26,Dec 26,vs Grizzlies,,,,0.383,38%,,1
+Clippers,31,2026-12-27,Dec 27,vs Sixers,,,,0.369,37%,,2
+Clippers,32,2026-12-29,Dec 29,at Pacers,,,,0.329,33%,,3
+Clippers,33,2026-12-31,Dec 31,at Cavaliers,,,,0.277,28%,,4
+Clippers,34,2027-01-01,Jan 1,at Raptors,,,,0.314,31%,,5
+Clippers,35,2027-01-03,Jan 3,at Wizards,,,,0.518,52%,,6
+Clippers,36,2027-01-05,Jan 5,at Magic,,,,0.308,31%,,7
+Clippers,37,2027-01-07,Jan 7,at Bucks,,,,0.568,57%,,8
+Clippers,38,2027-01-09,Jan 9,vs Celtics,,,,0.216,22%,,9
+Clippers,39,2027-01-11,Jan 11,vs Lakers,,,,0.262,26%,,10
+Clippers,40,2027-01-14,Jan 14,at Kings,,,,0.551,55%,,11
+Clippers,41,2027-01-15,Jan 15,vs Magic,,,,0.428,43%,,12
+Clippers,42,2027-01-18,Jan 18,vs Suns,,,,0.424,42%,,13
+Clippers,43,2027-01-20,Jan 20,at Jazz,,,,0.461,46%,,14
+Clippers,44,2027-01-22,Jan 22,vs Wizards,,,,0.694,69%,,15
+Clippers,45,2027-01-24,Jan 24,at Knicks,,,,0.226,23%,,16
+Clippers,46,2027-01-25,Jan 25,at Sixers,,,,0.258,26%,,17
+Clippers,47,2027-01-27,Jan 27,at Celtics,,,,0.141,14%,,18
+Clippers,48,2027-01-29,Jan 29,at Nets,,,,0.434,43%,,19
+Clippers,49,2027-02-02,Feb 2,vs Spurs,,,,0.243,24%,,20
+Clippers,50,2027-02-03,Feb 3,vs Warriors,,,,0.394,39%,,21
+Clippers,51,2027-02-05,Feb 5,at Nuggets,,,,0.269,27%,,22
+Clippers,52,2027-02-07,Feb 7,at Mavericks,,,,0.334,33%,,23
+Clippers,53,2027-02-09,Feb 9,vs Pistons,,,,0.351,35%,,24
+Clippers,54,2027-02-10,Feb 10,at Lakers,,,,0.143,14%,,25
+Clippers,55,2027-02-12,Feb 12,at Grizzlies,,,,0.27,27%,,26
+Clippers,56,2027-02-14,Feb 14,at Pelicans,,,,0.497,50%,,27
+Clippers,57,2027-02-16,Feb 16,vs Rockets,,,,0.245,24%,,28
+Clippers,58,2027-02-17,Feb 17,vs Bulls,,,,0.427,43%,,29
+Clippers,59,2027-02-25,Feb 25,vs Jazz,,,,0.534,53%,,30
+Clippers,60,2027-02-28,Feb 28,vs Trail Blazers,,,,0.411,41%,,31
+Clippers,61,2027-03-02,Mar 2,at Trail Blazers,,,,0.293,29%,,32
+Clippers,62,2027-03-04,Mar 4,vs Nets,,,,0.619,62%,,33
+Clippers,63,2027-03-06,Mar 6,at Kings,,,,0.551,55%,,34
+Clippers,64,2027-03-08,Mar 8,vs Rockets,,,,0.29,29%,,35
+Clippers,65,2027-03-10,Mar 10,vs Knicks,,,,0.329,33%,,36
+Clippers,66,2027-03-11,Mar 11,vs Cavaliers,,,,0.339,34%,,37
+Clippers,67,2027-03-13,Mar 13,at Trail Blazers,,,,0.293,29%,,38
+Clippers,68,2027-03-16,Mar 16,vs Nuggets,,,,0.329,33%,,39
+Clippers,69,2027-03-18,Mar 18,vs Grizzlies,,,,0.439,44%,,40
+Clippers,70,2027-03-20,Mar 20,vs Hawks,,,,0.406,41%,,41
+Clippers,71,2027-03-22,Mar 22,vs Mavericks,,,,0.458,46%,,42
+Clippers,72,2027-03-24,Mar 24,vs Bucks,,,,0.689,69%,,43
+Clippers,73,2027-03-26,Mar 26,at Thunder,,,,0.254,25%,,44
+Clippers,74,2027-03-27,Mar 27,at Bulls,,,,0.26,26%,,45
+Clippers,75,2027-03-29,Mar 29,at Pistons,,,,0.243,24%,,46
+Clippers,76,2027-03-31,Mar 31,at Hawks,,,,0.244,24%,,47
+Clippers,77,2027-04-02,Apr 2,vs Spurs,,,,0.203,20%,,48
+Clippers,78,2027-04-04,Apr 4,vs Suns,,,,0.424,42%,,49
+Clippers,79,2027-04-06,Apr 6,vs Timberwolves,,,,0.323,32%,,50
+Clippers,80,2027-04-08,Apr 8,at Nuggets,,,,0.226,23%,,51
+Clippers,81,2027-04-09,Apr 9,at Jazz,,,,0.405,40%,,52
+Clippers,82,2027-04-11,Apr 11,vs Kings,,,,0.674,67%,,53
+Grizzlies,1,2026-10-21,Oct 21,vs Jazz,W 123-103,W,20.0,,,32,
+Grizzlies,2,2026-10-23,Oct 23,at Warriors,W 111-108,W,3.0,,,31,
+Grizzlies,3,2026-10-25,Oct 25,at Kings,W 123-112,W,11.0,,,30,
+Grizzlies,4,2026-10-26,Oct 26,at Jazz,W 110-105,W,5.0,,,29,
+Grizzlies,5,2026-10-29,Oct 29,at Trail Blazers,W 124-103,W,21.0,,,28,
+Grizzlies,6,2026-10-31,Oct 31,vs Kings,W 136-105,W,31.0,,,27,
+Grizzlies,7,2026-11-02,Nov 2,vs Pelicans,L 134-135,L,-1.0,,,26,
+Grizzlies,8,2026-11-04,Nov 4,vs Pacers,L 103-107,L,-4.0,,,25,
+Grizzlies,9,2026-11-06,Nov 6,vs Thunder,L 97-128,L,-31.0,,,24,
+Grizzlies,10,2026-11-09,Nov 9,at Raptors,W 118-102,W,16.0,,,23,
+Grizzlies,11,2026-11-11,Nov 11,vs Nuggets,L 118-123,L,-5.0,,,22,
+Grizzlies,12,2026-11-13,Nov 13,at Pelicans,W 142-111,W,31.0,,,21,
+Grizzlies,13,2026-11-14,Nov 14,vs Nets,W 129-110,W,19.0,,,20,
+Grizzlies,14,2026-11-16,Nov 16,at Wizards,W 136-120,W,16.0,,,19,
+Grizzlies,15,2026-11-18,Nov 18,at Cavaliers,W 124-121,W,3.0,,,18,
+Grizzlies,16,2026-11-19,Nov 19,vs Warriors,W 126-98,W,28.0,,,17,
+Grizzlies,17,2026-11-21,Nov 21,at Timberwolves,L 95-104,L,-9.0,,,16,
+Grizzlies,18,2026-11-23,Nov 23,at Hornets,W 117-111,W,6.0,,,15,
+Grizzlies,19,2026-11-25,Nov 25,vs Clippers,W 115-97,W,18.0,,,14,
+Grizzlies,20,2026-11-27,Nov 27,at Timberwolves,W 114-109,W,5.0,,,13,
+Grizzlies,21,2026-11-29,Nov 29,vs Lakers,L 95-103,L,-8.0,,,12,
+Grizzlies,22,2026-12-01,Dec 1,at Sixers,L 97-103,L,-6.0,,,11,
+Grizzlies,23,2026-12-02,Dec 2,at Pistons,L 89-97,L,-8.0,,,10,
+Grizzlies,24,2026-12-05,Dec 5,at Trail Blazers,W 102-88,W,14.0,,,9,
+Grizzlies,25,2026-12-08,Dec 8,vs Spurs,L 91-109,L,-18.0,,,8,
+Grizzlies,26,2026-12-12,Dec 12,vs Bucks,W 136-103,W,33.0,,,7,
+Grizzlies,27,2026-12-14,Dec 14,vs Warriors,W 135-129,W,6.0,,,6,
+Grizzlies,28,2026-12-16,Dec 16,vs Heat,W 113-106,W,7.0,,,5,
+Grizzlies,29,2026-12-18,Dec 18,vs Rockets,L 104-131,L,-27.0,,,4,
+Grizzlies,30,2026-12-20,Dec 20,vs Suns,L 96-105,L,-9.0,,,3,
+Grizzlies,31,2026-12-21,Dec 21,at Pelicans,W 102-90,W,12.0,,,2,
+Grizzlies,32,2026-12-23,Dec 23,vs Raptors,W 141-104,W,37.0,,,1,
+Grizzlies,33,2026-12-26,Dec 26,at Clippers,,,,0.617,62%,,1
+Grizzlies,34,2026-12-27,Dec 27,at Lakers,,,,0.259,26%,,2
+Grizzlies,35,2026-12-29,Dec 29,vs Spurs,,,,0.347,35%,,3
+Grizzlies,36,2027-01-03,Jan 3,at Magic,,,,0.482,48%,,4
+Grizzlies,37,2027-01-05,Jan 5,at Heat,,,,0.418,42%,,5
+Grizzlies,38,2027-01-07,Jan 7,at Rockets,,,,0.287,29%,,6
+Grizzlies,39,2027-01-08,Jan 8,at Spurs,,,,0.201,20%,,7
+Grizzlies,40,2027-01-10,Jan 10,vs Mavericks,,,,0.583,58%,,8
+Grizzlies,41,2027-01-12,Jan 12,vs Mavericks,,,,0.583,58%,,9
+Grizzlies,42,2027-01-14,Jan 14,at Nuggets,,,,0.379,38%,,10
+Grizzlies,43,2027-01-16,Jan 16,vs Cavaliers,,,,0.629,63%,,11
+Grizzlies,44,2027-01-18,Jan 18,vs Rockets,,,,0.404,40%,,12
+Grizzlies,45,2027-01-20,Jan 20,at Suns,,,,0.477,48%,,13
+Grizzlies,46,2027-01-22,Jan 22,at Thunder,,,,0.416,42%,,14
+Grizzlies,47,2027-01-25,Jan 25,vs Timberwolves,,,,0.556,56%,,15
+Grizzlies,48,2027-01-28,Jan 28,at Thunder,,,,0.416,42%,,16
+Grizzlies,49,2027-01-30,Jan 30,at Jazz,,,,0.587,59%,,17
+Grizzlies,50,2027-02-01,Feb 1,at Bucks,,,,0.733,73%,,18
+Grizzlies,51,2027-02-03,Feb 3,vs Sixers,,,,0.606,61%,,19
+Grizzlies,52,2027-02-06,Feb 6,vs Trail Blazers,,,,0.593,59%,,20
+Grizzlies,53,2027-02-08,Feb 8,vs Trail Blazers,,,,0.593,59%,,21
+Grizzlies,54,2027-02-10,Feb 10,vs Magic,,,,0.61,61%,,22
+Grizzlies,55,2027-02-12,Feb 12,vs Clippers,,,,0.73,73%,,23
+Grizzlies,56,2027-02-15,Feb 15,vs Knicks,,,,0.506,51%,,24
+Grizzlies,57,2027-02-17,Feb 17,vs Spurs,,,,0.347,35%,,25
+Grizzlies,58,2027-02-18,Feb 18,vs Celtics,,,,0.365,36%,,26
+Grizzlies,59,2027-02-26,Feb 26,at Spurs,,,,0.24,24%,,27
+Grizzlies,60,2027-02-27,Feb 27,vs Kings,,,,0.774,77%,,28
+Grizzlies,61,2027-03-02,Mar 2,at Knicks,,,,0.378,38%,,29
+Grizzlies,62,2027-03-04,Mar 4,at Hawks,,,,0.459,46%,,30
+Grizzlies,63,2027-03-06,Mar 6,vs Pelicans,,,,0.814,81%,,31
+Grizzlies,64,2027-03-08,Mar 8,vs Hawks,,,,0.531,53%,,32
+Grizzlies,65,2027-03-09,Mar 9,at Mavericks,,,,0.454,45%,,33
+Grizzlies,66,2027-03-11,Mar 11,at Celtics,,,,0.255,26%,,34
+Grizzlies,67,2027-03-13,Mar 13,at Bulls,,,,0.48,48%,,35
+Grizzlies,68,2027-03-15,Mar 15,vs Suns,,,,0.606,61%,,36
+Grizzlies,69,2027-03-17,Mar 17,at Warriors,,,,0.561,56%,,37
+Grizzlies,70,2027-03-18,Mar 18,at Clippers,,,,0.561,56%,,38
+Grizzlies,71,2027-03-20,Mar 20,vs Thunder,,,,0.545,55%,,39
+Grizzlies,72,2027-03-22,Mar 22,vs Hornets,,,,0.627,63%,,40
+Grizzlies,73,2027-03-24,Mar 24,at Pacers,,,,0.506,51%,,41
+Grizzlies,74,2027-03-25,Mar 25,vs Bulls,,,,0.609,61%,,42
+Grizzlies,75,2027-03-28,Mar 28,at Nets,,,,0.615,62%,,43
+Grizzlies,76,2027-03-30,Mar 30,vs Lakers,,,,0.425,42%,,44
+Grizzlies,77,2027-04-02,Apr 2,at Rockets,,,,0.287,29%,,45
+Grizzlies,78,2027-04-04,Apr 4,at Nuggets,,,,0.379,38%,,46
+Grizzlies,79,2027-04-06,Apr 6,vs Pistons,,,,0.53,53%,,47
+Grizzlies,80,2027-04-07,Apr 7,vs Wizards,,,,0.75,75%,,48
+Grizzlies,81,2027-04-09,Apr 9,at Suns,,,,0.477,48%,,49
+Grizzlies,82,2027-04-11,Apr 11,at Mavericks,,,,0.454,45%,,50
+Hawks,1,2026-10-21,Oct 21,at Magic,W 132-125,W,7.0,,,29,
+Hawks,2,2026-10-23,Oct 23,at Hornets,W 128-81,W,47.0,,,28,
+Hawks,3,2026-10-24,Oct 24,vs Rockets,L 114-121,L,-7.0,,,27,
+Hawks,4,2026-10-26,Oct 26,at Rockets,L 110-120,L,-10.0,,,26,
+Hawks,5,2026-10-28,Oct 28,vs Heat,L 117-129,L,-12.0,,,25,
+Hawks,6,2026-10-29,Oct 29,vs Cavaliers,W 114-111,W,3.0,,,24,
+Hawks,7,2026-10-31,Oct 31,at Pelicans,L 99-121,L,-22.0,,,23,
+Hawks,8,2026-11-02,Nov 2,at Pacers,W 108-104,W,4.0,,,22,
+Hawks,9,2026-11-04,Nov 4,at Wizards,W 120-105,W,15.0,,,21,
+Hawks,10,2026-11-06,Nov 6,vs Wizards,W 139-132,W,7.0,,,20,
+Hawks,11,2026-11-07,Nov 7,vs Nets,W 124-121,W,3.0,,,19,
+Hawks,12,2026-11-09,Nov 9,vs Lakers,L 114-124,L,-10.0,,,18,
+Hawks,13,2026-11-13,Nov 13,at Bulls,L 117-125,L,-8.0,,,17,
+Hawks,14,2026-11-15,Nov 15,at Bucks,W 113-106,W,7.0,,,16,
+Hawks,15,2026-11-18,Nov 18,at Thunder,W 117-112,W,5.0,,,15,
+Hawks,16,2026-11-20,Nov 20,vs Hornets,W 111-97,W,14.0,,,14,
+Hawks,17,2026-11-22,Nov 22,vs Pistons,W 107-97,W,10.0,,,13,
+Hawks,18,2026-11-27,Nov 27,at Celtics,W 87-86,W,1.0,,,12,
+Hawks,19,2026-11-29,Nov 29,at Knicks,W 132-108,W,24.0,,,11,
+Hawks,20,2026-12-01,Dec 1,at Heat,L 100-105,L,-5.0,,,10,
+Hawks,21,2026-12-02,Dec 2,vs Pacers,L 119-127,L,-8.0,,,9,
+Hawks,22,2026-12-04,Dec 4,vs Sixers,W 107-98,W,9.0,,,8,
+Hawks,23,2026-12-08,Dec 8,vs Celtics,L 97-111,L,-14.0,,,7,
+Hawks,24,2026-12-12,Dec 12,at Trail Blazers,W 121-114,W,7.0,,,6,
+Hawks,25,2026-12-14,Dec 14,at Suns,L 106-124,L,-18.0,,,5,
+Hawks,26,2026-12-17,Dec 17,at Nuggets,W 122-115,W,7.0,,,4,
+Hawks,27,2026-12-19,Dec 19,vs Magic,W 99-91,W,8.0,,,3,
+Hawks,28,2026-12-20,Dec 20,vs Thunder,L 110-120,L,-10.0,,,2,
+Hawks,29,2026-12-23,Dec 23,vs Pistons,W 129-102,W,27.0,,,1,
+Hawks,30,2026-12-26,Dec 26,vs Hornets,,,,0.657,66%,,1
+Hawks,31,2026-12-27,Dec 27,at Spurs,,,,0.223,22%,,2
+Hawks,32,2026-12-29,Dec 29,vs Bulls,,,,0.64,64%,,3
+Hawks,33,2026-12-31,Dec 31,vs Bucks,,,,0.841,84%,,4
+Hawks,34,2027-01-02,Jan 2,vs Mavericks,,,,0.669,67%,,5
+Hawks,35,2027-01-04,Jan 4,at Sixers,,,,0.511,51%,,6
+Hawks,36,2027-01-05,Jan 5,at Hornets,,,,0.475,48%,,7
+Hawks,37,2027-01-07,Jan 7,vs Pacers,,,,0.712,71%,,8
+Hawks,38,2027-01-10,Jan 10,vs Spurs,,,,0.378,38%,,9
+Hawks,39,2027-01-11,Jan 11,at Wizards,,,,0.671,67%,,10
+Hawks,40,2027-01-13,Jan 13,vs Cavaliers,,,,0.606,61%,,11
+Hawks,41,2027-01-15,Jan 15,vs Warriors,,,,0.661,66%,,12
+Hawks,42,2027-01-18,Jan 18,vs Sixers,,,,0.638,64%,,13
+Hawks,43,2027-01-20,Jan 20,vs Trail Blazers,,,,0.677,68%,,14
+Hawks,44,2027-01-22,Jan 22,vs Knicks,,,,0.539,54%,,15
+Hawks,45,2027-01-23,Jan 23,at Heat,,,,0.395,40%,,16
+Hawks,46,2027-01-26,Jan 26,at Pistons,,,,0.434,43%,,17
+Hawks,47,2027-01-28,Jan 28,at Knicks,,,,0.41,41%,,18
+Hawks,48,2027-01-30,Jan 30,at Bucks,,,,0.758,76%,,19
+Hawks,49,2027-02-01,Feb 1,vs Wizards,,,,0.812,81%,,20
+Hawks,50,2027-02-03,Feb 3,at Pacers,,,,0.539,54%,,21
+Hawks,51,2027-02-05,Feb 5,vs Celtics,,,,0.453,45%,,22
+Hawks,52,2027-02-07,Feb 7,vs Nuggets,,,,0.54,54%,,23
+Hawks,53,2027-02-08,Feb 8,vs Heat,,,,0.524,52%,,24
+Hawks,54,2027-02-10,Feb 10,vs Pelicans,,,,0.799,80%,,25
+Hawks,55,2027-02-12,Feb 12,vs Suns,,,,0.637,64%,,26
+Hawks,56,2027-02-14,Feb 14,vs Kings,,,,0.861,86%,,27
+Hawks,57,2027-02-16,Feb 16,vs Raptors,,,,0.699,70%,,28
+Hawks,58,2027-02-17,Feb 17,at Nets,,,,0.592,59%,,29
+Hawks,59,2027-02-25,Feb 25,at Bulls,,,,0.514,51%,,30
+Hawks,60,2027-02-26,Feb 26,at Raptors,,,,0.522,52%,,31
+Hawks,61,2027-02-28,Feb 28,at Magic,,,,0.515,52%,,32
+Hawks,62,2027-03-03,Mar 3,vs Bulls,,,,0.64,64%,,33
+Hawks,63,2027-03-04,Mar 4,vs Grizzlies,,,,0.541,54%,,34
+Hawks,64,2027-03-06,Mar 6,at Cavaliers,,,,0.478,48%,,35
+Hawks,65,2027-03-08,Mar 8,at Grizzlies,,,,0.469,47%,,36
+Hawks,66,2027-03-10,Mar 10,at Timberwolves,,,,0.404,40%,,37
+Hawks,67,2027-03-11,Mar 11,vs Nets,,,,0.71,71%,,38
+Hawks,68,2027-03-13,Mar 13,vs Magic,,,,0.642,64%,,39
+Hawks,69,2027-03-15,Mar 15,at Mavericks,,,,0.488,49%,,40
+Hawks,70,2027-03-17,Mar 17,at Jazz,,,,0.619,62%,,41
+Hawks,71,2027-03-19,Mar 19,at Lakers,,,,0.335,34%,,42
+Hawks,72,2027-03-20,Mar 20,at Clippers,,,,0.594,59%,,43
+Hawks,73,2027-03-22,Mar 22,at Warriors,,,,0.537,54%,,44
+Hawks,74,2027-03-24,Mar 24,at Kings,,,,0.746,75%,,45
+Hawks,75,2027-03-27,Mar 27,vs Jazz,,,,0.732,73%,,46
+Hawks,76,2027-03-29,Mar 29,vs Timberwolves,,,,0.589,59%,,47
+Hawks,77,2027-03-31,Mar 31,vs Clippers,,,,0.756,76%,,48
+Hawks,78,2027-04-02,Apr 2,at Raptors,,,,0.579,58%,,49
+Hawks,79,2027-04-04,Apr 4,at Sixers,,,,0.511,51%,,50
+Hawks,80,2027-04-06,Apr 6,vs Knicks,,,,0.539,54%,,51
+Hawks,81,2027-04-09,Apr 9,vs Celtics,,,,0.397,40%,,52
+Hawks,82,2027-04-11,Apr 11,at Cavaliers,,,,0.478,48%,,53
+Heat,1,2026-10-21,Oct 21,vs Timberwolves,L 106-131,L,-25.0,,,30,
+Heat,2,2026-10-23,Oct 23,vs Pistons,L 111-128,L,-17.0,,,29,
+Heat,3,2026-10-24,Oct 24,at Hornets,L 110-115,L,-5.0,,,28,
+Heat,4,2026-10-26,Oct 26,vs Mavericks,L 109-113,L,-4.0,,,27,
+Heat,5,2026-10-28,Oct 28,at Hawks,W 129-117,W,12.0,,,26,
+Heat,6,2026-10-30,Oct 30,vs Pacers,W 145-125,W,20.0,,,25,
+Heat,7,2026-11-02,Nov 2,at Lakers,L 117-138,L,-21.0,,,24,
+Heat,8,2026-11-04,Nov 4,at Clippers,W 117-116,W,1.0,,,23,
+Heat,9,2026-11-05,Nov 5,at Warriors,L 100-120,L,-20.0,,,22,
+Heat,10,2026-11-08,Nov 8,at Kings,W 114-108,W,6.0,,,21,
+Heat,11,2026-11-10,Nov 10,at Jazz,W 115-109,W,6.0,,,20,
+Heat,12,2026-11-13,Nov 13,vs Cavaliers,W 133-121,W,12.0,,,19,
+Heat,13,2026-11-14,Nov 14,vs Pistons,W 137-117,W,20.0,,,18,
+Heat,14,2026-11-16,Nov 16,vs Rockets,W 128-110,W,18.0,,,17,
+Heat,15,2026-11-18,Nov 18,vs Bucks,W 137-130,W,7.0,,,16,
+Heat,16,2026-11-22,Nov 22,vs Thunder,W 123-113,W,10.0,,,15,
+Heat,17,2026-11-25,Nov 25,at Sixers,L 104-111,L,-7.0,,,14,
+Heat,18,2026-11-27,Nov 27,at Knicks,W 108-105,W,3.0,,,13,
+Heat,19,2026-11-29,Nov 29,at Cavaliers,W 124-119,W,5.0,,,12,
+Heat,20,2026-12-01,Dec 1,vs Hawks,W 105-100,W,5.0,,,11,
+Heat,21,2026-12-03,Dec 3,vs Wizards,W 125-121,W,4.0,,,10,
+Heat,22,2026-12-07,Dec 7,at Pacers,L 110-138,L,-28.0,,,9,
+Heat,23,2026-12-10,Dec 10,vs Cavaliers,W 139-89,W,50.0,,,8,
+Heat,24,2026-12-12,Dec 12,vs Knicks,W 104-98,W,6.0,,,7,
+Heat,25,2026-12-14,Dec 14,at Bulls,W 125-120,W,5.0,,,6,
+Heat,26,2026-12-16,Dec 16,at Grizzlies,L 106-113,L,-7.0,,,5,
+Heat,27,2026-12-18,Dec 18,vs Clippers,W 117-106,W,11.0,,,4,
+Heat,28,2026-12-20,Dec 20,vs Kings,W 119-107,W,12.0,,,3,
+Heat,29,2026-12-21,Dec 21,vs Bulls,W 128-122,W,6.0,,,2,
+Heat,30,2026-12-23,Dec 23,vs Bulls,L 110-143,L,-33.0,,,1,
+Heat,31,2026-12-25,Dec 25,at Celtics,,,,0.268,27%,,1
+Heat,32,2026-12-27,Dec 27,vs Hornets,,,,0.693,69%,,2
+Heat,33,2026-12-29,Dec 29,at Mavericks,,,,0.471,47%,,3
+Heat,34,2026-12-31,Dec 31,at Thunder,,,,0.433,43%,,4
+Heat,35,2027-01-02,Jan 2,at Pelicans,,,,0.689,69%,,5
+Heat,36,2027-01-05,Jan 5,vs Grizzlies,,,,0.582,58%,,6
+Heat,37,2027-01-07,Jan 7,at Nets,,,,0.683,68%,,7
+Heat,38,2027-01-08,Jan 8,at Sixers,,,,0.437,44%,,8
+Heat,39,2027-01-10,Jan 10,vs Pelicans,,,,0.788,79%,,9
+Heat,40,2027-01-12,Jan 12,vs Nets,,,,0.784,78%,,10
+Heat,41,2027-01-14,Jan 14,at Knicks,,,,0.45,45%,,11
+Heat,42,2027-01-15,Jan 15,at Raptors,,,,0.506,51%,,12
+Heat,43,2027-01-17,Jan 17,vs Warriors,,,,0.646,65%,,13
+Heat,44,2027-01-19,Jan 19,vs Trail Blazers,,,,0.61,61%,,14
+Heat,45,2027-01-20,Jan 20,at Spurs,,,,0.212,21%,,15
+Heat,46,2027-01-23,Jan 23,vs Hawks,,,,0.605,60%,,16
+Heat,47,2027-01-25,Jan 25,at Nets,,,,0.631,63%,,17
+Heat,48,2027-01-28,Jan 28,at Bucks,,,,0.746,75%,,18
+Heat,49,2027-01-30,Jan 30,vs Sixers,,,,0.622,62%,,19
+Heat,50,2027-02-01,Feb 1,at Pacers,,,,0.523,52%,,20
+Heat,51,2027-02-02,Feb 2,vs Hornets,,,,0.588,59%,,21
+Heat,52,2027-02-04,Feb 4,vs Bucks,,,,0.832,83%,,22
+Heat,53,2027-02-06,Feb 6,at Timberwolves,,,,0.388,39%,,23
+Heat,54,2027-02-08,Feb 8,at Hawks,,,,0.476,48%,,24
+Heat,55,2027-02-10,Feb 10,at Wizards,,,,0.706,71%,,25
+Heat,56,2027-02-12,Feb 12,at Magic,,,,0.499,50%,,26
+Heat,57,2027-02-14,Feb 14,vs Nets,,,,0.742,74%,,27
+Heat,58,2027-02-15,Feb 15,vs Spurs,,,,0.311,31%,,28
+Heat,59,2027-02-17,Feb 17,at Wizards,,,,0.706,71%,,29
+Heat,60,2027-02-25,Feb 25,at Pistons,,,,0.418,42%,,30
+Heat,61,2027-02-28,Feb 28,at Rockets,,,,0.301,30%,,31
+Heat,62,2027-03-02,Mar 2,vs Raptors,,,,0.685,68%,,32
+Heat,63,2027-03-03,Mar 3,vs Raptors,,,,0.685,68%,,33
+Heat,64,2027-03-06,Mar 6,vs Pacers,,,,0.648,65%,,34
+Heat,65,2027-03-08,Mar 8,vs Suns,,,,0.622,62%,,35
+Heat,66,2027-03-10,Mar 10,vs Magic,,,,0.678,68%,,36
+Heat,67,2027-03-12,Mar 12,at Bucks,,,,0.787,79%,,37
+Heat,68,2027-03-14,Mar 14,at Nuggets,,,,0.395,40%,,38
+Heat,69,2027-03-17,Mar 17,at Trail Blazers,,,,0.539,54%,,39
+Heat,70,2027-03-19,Mar 19,at Suns,,,,0.494,49%,,40
+Heat,71,2027-03-21,Mar 21,vs Nuggets,,,,0.58,58%,,41
+Heat,72,2027-03-23,Mar 23,vs Lakers,,,,0.442,44%,,42
+Heat,73,2027-03-25,Mar 25,vs Jazz,,,,0.719,72%,,43
+Heat,74,2027-03-27,Mar 27,vs Celtics,,,,0.382,38%,,44
+Heat,75,2027-03-29,Mar 29,at Cavaliers,,,,0.462,46%,,45
+Heat,76,2027-03-30,Mar 30,at Hornets,,,,0.459,46%,,46
+Heat,77,2027-04-02,Apr 2,at Celtics,,,,0.316,32%,,47
+Heat,78,2027-04-04,Apr 4,at Pistons,,,,0.418,42%,,48
+Heat,79,2027-04-05,Apr 5,at Magic,,,,0.442,44%,,49
+Heat,80,2027-04-08,Apr 8,vs Sixers,,,,0.622,62%,,50
+Heat,81,2027-04-09,Apr 9,vs Wizards,,,,0.762,76%,,51
+Heat,82,2027-04-11,Apr 11,vs Magic,,,,0.626,63%,,52
+Hornets,1,2026-10-21,Oct 21,at Nets,W 110-103,W,7.0,,,29,
+Hornets,2,2026-10-23,Oct 23,vs Hawks,L 81-128,L,-47.0,,,28,
+Hornets,3,2026-10-24,Oct 24,vs Heat,W 115-110,W,5.0,,,27,
+Hornets,4,2026-10-26,Oct 26,vs Wizards,W 110-103,W,7.0,,,26,
+Hornets,5,2026-10-28,Oct 28,at Pistons,L 89-97,L,-8.0,,,25,
+Hornets,6,2026-10-30,Oct 30,at Wizards,L 79-95,L,-16.0,,,24,
+Hornets,7,2026-10-31,Oct 31,vs Sixers,L 104-109,L,-5.0,,,23,
+Hornets,8,2026-11-02,Nov 2,vs Pistons,L 91-124,L,-33.0,,,22,
+Hornets,9,2026-11-04,Nov 4,at Nets,L 104-114,L,-10.0,,,21,
+Hornets,10,2026-11-06,Nov 6,vs Celtics,L 80-119,L,-39.0,,,20,
+Hornets,11,2026-11-09,Nov 9,vs Cavaliers,W 124-112,W,12.0,,,19,
+Hornets,12,2026-11-12,Nov 12,at Suns,L 96-101,L,-5.0,,,18,
+Hornets,13,2026-11-15,Nov 15,at Clippers,L 105-113,L,-8.0,,,17,
+Hornets,14,2026-11-17,Nov 17,at Lakers,L 114-118,L,-4.0,,,16,
+Hornets,15,2026-11-20,Nov 20,at Hawks,L 97-111,L,-14.0,,,15,
+Hornets,16,2026-11-23,Nov 23,vs Grizzlies,L 111-117,L,-6.0,,,14,
+Hornets,17,2026-11-25,Nov 25,vs Bulls,L 105-107,L,-2.0,,,13,
+Hornets,18,2026-11-28,Nov 28,vs Nets,L 116-118,L,-2.0,,,12,
+Hornets,19,2026-11-30,Nov 30,vs Wizards,W 115-103,W,12.0,,,11,
+Hornets,20,2026-12-02,Dec 2,at Celtics,L 99-105,L,-6.0,,,10,
+Hornets,21,2026-12-07,Dec 7,at Raptors,L 111-117,L,-6.0,,,9,
+Hornets,22,2026-12-10,Dec 10,vs Knicks,L 103-114,L,-11.0,,,8,
+Hornets,23,2026-12-12,Dec 12,at Wizards,W 96-90,W,6.0,,,7,
+Hornets,24,2026-12-14,Dec 14,vs Raptors,W 110-99,W,11.0,,,6,
+Hornets,25,2026-12-16,Dec 16,vs Clippers,W 109-86,W,23.0,,,5,
+Hornets,26,2026-12-18,Dec 18,vs Thunder,W 121-109,W,12.0,,,4,
+Hornets,27,2026-12-19,Dec 19,vs Trail Blazers,L 108-119,L,-11.0,,,3,
+Hornets,28,2026-12-21,Dec 21,vs Sixers,W 107-96,W,11.0,,,2,
+Hornets,29,2026-12-23,Dec 23,at Magic,W 129-114,W,15.0,,,1,
+Hornets,30,2026-12-26,Dec 26,at Hawks,,,,0.343,34%,,1
+Hornets,31,2026-12-27,Dec 27,at Heat,,,,0.307,31%,,2
+Hornets,32,2026-12-29,Dec 29,vs Magic,,,,0.547,55%,,3
+Hornets,33,2026-12-31,Dec 31,vs Spurs,,,,0.291,29%,,4
+Hornets,34,2027-01-02,Jan 2,vs Cavaliers,,,,0.51,51%,,5
+Hornets,35,2027-01-03,Jan 3,at Bucks,,,,0.628,63%,,6
+Hornets,36,2027-01-05,Jan 5,vs Hawks,,,,0.525,52%,,7
+Hornets,37,2027-01-07,Jan 7,vs Nuggets,,,,0.442,44%,,8
+Hornets,38,2027-01-09,Jan 9,at Trail Blazers,,,,0.401,40%,,9
+Hornets,39,2027-01-10,Jan 10,at Kings,,,,0.612,61%,,10
+Hornets,40,2027-01-13,Jan 13,at Warriors,,,,0.497,50%,,11
+Hornets,41,2027-01-14,Jan 14,at Jazz,,,,0.466,47%,,12
+Hornets,42,2027-01-16,Jan 16,at Nuggets,,,,0.32,32%,,13
+Hornets,43,2027-01-19,Jan 19,at Mavericks,,,,0.448,45%,,14
+Hornets,44,2027-01-22,Jan 22,vs Rockets,,,,0.344,34%,,15
+Hornets,45,2027-01-23,Jan 23,at Celtics,,,,0.174,17%,,16
+Hornets,46,2027-01-25,Jan 25,vs Magic,,,,0.604,60%,,17
+Hornets,47,2027-01-27,Jan 27,at Spurs,,,,0.235,24%,,18
+Hornets,48,2027-01-29,Jan 29,at Timberwolves,,,,0.314,31%,,19
+Hornets,49,2027-01-31,Jan 31,vs Lakers,,,,0.419,42%,,20
+Hornets,50,2027-02-02,Feb 2,at Heat,,,,0.412,41%,,21
+Hornets,51,2027-02-04,Feb 4,vs Celtics,,,,0.308,31%,,22
+Hornets,52,2027-02-05,Feb 5,vs Warriors,,,,0.512,51%,,23
+Hornets,53,2027-02-07,Feb 7,at Raptors,,,,0.539,54%,,24
+Hornets,54,2027-02-09,Feb 9,at Knicks,,,,0.32,32%,,25
+Hornets,55,2027-02-11,Feb 11,vs Bucks,,,,0.781,78%,,26
+Hornets,56,2027-02-13,Feb 13,vs Mavericks,,,,0.52,52%,,27
+Hornets,57,2027-02-15,Feb 15,vs Timberwolves,,,,0.435,44%,,28
+Hornets,58,2027-02-17,Feb 17,vs Raptors,,,,0.663,66%,,29
+Hornets,59,2027-02-25,Feb 25,at Magic,,,,0.418,42%,,30
+Hornets,60,2027-02-26,Feb 26,at Rockets,,,,0.198,20%,,31
+Hornets,61,2027-02-28,Feb 28,vs Kings,,,,0.808,81%,,32
+Hornets,62,2027-03-03,Mar 3,at Sixers,,,,0.414,41%,,33
+Hornets,63,2027-03-06,Mar 6,at Bulls,,,,0.417,42%,,34
+Hornets,64,2027-03-08,Mar 8,at Pacers,,,,0.441,44%,,35
+Hornets,65,2027-03-10,Mar 10,vs Pelicans,,,,0.729,73%,,36
+Hornets,66,2027-03-11,Mar 11,vs Pacers,,,,0.514,51%,,37
+Hornets,67,2027-03-13,Mar 13,vs Suns,,,,0.543,54%,,38
+Hornets,68,2027-03-16,Mar 16,at Thunder,,,,0.355,36%,,39
+Hornets,69,2027-03-18,Mar 18,at Pelicans,,,,0.615,62%,,40
+Hornets,70,2027-03-20,Mar 20,at Pistons,,,,0.342,34%,,41
+Hornets,71,2027-03-22,Mar 22,at Grizzlies,,,,0.373,37%,,42
+Hornets,72,2027-03-24,Mar 24,vs Pistons,,,,0.466,47%,,43
+Hornets,73,2027-03-26,Mar 26,vs Knicks,,,,0.442,44%,,44
+Hornets,74,2027-03-28,Mar 28,vs Jazz,,,,0.699,70%,,45
+Hornets,75,2027-03-30,Mar 30,vs Heat,,,,0.541,54%,,46
+Hornets,76,2027-04-01,Apr 1,at Knicks,,,,0.32,32%,,47
+Hornets,77,2027-04-02,Apr 2,at Bucks,,,,0.628,63%,,48
+Hornets,78,2027-04-04,Apr 4,at Cavaliers,,,,0.382,38%,,49
+Hornets,79,2027-04-06,Apr 6,vs Pacers,,,,0.571,57%,,50
+Hornets,80,2027-04-07,Apr 7,at Bulls,,,,0.417,42%,,51
+Hornets,81,2027-04-09,Apr 9,vs Nets,,,,0.675,68%,,52
+Hornets,82,2027-04-11,Apr 11,at Sixers,,,,0.414,41%,,53
+Jazz,1,2026-10-21,Oct 21,at Grizzlies,L 103-123,L,-20.0,,,31,
+Jazz,2,2026-10-23,Oct 23,vs Pelicans,W 120-119,W,1.0,,,30,
+Jazz,3,2026-10-25,Oct 25,vs Lakers,L 123-132,L,-9.0,,,29,
+Jazz,4,2026-10-26,Oct 26,vs Grizzlies,L 105-110,L,-5.0,,,28,
+Jazz,5,2026-10-28,Oct 28,vs Spurs,L 111-117,L,-6.0,,,27,
+Jazz,6,2026-10-31,Oct 31,vs Trail Blazers,L 90-112,L,-22.0,,,26,
+Jazz,7,2026-11-02,Nov 2,at Spurs,L 97-119,L,-22.0,,,25,
+Jazz,8,2026-11-04,Nov 4,at Pelicans,L 113-120,L,-7.0,,,24,
+Jazz,9,2026-11-06,Nov 6,at Mavericks,L 100-112,L,-12.0,,,23,
+Jazz,10,2026-11-08,Nov 8,at Timberwolves,L 100-115,L,-15.0,,,22,
+Jazz,11,2026-11-10,Nov 10,vs Heat,L 109-115,L,-6.0,,,21,
+Jazz,12,2026-11-11,Nov 11,vs Magic,L 108-123,L,-15.0,,,20,
+Jazz,13,2026-11-13,Nov 13,at Rockets,L 118-125,L,-7.0,,,19,
+Jazz,14,2026-11-15,Nov 15,vs Spurs,L 102-110,L,-8.0,,,18,
+Jazz,15,2026-11-17,Nov 17,at Clippers,W 132-107,W,25.0,,,17,
+Jazz,16,2026-11-18,Nov 18,at Lakers,W 109-97,W,12.0,,,16,
+Jazz,17,2026-11-20,Nov 20,vs Suns,L 101-111,L,-10.0,,,15,
+Jazz,18,2026-11-22,Nov 22,vs Mavericks,L 114-116,L,-2.0,,,14,
+Jazz,19,2026-11-23,Nov 23,at Lakers,L 94-109,L,-15.0,,,13,
+Jazz,20,2026-11-27,Nov 27,vs Nuggets,L 107-120,L,-13.0,,,12,
+Jazz,21,2026-11-29,Nov 29,vs Suns,W 112-105,W,7.0,,,11,
+Jazz,22,2026-12-01,Dec 1,at Warriors,W 114-110,W,4.0,,,10,
+Jazz,23,2026-12-03,Dec 3,at Trail Blazers,L 109-118,L,-9.0,,,9,
+Jazz,24,2026-12-06,Dec 6,vs Bucks,W 136-109,W,27.0,,,8,
+Jazz,25,2026-12-10,Dec 10,at Lakers,W 120-119,W,1.0,,,7,
+Jazz,26,2026-12-12,Dec 12,vs Nuggets,L 123-137,L,-14.0,,,6,
+Jazz,27,2026-12-14,Dec 14,vs Timberwolves,L 115-119,L,-4.0,,,5,
+Jazz,28,2026-12-16,Dec 16,at Bulls,L 96-131,L,-35.0,,,4,
+Jazz,29,2026-12-18,Dec 18,at Celtics,L 129-144,L,-15.0,,,3,
+Jazz,30,2026-12-20,Dec 20,at Cavaliers,L 115-119,L,-4.0,,,2,
+Jazz,31,2026-12-23,Dec 23,at Knicks,W 127-114,W,13.0,,,1,
+Jazz,32,2026-12-26,Dec 26,vs Pacers,,,,0.483,48%,,1
+Jazz,33,2026-12-27,Dec 27,at Kings,,,,0.525,52%,,2
+Jazz,34,2026-12-30,Dec 30,vs Knicks,,,,0.357,36%,,3
+Jazz,35,2027-01-01,Jan 1,vs Celtics,,,,0.238,24%,,4
+Jazz,36,2027-01-02,Jan 2,at Thunder,,,,0.235,24%,,5
+Jazz,37,2027-01-04,Jan 4,vs Nets,,,,0.593,59%,,6
+Jazz,38,2027-01-06,Jan 6,at Nets,,,,0.465,46%,,7
+Jazz,39,2027-01-08,Jan 8,at Raptors,,,,0.451,45%,,8
+Jazz,40,2027-01-10,Jan 10,at Pistons,,,,0.267,27%,,9
+Jazz,41,2027-01-12,Jan 12,vs Bulls,,,,0.458,46%,,10
+Jazz,42,2027-01-14,Jan 14,vs Hornets,,,,0.534,53%,,11
+Jazz,43,2027-01-15,Jan 15,at Thunder,,,,0.235,24%,,12
+Jazz,44,2027-01-17,Jan 17,vs Kings,,,,0.701,70%,,13
+Jazz,45,2027-01-19,Jan 19,at Nuggets,,,,0.248,25%,,14
+Jazz,46,2027-01-20,Jan 20,vs Clippers,,,,0.539,54%,,15
+Jazz,47,2027-01-22,Jan 22,at Suns,,,,0.331,33%,,16
+Jazz,48,2027-01-24,Jan 24,at Suns,,,,0.331,33%,,17
+Jazz,49,2027-01-26,Jan 26,vs Bucks,,,,0.715,72%,,18
+Jazz,50,2027-01-28,Jan 28,vs Warriors,,,,0.538,54%,,19
+Jazz,51,2027-01-30,Jan 30,vs Grizzlies,,,,0.413,41%,,20
+Jazz,52,2027-02-01,Feb 1,vs Cavaliers,,,,0.422,42%,,21
+Jazz,53,2027-02-03,Feb 3,at Rockets,,,,0.179,18%,,22
+Jazz,54,2027-02-06,Feb 6,at Mavericks,,,,0.311,31%,,23
+Jazz,55,2027-02-07,Feb 7,at Timberwolves,,,,0.243,24%,,24
+Jazz,56,2027-02-09,Feb 9,vs Rockets,,,,0.269,27%,,25
+Jazz,57,2027-02-11,Feb 11,at Pacers,,,,0.411,41%,,26
+Jazz,58,2027-02-15,Feb 15,vs Pistons,,,,0.38,38%,,27
+Jazz,59,2027-02-17,Feb 17,at Nuggets,,,,0.248,25%,,28
+Jazz,60,2027-02-25,Feb 25,at Clippers,,,,0.466,47%,,29
+Jazz,61,2027-02-27,Feb 27,vs Wizards,,,,0.672,67%,,30
+Jazz,62,2027-03-01,Mar 1,at Pelicans,,,,0.528,53%,,31
+Jazz,63,2027-03-03,Mar 3,at Bucks,,,,0.652,65%,,32
+Jazz,64,2027-03-05,Mar 5,at Magic,,,,0.388,39%,,33
+Jazz,65,2027-03-06,Mar 6,at Wizards,,,,0.491,49%,,34
+Jazz,66,2027-03-08,Mar 8,at Sixers,,,,0.384,38%,,35
+Jazz,67,2027-03-10,Mar 10,vs Rockets,,,,0.269,27%,,36
+Jazz,68,2027-03-12,Mar 12,vs Kings,,,,0.701,70%,,37
+Jazz,69,2027-03-17,Mar 17,vs Hawks,,,,0.381,38%,,38
+Jazz,70,2027-03-18,Mar 18,vs Timberwolves,,,,0.3,30%,,39
+Jazz,71,2027-03-21,Mar 21,vs Raptors,,,,0.524,52%,,40
+Jazz,72,2027-03-23,Mar 23,vs Sixers,,,,0.455,46%,,41
+Jazz,73,2027-03-25,Mar 25,at Heat,,,,0.281,28%,,42
+Jazz,74,2027-03-27,Mar 27,at Hawks,,,,0.268,27%,,43
+Jazz,75,2027-03-28,Mar 28,at Hornets,,,,0.301,30%,,44
+Jazz,76,2027-03-30,Mar 30,vs Thunder,,,,0.394,39%,,45
+Jazz,77,2027-04-02,Apr 2,at Trail Blazers,,,,0.32,32%,,46
+Jazz,78,2027-04-04,Apr 4,vs Trail Blazers,,,,0.442,44%,,47
+Jazz,79,2027-04-06,Apr 6,vs Thunder,,,,0.394,39%,,48
+Jazz,80,2027-04-08,Apr 8,vs Pelicans,,,,0.653,65%,,49
+Jazz,81,2027-04-09,Apr 9,vs Clippers,,,,0.595,60%,,50
+Jazz,82,2027-04-11,Apr 11,at Warriors,,,,0.355,36%,,51
+Kings,1,2026-10-21,Oct 21,at Clippers,L 96-121,L,-25.0,,,29,
+Kings,2,2026-10-23,Oct 23,vs Trail Blazers,L 120-128,L,-8.0,,,28,
+Kings,3,2026-10-25,Oct 25,vs Grizzlies,L 112-123,L,-11.0,,,27,
+Kings,4,2026-10-27,Oct 27,at Spurs,L 103-130,L,-27.0,,,26,
+Kings,5,2026-10-29,Oct 29,at Pelicans,L 120-132,L,-12.0,,,25,
+Kings,6,2026-10-31,Oct 31,at Grizzlies,L 105-136,L,-31.0,,,24,
+Kings,7,2026-11-02,Nov 2,at Mavericks,W 115-100,W,15.0,,,23,
+Kings,8,2026-11-04,Nov 4,vs Lakers,L 103-116,L,-13.0,,,22,
+Kings,9,2026-11-06,Nov 6,vs Spurs,L 109-124,L,-15.0,,,21,
+Kings,10,2026-11-08,Nov 8,vs Heat,L 108-114,L,-6.0,,,20,
+Kings,11,2026-11-10,Nov 10,vs Magic,L 100-107,L,-7.0,,,19,
+Kings,12,2026-11-13,Nov 13,vs Trail Blazers,L 107-120,L,-13.0,,,18,
+Kings,13,2026-11-15,Nov 15,vs Thunder,L 103-125,L,-22.0,,,17,
+Kings,14,2026-11-18,Nov 18,vs Suns,L 107-128,L,-21.0,,,16,
+Kings,15,2026-11-20,Nov 20,at Lakers,L 104-106,L,-2.0,,,15,
+Kings,16,2026-11-21,Nov 21,vs Celtics,W 97-96,W,1.0,,,14,
+Kings,17,2026-11-23,Nov 23,vs Spurs,L 107-123,L,-16.0,,,13,
+Kings,18,2026-11-25,Nov 25,at Warriors,L 110-129,L,-19.0,,,12,
+Kings,19,2026-11-29,Nov 29,vs Timberwolves,L 98-116,L,-18.0,,,11,
+Kings,20,2026-11-30,Nov 30,vs Pelicans,L 105-113,L,-8.0,,,10,
+Kings,21,2026-12-02,Dec 2,at Suns,L 101-116,L,-15.0,,,9,
+Kings,22,2026-12-06,Dec 6,at Nuggets,L 102-115,L,-13.0,,,8,
+Kings,23,2026-12-10,Dec 10,vs Timberwolves,W 109-106,W,3.0,,,7,
+Kings,24,2026-12-13,Dec 13,vs Pelicans,L 110-122,L,-12.0,,,6,
+Kings,25,2026-12-16,Dec 16,at Thunder,L 102-113,L,-11.0,,,5,
+Kings,26,2026-12-18,Dec 18,at Pelicans,W 123-112,W,11.0,,,4,
+Kings,27,2026-12-20,Dec 20,at Heat,L 107-119,L,-12.0,,,3,
+Kings,28,2026-12-21,Dec 21,at Magic,L 103-136,L,-33.0,,,2,
+Kings,29,2026-12-23,Dec 23,vs Mavericks,L 111-117,L,-6.0,,,1,
+Kings,30,2026-12-27,Dec 27,vs Jazz,,,,0.475,48%,,1
+Kings,31,2026-12-29,Dec 29,vs Sixers,,,,0.316,32%,,2
+Kings,32,2026-12-31,Dec 31,vs Nets,,,,0.447,45%,,3
+Kings,33,2027-01-02,Jan 2,at Suns,,,,0.215,22%,,4
+Kings,34,2027-01-03,Jan 3,at Thunder,,,,0.176,18%,,5
+Kings,35,2027-01-05,Jan 5,vs Pistons,,,,0.253,25%,,6
+Kings,36,2027-01-07,Jan 7,vs Bulls,,,,0.318,32%,,7
+Kings,37,2027-01-08,Jan 8,vs Knicks,,,,0.196,20%,,8
+Kings,38,2027-01-10,Jan 10,vs Hornets,,,,0.388,39%,,9
+Kings,39,2027-01-12,Jan 12,at Warriors,,,,0.234,23%,,10
+Kings,40,2027-01-14,Jan 14,vs Clippers,,,,0.449,45%,,11
+Kings,41,2027-01-15,Jan 15,at Trail Blazers,,,,0.171,17%,,12
+Kings,42,2027-01-17,Jan 17,at Jazz,,,,0.299,30%,,13
+Kings,43,2027-01-19,Jan 19,vs Lakers,,,,0.182,18%,,14
+Kings,44,2027-01-20,Jan 20,vs Bucks,,,,0.524,52%,,15
+Kings,45,2027-01-22,Jan 22,at Lakers,,,,0.143,14%,,16
+Kings,46,2027-01-25,Jan 25,at Nuggets,,,,0.155,16%,,17
+Kings,47,2027-01-27,Jan 27,at Sixers,,,,0.215,22%,,18
+Kings,48,2027-01-28,Jan 28,at Wizards,,,,0.348,35%,,19
+Kings,49,2027-01-31,Jan 31,at Pistons,,,,0.168,17%,,20
+Kings,50,2027-02-04,Feb 4,vs Timberwolves,,,,0.23,23%,,21
+Kings,51,2027-02-06,Feb 6,vs Suns,,,,0.367,37%,,22
+Kings,52,2027-02-07,Feb 7,vs Rockets,,,,0.139,14%,,23
+Kings,53,2027-02-09,Feb 9,at Bucks,,,,0.509,51%,,24
+Kings,54,2027-02-11,Feb 11,at Rockets,,,,0.108,11%,,25
+Kings,55,2027-02-13,Feb 13,at Pacers,,,,0.235,24%,,26
+Kings,56,2027-02-14,Feb 14,at Hawks,,,,0.139,14%,,27
+Kings,57,2027-02-17,Feb 17,vs Pacers,,,,0.341,34%,,28
+Kings,58,2027-02-25,Feb 25,at Cavaliers,,,,0.194,19%,,29
+Kings,59,2027-02-27,Feb 27,at Grizzlies,,,,0.226,23%,,30
+Kings,60,2027-02-28,Feb 28,at Hornets,,,,0.192,19%,,31
+Kings,61,2027-03-02,Mar 2,vs Wizards,,,,0.588,59%,,32
+Kings,62,2027-03-04,Mar 4,vs Thunder,,,,0.265,26%,,33
+Kings,63,2027-03-06,Mar 6,vs Clippers,,,,0.449,45%,,34
+Kings,64,2027-03-08,Mar 8,vs Nuggets,,,,0.279,28%,,35
+Kings,65,2027-03-10,Mar 10,vs Warriors,,,,0.392,39%,,36
+Kings,66,2027-03-12,Mar 12,at Jazz,,,,0.299,30%,,37
+Kings,67,2027-03-14,Mar 14,vs Cavaliers,,,,0.288,29%,,38
+Kings,68,2027-03-16,Mar 16,at Celtics,,,,0.093,9%,,39
+Kings,69,2027-03-17,Mar 17,at Knicks,,,,0.154,15%,,40
+Kings,70,2027-03-19,Mar 19,at Raptors,,,,0.313,31%,,41
+Kings,71,2027-03-21,Mar 21,at Nets,,,,0.324,32%,,42
+Kings,72,2027-03-22,Mar 22,at Bulls,,,,0.181,18%,,43
+Kings,73,2027-03-24,Mar 24,vs Hawks,,,,0.254,25%,,44
+Kings,74,2027-03-27,Mar 27,vs Raptors,,,,0.378,38%,,45
+Kings,75,2027-03-29,Mar 29,vs Nuggets,,,,0.279,28%,,46
+Kings,76,2027-03-31,Mar 31,at Timberwolves,,,,0.151,15%,,47
+Kings,77,2027-04-02,Apr 2,at Mavericks,,,,0.2,20%,,48
+Kings,78,2027-04-04,Apr 4,vs Warriors,,,,0.339,34%,,49
+Kings,79,2027-04-06,Apr 6,at Spurs,,,,0.087,9%,,50
+Kings,80,2027-04-07,Apr 7,at Rockets,,,,0.088,9%,,51
+Kings,81,2027-04-09,Apr 9,vs Mavericks,,,,0.296,30%,,52
+Kings,82,2027-04-11,Apr 11,at Clippers,,,,0.326,33%,,53
+Knicks,1,2026-10-20,Oct 20,vs Sixers,L 100-106,L,-6.0,,,30,
+Knicks,2,2026-10-23,Oct 23,at Celtics,L 103-107,L,-4.0,,,29,
+Knicks,3,2026-10-25,Oct 25,vs Magic,L 102-111,L,-9.0,,,28,
+Knicks,4,2026-10-27,Oct 27,vs Pistons,W 111-97,W,14.0,,,27,
+Knicks,5,2026-10-28,Oct 28,at Bulls,W 133-127,W,6.0,,,26,
+Knicks,6,2026-10-30,Oct 30,at Sixers,L 93-98,L,-5.0,,,25,
+Knicks,7,2026-11-02,Nov 2,vs Nets,W 103-90,W,13.0,,,24,
+Knicks,8,2026-11-04,Nov 4,vs Bulls,W 135-105,W,30.0,,,23,
+Knicks,9,2026-11-07,Nov 7,at Cavaliers,W 109-97,W,12.0,,,22,
+Knicks,10,2026-11-10,Nov 10,vs Bucks,W 117-85,W,32.0,,,21,
+Knicks,11,2026-11-11,Nov 11,vs Cavaliers,L 107-115,L,-8.0,,,20,
+Knicks,12,2026-11-13,Nov 13,at Pacers,L 104-106,L,-2.0,,,19,
+Knicks,13,2026-11-15,Nov 15,at Raptors,W 112-108,W,4.0,,,18,
+Knicks,14,2026-11-17,Nov 17,at Raptors,W 111-102,W,9.0,,,17,
+Knicks,15,2026-11-19,Nov 19,at Timberwolves,W 102-99,W,3.0,,,16,
+Knicks,16,2026-11-21,Nov 21,vs Trail Blazers,W 97-96,W,1.0,,,15,
+Knicks,17,2026-11-22,Nov 22,vs Pacers,W 113-106,W,7.0,,,14,
+Knicks,18,2026-11-25,Nov 25,vs Cavaliers,W 121-102,W,19.0,,,13,
+Knicks,19,2026-11-27,Nov 27,vs Heat,L 105-108,L,-3.0,,,12,
+Knicks,20,2026-11-29,Nov 29,vs Hawks,L 108-132,L,-24.0,,,11,
+Knicks,21,2026-12-01,Dec 1,at Bulls,L 117-123,L,-6.0,,,10,
+Knicks,22,2026-12-02,Dec 2,at Bucks,L 103-114,L,-11.0,,,9,
+Knicks,23,2026-12-06,Dec 6,vs Wizards,L 112-115,L,-3.0,,,8,
+Knicks,24,2026-12-10,Dec 10,at Hornets,W 114-103,W,11.0,,,7,
+Knicks,25,2026-12-12,Dec 12,at Heat,L 98-104,L,-6.0,,,6,
+Knicks,26,2026-12-14,Dec 14,at Rockets,W 113-107,W,6.0,,,5,
+Knicks,27,2026-12-16,Dec 16,at Pelicans,W 114-113,W,1.0,,,4,
+Knicks,28,2026-12-18,Dec 18,at Wizards,L 105-108,L,-3.0,,,3,
+Knicks,29,2026-12-21,Dec 21,at Cavaliers,L 100-107,L,-7.0,,,2,
+Knicks,30,2026-12-23,Dec 23,vs Jazz,L 114-127,L,-13.0,,,1,
+Knicks,31,2026-12-25,Dec 25,vs Spurs,,,,0.403,40%,,1
+Knicks,32,2026-12-27,Dec 27,vs Nets,,,,0.811,81%,,2
+Knicks,33,2026-12-30,Dec 30,at Jazz,,,,0.643,64%,,3
+Knicks,34,2026-12-31,Dec 31,at Suns,,,,0.536,54%,,4
+Knicks,35,2027-01-02,Jan 2,at Nuggets,,,,0.436,44%,,5
+Knicks,36,2027-01-04,Jan 4,at Trail Blazers,,,,0.524,52%,,6
+Knicks,37,2027-01-06,Jan 6,at Warriors,,,,0.563,56%,,7
+Knicks,38,2027-01-08,Jan 8,at Kings,,,,0.804,80%,,8
+Knicks,39,2027-01-11,Jan 11,vs Nuggets,,,,0.565,56%,,9
+Knicks,40,2027-01-13,Jan 13,at Celtics,,,,0.303,30%,,10
+Knicks,41,2027-01-14,Jan 14,vs Heat,,,,0.55,55%,,11
+Knicks,42,2027-01-16,Jan 16,vs Mavericks,,,,0.64,64%,,12
+Knicks,43,2027-01-18,Jan 18,vs Timberwolves,,,,0.558,56%,,13
+Knicks,44,2027-01-20,Jan 20,vs Raptors,,,,0.764,76%,,14
+Knicks,45,2027-01-22,Jan 22,at Hawks,,,,0.461,46%,,15
+Knicks,46,2027-01-24,Jan 24,vs Clippers,,,,0.774,77%,,16
+Knicks,47,2027-01-26,Jan 26,vs Suns,,,,0.661,66%,,17
+Knicks,48,2027-01-28,Jan 28,vs Hawks,,,,0.59,59%,,18
+Knicks,49,2027-01-30,Jan 30,vs Lakers,,,,0.484,48%,,19
+Knicks,50,2027-02-01,Feb 1,at Nets,,,,0.718,72%,,20
+Knicks,51,2027-02-03,Feb 3,at Pistons,,,,0.517,52%,,21
+Knicks,52,2027-02-04,Feb 4,vs Raptors,,,,0.671,67%,,22
+Knicks,53,2027-02-07,Feb 7,at Thunder,,,,0.475,48%,,23
+Knicks,54,2027-02-09,Feb 9,vs Hornets,,,,0.68,68%,,24
+Knicks,55,2027-02-11,Feb 11,at Sixers,,,,0.537,54%,,25
+Knicks,56,2027-02-13,Feb 13,vs Warriors,,,,0.684,68%,,26
+Knicks,57,2027-02-15,Feb 15,at Grizzlies,,,,0.494,49%,,27
+Knicks,58,2027-02-17,Feb 17,at Pistons,,,,0.46,46%,,28
+Knicks,59,2027-02-25,Feb 25,vs Thunder,,,,0.603,60%,,29
+Knicks,60,2027-02-27,Feb 27,vs Sixers,,,,0.661,66%,,30
+Knicks,61,2027-02-28,Feb 28,vs Bucks,,,,0.823,82%,,31
+Knicks,62,2027-03-02,Mar 2,vs Grizzlies,,,,0.622,62%,,32
+Knicks,63,2027-03-04,Mar 4,at Mavericks,,,,0.514,51%,,33
+Knicks,64,2027-03-07,Mar 7,at Spurs,,,,0.286,29%,,34
+Knicks,65,2027-03-10,Mar 10,at Clippers,,,,0.671,67%,,35
+Knicks,66,2027-03-11,Mar 11,at Lakers,,,,0.307,31%,,36
+Knicks,67,2027-03-14,Mar 14,vs Celtics,,,,0.422,42%,,37
+Knicks,68,2027-03-16,Mar 16,at Wizards,,,,0.74,74%,,38
+Knicks,69,2027-03-17,Mar 17,vs Kings,,,,0.846,85%,,39
+Knicks,70,2027-03-20,Mar 20,vs Wizards,,,,0.827,83%,,40
+Knicks,71,2027-03-23,Mar 23,vs Pelicans,,,,0.815,82%,,41
+Knicks,72,2027-03-24,Mar 24,vs Rockets,,,,0.406,41%,,42
+Knicks,73,2027-03-26,Mar 26,at Hornets,,,,0.558,56%,,43
+Knicks,74,2027-03-28,Mar 28,at Magic,,,,0.541,54%,,44
+Knicks,75,2027-03-30,Mar 30,at Magic,,,,0.541,54%,,45
+Knicks,76,2027-04-01,Apr 1,vs Hornets,,,,0.68,68%,,46
+Knicks,77,2027-04-02,Apr 2,at Nets,,,,0.617,62%,,47
+Knicks,78,2027-04-04,Apr 4,vs Celtics,,,,0.422,42%,,48
+Knicks,79,2027-04-06,Apr 6,at Hawks,,,,0.461,46%,,49
+Knicks,80,2027-04-08,Apr 8,at Bucks,,,,0.777,78%,,50
+Knicks,81,2027-04-09,Apr 9,vs Pistons,,,,0.532,53%,,51
+Knicks,82,2027-04-11,Apr 11,vs Pacers,,,,0.686,69%,,52
+Lakers,1,2026-10-21,Oct 21,vs Warriors,W 127-105,W,22.0,,,30,
+Lakers,2,2026-10-23,Oct 23,vs Clippers,W 125-117,W,8.0,,,29,
+Lakers,3,2026-10-25,Oct 25,at Jazz,W 132-123,W,9.0,,,28,
+Lakers,4,2026-10-27,Oct 27,vs Trail Blazers,L 129-136,L,-7.0,,,27,
+Lakers,5,2026-10-28,Oct 28,at Clippers,W 103-87,W,16.0,,,26,
+Lakers,6,2026-10-30,Oct 30,at Warriors,L 95-112,L,-17.0,,,25,
+Lakers,7,2026-11-01,Nov 1,vs Raptors,W 131-125,W,6.0,,,24,
+Lakers,8,2026-11-02,Nov 2,vs Heat,W 138-117,W,21.0,,,23,
+Lakers,9,2026-11-04,Nov 4,at Kings,W 116-103,W,13.0,,,22,
+Lakers,10,2026-11-06,Nov 6,vs Trail Blazers,W 124-118,W,6.0,,,21,
+Lakers,11,2026-11-08,Nov 8,at Pistons,W 121-116,W,5.0,,,20,
+Lakers,12,2026-11-09,Nov 9,at Hawks,W 124-114,W,10.0,,,19,
+Lakers,13,2026-11-11,Nov 11,at Bucks,W 123-112,W,11.0,,,18,
+Lakers,14,2026-11-15,Nov 15,at Suns,W 131-123,W,8.0,,,17,
+Lakers,15,2026-11-17,Nov 17,vs Hornets,W 118-114,W,4.0,,,16,
+Lakers,16,2026-11-18,Nov 18,vs Jazz,L 97-109,L,-12.0,,,15,
+Lakers,17,2026-11-20,Nov 20,vs Kings,W 106-104,W,2.0,,,14,
+Lakers,18,2026-11-23,Nov 23,vs Jazz,W 109-94,W,15.0,,,13,
+Lakers,19,2026-11-27,Nov 27,at Spurs,L 96-99,L,-3.0,,,12,
+Lakers,20,2026-11-29,Nov 29,at Grizzlies,W 103-95,W,8.0,,,11,
+Lakers,21,2026-11-30,Nov 30,at Rockets,L 105-110,L,-5.0,,,10,
+Lakers,22,2026-12-02,Dec 2,at Pelicans,W 129-123,W,6.0,,,9,
+Lakers,23,2026-12-06,Dec 6,at Thunder,W 117-113,W,4.0,,,8,
+Lakers,24,2026-12-10,Dec 10,vs Jazz,L 119-120,L,-1.0,,,7,
+Lakers,25,2026-12-14,Dec 14,vs Pelicans,W 111-103,W,8.0,,,6,
+Lakers,26,2026-12-16,Dec 16,at Timberwolves,W 121-118,W,3.0,,,5,
+Lakers,27,2026-12-18,Dec 18,at Timberwolves,W 131-116,W,15.0,,,4,
+Lakers,28,2026-12-19,Dec 19,at Nuggets,W 114-106,W,8.0,,,3,
+Lakers,29,2026-12-21,Dec 21,vs Pacers,W 109-108,W,1.0,,,2,
+Lakers,30,2026-12-23,Dec 23,vs Nuggets,L 110-132,L,-22.0,,,1,
+Lakers,31,2026-12-25,Dec 25,vs Sixers,,,,0.729,73%,,1
+Lakers,32,2026-12-27,Dec 27,vs Grizzlies,,,,0.741,74%,,2
+Lakers,33,2026-12-29,Dec 29,vs Rockets,,,,0.543,54%,,3
+Lakers,34,2026-12-31,Dec 31,at Pelicans,,,,0.82,82%,,4
+Lakers,35,2027-01-02,Jan 2,at Bulls,,,,0.618,62%,,5
+Lakers,36,2027-01-03,Jan 3,at Raptors,,,,0.626,63%,,6
+Lakers,37,2027-01-05,Jan 5,at Wizards,,,,0.797,80%,,7
+Lakers,38,2027-01-07,Jan 7,vs Celtics,,,,0.502,50%,,8
+Lakers,39,2027-01-08,Jan 8,vs Pistons,,,,0.664,66%,,9
+Lakers,40,2027-01-11,Jan 11,at Clippers,,,,0.738,74%,,10
+Lakers,41,2027-01-13,Jan 13,at Trail Blazers,,,,0.656,66%,,11
+Lakers,42,2027-01-14,Jan 14,vs Magic,,,,0.685,68%,,12
+Lakers,43,2027-01-17,Jan 17,vs Bucks,,,,0.89,89%,,13
+Lakers,44,2027-01-19,Jan 19,at Kings,,,,0.818,82%,,14
+Lakers,45,2027-01-21,Jan 21,at Warriors,,,,0.64,64%,,15
+Lakers,46,2027-01-22,Jan 22,vs Kings,,,,0.857,86%,,16
+Lakers,47,2027-01-24,Jan 24,vs Wizards,,,,0.868,87%,,17
+Lakers,48,2027-01-26,Jan 26,vs Thunder,,,,0.677,68%,,18
+Lakers,49,2027-01-28,Jan 28,at Pacers,,,,0.642,64%,,19
+Lakers,50,2027-01-30,Jan 30,at Knicks,,,,0.516,52%,,20
+Lakers,51,2027-01-31,Jan 31,at Hornets,,,,0.581,58%,,21
+Lakers,52,2027-02-02,Feb 2,at Celtics,,,,0.375,38%,,22
+Lakers,53,2027-02-04,Feb 4,at Nets,,,,0.737,74%,,23
+Lakers,54,2027-02-06,Feb 6,at Spurs,,,,0.356,36%,,24
+Lakers,55,2027-02-08,Feb 8,at Suns,,,,0.615,62%,,25
+Lakers,56,2027-02-10,Feb 10,vs Clippers,,,,0.857,86%,,26
+Lakers,57,2027-02-12,Feb 12,vs Nuggets,,,,0.693,69%,,27
+Lakers,58,2027-02-16,Feb 16,vs Bulls,,,,0.731,73%,,28
+Lakers,59,2027-02-18,Feb 18,vs Rockets,,,,0.543,54%,,29
+Lakers,60,2027-02-26,Feb 26,at Nuggets,,,,0.516,52%,,30
+Lakers,61,2027-02-28,Feb 28,at Mavericks,,,,0.593,59%,,31
+Lakers,62,2027-03-02,Mar 2,at Magic,,,,0.62,62%,,32
+Lakers,63,2027-03-04,Mar 4,at Sixers,,,,0.668,67%,,33
+Lakers,64,2027-03-06,Mar 6,vs Thunder,,,,0.677,68%,,34
+Lakers,65,2027-03-07,Mar 7,vs Nets,,,,0.789,79%,,35
+Lakers,66,2027-03-11,Mar 11,vs Knicks,,,,0.693,69%,,36
+Lakers,67,2027-03-12,Mar 12,vs Cavaliers,,,,0.702,70%,,37
+Lakers,68,2027-03-14,Mar 14,vs Warriors,,,,0.749,75%,,38
+Lakers,69,2027-03-16,Mar 16,at Trail Blazers,,,,0.603,60%,,39
+Lakers,70,2027-03-17,Mar 17,vs Suns,,,,0.681,68%,,40
+Lakers,71,2027-03-19,Mar 19,vs Hawks,,,,0.665,66%,,41
+Lakers,72,2027-03-21,Mar 21,vs Mavericks,,,,0.71,71%,,42
+Lakers,73,2027-03-23,Mar 23,at Heat,,,,0.558,56%,,43
+Lakers,74,2027-03-25,Mar 25,at Cavaliers,,,,0.584,58%,,44
+Lakers,75,2027-03-28,Mar 28,at Rockets,,,,0.414,41%,,45
+Lakers,76,2027-03-30,Mar 30,at Grizzlies,,,,0.575,57%,,46
+Lakers,77,2027-04-01,Apr 1,at Thunder,,,,0.555,56%,,47
+Lakers,78,2027-04-04,Apr 4,vs Spurs,,,,0.482,48%,,48
+Lakers,79,2027-04-06,Apr 6,vs Mavericks,,,,0.71,71%,,49
+Lakers,80,2027-04-07,Apr 7,vs Timberwolves,,,,0.636,64%,,50
+Lakers,81,2027-04-09,Apr 9,vs Timberwolves,,,,0.636,64%,,51
+Lakers,82,2027-04-11,Apr 11,vs Suns,,,,0.729,73%,,52
+Magic,1,2026-10-21,Oct 21,vs Hawks,L 125-132,L,-7.0,,,29,
+Magic,2,2026-10-23,Oct 23,vs Timberwolves,L 93-115,L,-22.0,,,28,
+Magic,3,2026-10-25,Oct 25,at Knicks,W 111-102,W,9.0,,,27,
+Magic,4,2026-10-28,Oct 28,at Raptors,L 99-129,L,-30.0,,,26,
+Magic,5,2026-10-30,Oct 30,at Raptors,W 121-114,W,7.0,,,25,
+Magic,6,2026-11-01,Nov 1,vs Celtics,L 97-108,L,-11.0,,,24,
+Magic,7,2026-11-02,Nov 2,vs Wizards,L 94-103,L,-9.0,,,23,
+Magic,8,2026-11-05,Nov 5,at Suns,L 104-117,L,-13.0,,,22,
+Magic,9,2026-11-07,Nov 7,at Warriors,L 119-126,L,-7.0,,,21,
+Magic,10,2026-11-10,Nov 10,at Kings,W 107-100,W,7.0,,,20,
+Magic,11,2026-11-11,Nov 11,at Jazz,W 123-108,W,15.0,,,19,
+Magic,12,2026-11-13,Nov 13,vs Bucks,W 107-99,W,8.0,,,18,
+Magic,13,2026-11-16,Nov 16,at Celtics,W 115-105,W,10.0,,,17,
+Magic,14,2026-11-18,Nov 18,vs Sixers,L 116-121,L,-5.0,,,16,
+Magic,15,2026-11-20,Nov 20,at Nets,W 113-111,W,2.0,,,15,
+Magic,16,2026-11-22,Nov 22,at Wizards,L 96-116,L,-20.0,,,14,
+Magic,17,2026-11-24,Nov 24,vs Pistons,L 86-104,L,-18.0,,,13,
+Magic,18,2026-11-28,Nov 28,at Wizards,W 116-91,W,25.0,,,12,
+Magic,19,2026-11-29,Nov 29,at Pistons,W 108-101,W,7.0,,,11,
+Magic,20,2026-12-02,Dec 2,at Mavericks,W 104-96,W,8.0,,,10,
+Magic,21,2026-12-06,Dec 6,at Cavaliers,W 118-105,W,13.0,,,9,
+Magic,22,2026-12-10,Dec 10,vs Bulls,L 101-106,L,-5.0,,,8,
+Magic,23,2026-12-12,Dec 12,at Sixers,W 118-100,W,18.0,,,7,
+Magic,24,2026-12-14,Dec 14,vs Sixers,W 133-101,W,32.0,,,6,
+Magic,25,2026-12-16,Dec 16,vs Cavaliers,L 112-130,L,-18.0,,,5,
+Magic,26,2026-12-18,Dec 18,at Nets,W 101-97,W,4.0,,,4,
+Magic,27,2026-12-19,Dec 19,at Hawks,L 91-99,L,-8.0,,,3,
+Magic,28,2026-12-21,Dec 21,vs Kings,W 136-103,W,33.0,,,2,
+Magic,29,2026-12-23,Dec 23,vs Hornets,L 114-129,L,-15.0,,,1,
+Magic,30,2026-12-26,Dec 26,vs Raptors,,,,0.627,63%,,1
+Magic,31,2026-12-27,Dec 27,vs Bucks,,,,0.753,75%,,2
+Magic,32,2026-12-29,Dec 29,at Hornets,,,,0.453,45%,,3
+Magic,33,2026-12-31,Dec 31,at Pacers,,,,0.459,46%,,4
+Magic,34,2027-01-01,Jan 1,at Pistons,,,,0.307,31%,,5
+Magic,35,2027-01-03,Jan 3,vs Grizzlies,,,,0.518,52%,,6
+Magic,36,2027-01-05,Jan 5,vs Clippers,,,,0.692,69%,,7
+Magic,37,2027-01-07,Jan 7,vs Cavaliers,,,,0.528,53%,,8
+Magic,38,2027-01-08,Jan 8,at Pelicans,,,,0.576,58%,,9
+Magic,39,2027-01-10,Jan 10,vs Thunder,,,,0.499,50%,,10
+Magic,40,2027-01-12,Jan 12,at Trail Blazers,,,,0.418,42%,,11
+Magic,41,2027-01-14,Jan 14,at Lakers,,,,0.315,32%,,12
+Magic,42,2027-01-15,Jan 15,at Clippers,,,,0.572,57%,,13
+Magic,43,2027-01-17,Jan 17,at Nuggets,,,,0.389,39%,,14
+Magic,44,2027-01-19,Jan 19,vs Warriors,,,,0.586,59%,,15
+Magic,45,2027-01-22,Jan 22,vs Trail Blazers,,,,0.547,55%,,16
+Magic,46,2027-01-24,Jan 24,vs Rockets,,,,0.36,36%,,17
+Magic,47,2027-01-25,Jan 25,at Hornets,,,,0.396,40%,,18
+Magic,48,2027-01-28,Jan 28,vs Bulls,,,,0.563,56%,,19
+Magic,49,2027-01-29,Jan 29,at Rockets,,,,0.21,21%,,20
+Magic,50,2027-01-31,Jan 31,vs Nets,,,,0.69,69%,,21
+Magic,51,2027-02-02,Feb 2,vs Pelicans,,,,0.784,78%,,22
+Magic,52,2027-02-04,Feb 4,at Spurs,,,,0.208,21%,,23
+Magic,53,2027-02-06,Feb 6,at Cavaliers,,,,0.399,40%,,24
+Magic,54,2027-02-08,Feb 8,at Bucks,,,,0.695,70%,,25
+Magic,55,2027-02-10,Feb 10,at Grizzlies,,,,0.39,39%,,26
+Magic,56,2027-02-12,Feb 12,vs Heat,,,,0.501,50%,,27
+Magic,57,2027-02-13,Feb 13,vs Spurs,,,,0.259,26%,,28
+Magic,58,2027-02-15,Feb 15,at Thunder,,,,0.371,37%,,29
+Magic,59,2027-02-17,Feb 17,vs Mavericks,,,,0.537,54%,,30
+Magic,60,2027-02-25,Feb 25,vs Hornets,,,,0.582,58%,,31
+Magic,61,2027-02-28,Feb 28,vs Hawks,,,,0.485,48%,,32
+Magic,62,2027-03-02,Mar 2,vs Lakers,,,,0.38,38%,,33
+Magic,63,2027-03-04,Mar 4,vs Pacers,,,,0.588,59%,,34
+Magic,64,2027-03-05,Mar 5,vs Jazz,,,,0.612,61%,,35
+Magic,65,2027-03-09,Mar 9,vs Suns,,,,0.616,62%,,36
+Magic,66,2027-03-10,Mar 10,at Heat,,,,0.322,32%,,37
+Magic,67,2027-03-13,Mar 13,at Hawks,,,,0.358,36%,,38
+Magic,68,2027-03-15,Mar 15,at Bulls,,,,0.434,43%,,39
+Magic,69,2027-03-16,Mar 16,at Bucks,,,,0.644,64%,,40
+Magic,70,2027-03-18,Mar 18,at Celtics,,,,0.221,22%,,41
+Magic,71,2027-03-20,Mar 20,vs Nuggets,,,,0.459,46%,,42
+Magic,72,2027-03-22,Mar 22,vs Pacers,,,,0.588,59%,,43
+Magic,73,2027-03-24,Mar 24,at Bulls,,,,0.434,43%,,44
+Magic,74,2027-03-26,Mar 26,at Timberwolves,,,,0.329,33%,,45
+Magic,75,2027-03-28,Mar 28,vs Knicks,,,,0.459,46%,,46
+Magic,76,2027-03-30,Mar 30,vs Knicks,,,,0.459,46%,,47
+Magic,77,2027-04-01,Apr 1,at Pacers,,,,0.459,46%,,48
+Magic,78,2027-04-03,Apr 3,vs Wizards,,,,0.797,80%,,49
+Magic,79,2027-04-05,Apr 5,vs Heat,,,,0.558,56%,,50
+Magic,80,2027-04-07,Apr 7,vs Celtics,,,,0.323,32%,,51
+Magic,81,2027-04-09,Apr 9,vs Raptors,,,,0.627,63%,,52
+Magic,82,2027-04-11,Apr 11,at Heat,,,,0.374,37%,,53
+Mavericks,1,2026-10-21,Oct 21,at Rockets,L 110-128,L,-18.0,,,29,
+Mavericks,2,2026-10-23,Oct 23,at Pacers,W 121-105,W,16.0,,,28,
+Mavericks,3,2026-10-24,Oct 24,vs Spurs,L 106-122,L,-16.0,,,27,
+Mavericks,4,2026-10-26,Oct 26,at Heat,W 113-109,W,4.0,,,26,
+Mavericks,5,2026-10-28,Oct 28,vs Thunder,W 120-96,W,24.0,,,25,
+Mavericks,6,2026-10-30,Oct 30,vs Rockets,W 116-111,W,5.0,,,24,
+Mavericks,7,2026-11-02,Nov 2,vs Kings,L 100-115,L,-15.0,,,23,
+Mavericks,8,2026-11-04,Nov 4,at Spurs,L 111-112,L,-1.0,,,22,
+Mavericks,9,2026-11-06,Nov 6,vs Jazz,W 112-100,W,12.0,,,21,
+Mavericks,10,2026-11-08,Nov 8,vs Nets,W 130-93,W,37.0,,,20,
+Mavericks,11,2026-11-09,Nov 9,vs Pacers,W 125-122,W,3.0,,,19,
+Mavericks,12,2026-11-12,Nov 12,at Timberwolves,L 94-133,L,-39.0,,,18,
+Mavericks,13,2026-11-14,Nov 14,at Cavaliers,L 117-127,L,-10.0,,,17,
+Mavericks,14,2026-11-15,Nov 15,at Celtics,L 94-131,L,-37.0,,,16,
+Mavericks,15,2026-11-18,Nov 18,vs Warriors,W 116-94,W,22.0,,,15,
+Mavericks,16,2026-11-21,Nov 21,vs Clippers,W 110-100,W,10.0,,,14,
+Mavericks,17,2026-11-22,Nov 22,at Jazz,W 116-114,W,2.0,,,13,
+Mavericks,18,2026-11-24,Nov 24,at Nuggets,W 120-101,W,19.0,,,12,
+Mavericks,19,2026-11-27,Nov 27,at Suns,W 113-109,W,4.0,,,11,
+Mavericks,20,2026-11-30,Nov 30,vs Celtics,L 101-125,L,-24.0,,,10,
+Mavericks,21,2026-12-02,Dec 2,vs Magic,L 96-104,L,-8.0,,,9,
+Mavericks,22,2026-12-04,Dec 4,vs Spurs,L 122-129,L,-7.0,,,8,
+Mavericks,23,2026-12-10,Dec 10,vs Trail Blazers,W 129-95,W,34.0,,,7,
+Mavericks,24,2026-12-14,Dec 14,vs Bucks,W 119-104,W,15.0,,,6,
+Mavericks,25,2026-12-16,Dec 16,at Nets,W 124-118,W,6.0,,,5,
+Mavericks,26,2026-12-17,Dec 17,at Sixers,L 108-111,L,-3.0,,,4,
+Mavericks,27,2026-12-19,Dec 19,vs Bulls,W 128-107,W,21.0,,,3,
+Mavericks,28,2026-12-22,Dec 22,at Warriors,W 128-118,W,10.0,,,2,
+Mavericks,29,2026-12-23,Dec 23,at Kings,W 117-111,W,6.0,,,1,
+Mavericks,30,2026-12-26,Dec 26,vs Suns,,,,0.587,59%,,1
+Mavericks,31,2026-12-29,Dec 29,vs Heat,,,,0.529,53%,,2
+Mavericks,32,2027-01-01,Jan 1,at Rockets,,,,0.272,27%,,3
+Mavericks,33,2027-01-02,Jan 2,at Hawks,,,,0.331,33%,,4
+Mavericks,34,2027-01-04,Jan 4,at Pelicans,,,,0.657,66%,,5
+Mavericks,35,2027-01-07,Jan 7,vs Trail Blazers,,,,0.63,63%,,6
+Mavericks,36,2027-01-08,Jan 8,vs Suns,,,,0.53,53%,,7
+Mavericks,37,2027-01-10,Jan 10,at Grizzlies,,,,0.417,42%,,8
+Mavericks,38,2027-01-12,Jan 12,at Grizzlies,,,,0.417,42%,,9
+Mavericks,39,2027-01-14,Jan 14,at Pistons,,,,0.383,38%,,10
+Mavericks,40,2027-01-16,Jan 16,at Knicks,,,,0.36,36%,,11
+Mavericks,41,2027-01-18,Jan 18,vs Thunder,,,,0.583,58%,,12
+Mavericks,42,2027-01-19,Jan 19,vs Hornets,,,,0.552,55%,,13
+Mavericks,43,2027-01-22,Jan 22,at Pelicans,,,,0.657,66%,,14
+Mavericks,44,2027-01-23,Jan 23,vs Cavaliers,,,,0.498,50%,,15
+Mavericks,45,2027-01-25,Jan 25,at Bulls,,,,0.461,46%,,16
+Mavericks,46,2027-01-27,Jan 27,at Raptors,,,,0.527,53%,,17
+Mavericks,47,2027-01-29,Jan 29,vs Pistons,,,,0.511,51%,,18
+Mavericks,48,2027-01-31,Jan 31,vs Rockets,,,,0.386,39%,,19
+Mavericks,49,2027-02-02,Feb 2,vs Raptors,,,,0.652,65%,,20
+Mavericks,50,2027-02-04,Feb 4,at Nuggets,,,,0.361,36%,,21
+Mavericks,51,2027-02-06,Feb 6,vs Jazz,,,,0.689,69%,,22
+Mavericks,52,2027-02-07,Feb 7,vs Clippers,,,,0.666,67%,,23
+Mavericks,53,2027-02-09,Feb 9,vs Spurs,,,,0.33,33%,,24
+Mavericks,54,2027-02-11,Feb 11,vs Trail Blazers,,,,0.575,57%,,25
+Mavericks,55,2027-02-13,Feb 13,at Hornets,,,,0.48,48%,,26
+Mavericks,56,2027-02-15,Feb 15,vs Sixers,,,,0.587,59%,,27
+Mavericks,57,2027-02-17,Feb 17,at Magic,,,,0.463,46%,,28
+Mavericks,58,2027-02-25,Feb 25,at Warriors,,,,0.484,48%,,29
+Mavericks,59,2027-02-26,Feb 26,at Trail Blazers,,,,0.389,39%,,30
+Mavericks,60,2027-02-28,Feb 28,vs Lakers,,,,0.407,41%,,31
+Mavericks,61,2027-03-02,Mar 2,vs Warriors,,,,0.665,66%,,32
+Mavericks,62,2027-03-04,Mar 4,vs Knicks,,,,0.486,49%,,33
+Mavericks,63,2027-03-08,Mar 8,at Thunder,,,,0.398,40%,,34
+Mavericks,64,2027-03-09,Mar 9,vs Grizzlies,,,,0.546,55%,,35
+Mavericks,65,2027-03-11,Mar 11,vs Wizards,,,,0.777,78%,,36
+Mavericks,66,2027-03-13,Mar 13,vs Pelicans,,,,0.802,80%,,37
+Mavericks,67,2027-03-15,Mar 15,vs Hawks,,,,0.512,51%,,38
+Mavericks,68,2027-03-17,Mar 17,at Thunder,,,,0.454,45%,,39
+Mavericks,69,2027-03-19,Mar 19,at Spurs,,,,0.269,27%,,40
+Mavericks,70,2027-03-21,Mar 21,at Lakers,,,,0.29,29%,,41
+Mavericks,71,2027-03-22,Mar 22,at Clippers,,,,0.542,54%,,42
+Mavericks,72,2027-03-24,Mar 24,at Timberwolves,,,,0.354,35%,,43
+Mavericks,73,2027-03-26,Mar 26,vs Pelicans,,,,0.763,76%,,44
+Mavericks,74,2027-03-28,Mar 28,at Wizards,,,,0.723,72%,,45
+Mavericks,75,2027-03-29,Mar 29,at Bucks,,,,0.669,67%,,46
+Mavericks,76,2027-03-31,Mar 31,vs Nuggets,,,,0.487,49%,,47
+Mavericks,77,2027-04-02,Apr 2,vs Kings,,,,0.8,80%,,48
+Mavericks,78,2027-04-04,Apr 4,vs Timberwolves,,,,0.48,48%,,49
+Mavericks,79,2027-04-06,Apr 6,at Lakers,,,,0.29,29%,,50
+Mavericks,80,2027-04-07,Apr 7,at Trail Blazers,,,,0.389,39%,,51
+Mavericks,81,2027-04-09,Apr 9,at Kings,,,,0.704,70%,,52
+Mavericks,82,2027-04-11,Apr 11,vs Grizzlies,,,,0.546,55%,,53
+Nets,1,2026-10-21,Oct 21,vs Hornets,L 103-110,L,-7.0,,,30,
+Nets,2,2026-10-24,Oct 24,at Cavaliers,L 121-125,L,-4.0,,,29,
+Nets,3,2026-10-25,Oct 25,vs Pacers,L 109-136,L,-27.0,,,28,
+Nets,4,2026-10-27,Oct 27,at Celtics,L 124-125,L,-1.0,,,27,
+Nets,5,2026-10-30,Oct 30,vs Pistons,L 94-110,L,-16.0,,,26,
+Nets,6,2026-11-01,Nov 1,at Pacers,W 98-90,W,8.0,,,25,
+Nets,7,2026-11-02,Nov 2,at Knicks,L 90-103,L,-13.0,,,24,
+Nets,8,2026-11-04,Nov 4,vs Hornets,W 114-104,W,10.0,,,23,
+Nets,9,2026-11-07,Nov 7,at Hawks,L 121-124,L,-3.0,,,22,
+Nets,10,2026-11-08,Nov 8,at Mavericks,L 93-130,L,-37.0,,,21,
+Nets,11,2026-11-11,Nov 11,at Pelicans,W 145-111,W,34.0,,,20,
+Nets,12,2026-11-14,Nov 14,at Grizzlies,L 110-129,L,-19.0,,,19,
+Nets,13,2026-11-16,Nov 16,vs Sixers,L 123-135,L,-12.0,,,18,
+Nets,14,2026-11-18,Nov 18,vs Bulls,L 107-137,L,-30.0,,,17,
+Nets,15,2026-11-20,Nov 20,vs Magic,L 111-113,L,-2.0,,,16,
+Nets,16,2026-11-23,Nov 23,at Timberwolves,L 116-142,L,-26.0,,,15,
+Nets,17,2026-11-25,Nov 25,at Bucks,W 104-97,W,7.0,,,14,
+Nets,18,2026-11-27,Nov 27,at Raptors,L 100-124,L,-24.0,,,13,
+Nets,19,2026-11-28,Nov 28,at Hornets,W 118-116,W,2.0,,,12,
+Nets,20,2026-11-30,Nov 30,vs Thunder,L 101-109,L,-8.0,,,11,
+Nets,21,2026-12-02,Dec 2,at Thunder,W 119-111,W,8.0,,,10,
+Nets,22,2026-12-07,Dec 7,at Bulls,W 118-91,W,27.0,,,9,
+Nets,23,2026-12-10,Dec 10,vs Pelicans,W 121-116,W,5.0,,,8,
+Nets,24,2026-12-13,Dec 13,vs Celtics,L 105-115,L,-10.0,,,7,
+Nets,25,2026-12-14,Dec 14,at Pistons,W 108-106,W,2.0,,,6,
+Nets,26,2026-12-16,Dec 16,vs Mavericks,L 118-124,L,-6.0,,,5,
+Nets,27,2026-12-18,Dec 18,vs Magic,L 97-101,L,-4.0,,,4,
+Nets,28,2026-12-20,Dec 20,vs Wizards,W 105-102,W,3.0,,,3,
+Nets,29,2026-12-21,Dec 21,vs Trail Blazers,W 112-95,W,17.0,,,2,
+Nets,30,2026-12-23,Dec 23,vs Spurs,L 90-94,L,-4.0,,,1,
+Nets,31,2026-12-26,Dec 26,vs Pelicans,,,,0.626,63%,,1
+Nets,32,2026-12-27,Dec 27,at Knicks,,,,0.189,19%,,2
+Nets,33,2026-12-29,Dec 29,at Trail Blazers,,,,0.295,30%,,3
+Nets,34,2026-12-31,Dec 31,at Kings,,,,0.553,55%,,4
+Nets,35,2027-01-02,Jan 2,at Warriors,,,,0.328,33%,,5
+Nets,36,2027-01-04,Jan 4,at Jazz,,,,0.407,41%,,6
+Nets,37,2027-01-06,Jan 6,vs Jazz,,,,0.535,54%,,7
+Nets,38,2027-01-07,Jan 7,vs Heat,,,,0.317,32%,,8
+Nets,39,2027-01-09,Jan 9,vs Rockets,,,,0.246,25%,,9
+Nets,40,2027-01-11,Jan 11,at Pacers,,,,0.33,33%,,10
+Nets,41,2027-01-12,Jan 12,at Heat,,,,0.216,22%,,11
+Nets,42,2027-01-14,Jan 14,at Sixers,,,,0.306,31%,,12
+Nets,43,2027-01-16,Jan 16,at Celtics,,,,0.142,14%,,13
+Nets,44,2027-01-20,Jan 20,vs Bulls,,,,0.485,48%,,14
+Nets,45,2027-01-21,Jan 21,vs Cavaliers,,,,0.34,34%,,15
+Nets,46,2027-01-23,Jan 23,vs Raptors,,,,0.494,49%,,16
+Nets,47,2027-01-25,Jan 25,vs Heat,,,,0.369,37%,,17
+Nets,48,2027-01-27,Jan 27,vs Suns,,,,0.482,48%,,18
+Nets,49,2027-01-29,Jan 29,vs Clippers,,,,0.566,57%,,19
+Nets,50,2027-01-31,Jan 31,at Magic,,,,0.31,31%,,20
+Nets,51,2027-02-01,Feb 1,vs Knicks,,,,0.282,28%,,21
+Nets,52,2027-02-04,Feb 4,vs Lakers,,,,0.263,26%,,22
+Nets,53,2027-02-06,Feb 6,vs Wizards,,,,0.645,64%,,23
+Nets,54,2027-02-08,Feb 8,at Sixers,,,,0.357,36%,,24
+Nets,55,2027-02-09,Feb 9,vs Timberwolves,,,,0.276,28%,,25
+Nets,56,2027-02-12,Feb 12,at Wizards,,,,0.519,52%,,26
+Nets,57,2027-02-14,Feb 14,at Heat,,,,0.258,26%,,27
+Nets,58,2027-02-17,Feb 17,vs Hawks,,,,0.408,41%,,28
+Nets,59,2027-02-25,Feb 25,vs Sixers,,,,0.426,43%,,29
+Nets,60,2027-02-27,Feb 27,at Bulls,,,,0.308,31%,,30
+Nets,61,2027-03-01,Mar 1,at Nuggets,,,,0.27,27%,,31
+Nets,62,2027-03-03,Mar 3,at Suns,,,,0.306,31%,,32
+Nets,63,2027-03-04,Mar 4,at Clippers,,,,0.381,38%,,33
+Nets,64,2027-03-07,Mar 7,at Lakers,,,,0.211,21%,,34
+Nets,65,2027-03-09,Mar 9,vs Bucks,,,,0.69,69%,,35
+Nets,66,2027-03-11,Mar 11,at Hawks,,,,0.29,29%,,36
+Nets,67,2027-03-13,Mar 13,at Pistons,,,,0.245,24%,,37
+Nets,68,2027-03-15,Mar 15,vs Pacers,,,,0.453,45%,,38
+Nets,69,2027-03-17,Mar 17,at Rockets,,,,0.196,20%,,39
+Nets,70,2027-03-18,Mar 18,at Spurs,,,,0.108,11%,,40
+Nets,71,2027-03-21,Mar 21,vs Kings,,,,0.676,68%,,41
+Nets,72,2027-03-23,Mar 23,vs Celtics,,,,0.217,22%,,42
+Nets,73,2027-03-25,Mar 25,vs Nuggets,,,,0.383,38%,,43
+Nets,74,2027-03-28,Mar 28,vs Grizzlies,,,,0.385,38%,,44
+Nets,75,2027-03-29,Mar 29,vs Warriors,,,,0.395,40%,,45
+Nets,76,2027-03-31,Mar 31,vs Cavaliers,,,,0.394,39%,,46
+Nets,77,2027-04-02,Apr 2,vs Knicks,,,,0.383,38%,,47
+Nets,78,2027-04-04,Apr 4,at Bucks,,,,0.57,57%,,48
+Nets,79,2027-04-05,Apr 5,at Cavaliers,,,,0.278,28%,,49
+Nets,80,2027-04-07,Apr 7,at Raptors,,,,0.422,42%,,50
+Nets,81,2027-04-09,Apr 9,at Hornets,,,,0.325,32%,,51
+Nets,82,2027-04-11,Apr 11,vs Raptors,,,,0.494,49%,,52
+Nuggets,1,2026-10-22,Oct 22,at Thunder,L 84-96,L,-12.0,,,28,
+Nuggets,2,2026-10-24,Oct 24,vs Pelicans,W 141-135,W,6.0,,,27,
+Nuggets,3,2026-10-26,Oct 26,vs Warriors,L 114-134,L,-20.0,,,26,
+Nuggets,4,2026-10-28,Oct 28,at Pelicans,W 104-91,W,13.0,,,25,
+Nuggets,5,2026-10-30,Oct 30,at Suns,W 127-120,W,7.0,,,24,
+Nuggets,6,2026-11-02,Nov 2,vs Trail Blazers,L 110-118,L,-8.0,,,23,
+Nuggets,7,2026-11-04,Nov 4,vs Raptors,W 128-109,W,19.0,,,22,
+Nuggets,8,2026-11-07,Nov 7,at Pacers,W 114-102,W,12.0,,,21,
+Nuggets,9,2026-11-09,Nov 9,at Rockets,L 100-110,L,-10.0,,,20,
+Nuggets,10,2026-11-11,Nov 11,at Grizzlies,W 123-118,W,5.0,,,19,
+Nuggets,11,2026-11-14,Nov 14,at Pelicans,W 116-108,W,8.0,,,18,
+Nuggets,12,2026-11-16,Nov 16,vs Suns,L 105-117,L,-12.0,,,17,
+Nuggets,13,2026-11-18,Nov 18,vs Celtics,W 105-101,W,4.0,,,16,
+Nuggets,14,2026-11-20,Nov 20,vs Rockets,W 133-124,W,9.0,,,15,
+Nuggets,15,2026-11-22,Nov 22,at Bulls,W 151-145,W,6.0,,,14,
+Nuggets,16,2026-11-24,Nov 24,vs Mavericks,L 101-120,L,-19.0,,,13,
+Nuggets,17,2026-11-27,Nov 27,at Jazz,W 120-107,W,13.0,,,12,
+Nuggets,18,2026-11-29,Nov 29,at Raptors,L 105-118,L,-13.0,,,11,
+Nuggets,19,2026-11-30,Nov 30,at Pistons,L 99-112,L,-13.0,,,10,
+Nuggets,20,2026-12-02,Dec 2,at Sixers,L 103-119,L,-16.0,,,9,
+Nuggets,21,2026-12-06,Dec 6,vs Kings,W 115-102,W,13.0,,,8,
+Nuggets,22,2026-12-10,Dec 10,at Warriors,L 117-142,L,-25.0,,,7,
+Nuggets,23,2026-12-12,Dec 12,at Jazz,W 137-123,W,14.0,,,6,
+Nuggets,24,2026-12-15,Dec 15,at Trail Blazers,W 120-111,W,9.0,,,5,
+Nuggets,25,2026-12-17,Dec 17,vs Hawks,L 115-122,L,-7.0,,,4,
+Nuggets,26,2026-12-19,Dec 19,vs Lakers,L 106-114,L,-8.0,,,3,
+Nuggets,27,2026-12-21,Dec 21,at Clippers,W 126-88,W,38.0,,,2,
+Nuggets,28,2026-12-23,Dec 23,at Lakers,W 132-110,W,22.0,,,1,
+Nuggets,29,2026-12-25,Dec 25,at Warriors,,,,0.562,56%,,1
+Nuggets,30,2026-12-27,Dec 27,vs Pacers,,,,0.733,73%,,2
+Nuggets,31,2026-12-28,Dec 28,vs Timberwolves,,,,0.557,56%,,3
+Nuggets,32,2026-12-31,Dec 31,at Timberwolves,,,,0.428,43%,,4
+Nuggets,33,2027-01-02,Jan 2,vs Knicks,,,,0.564,56%,,5
+Nuggets,34,2027-01-03,Jan 3,vs Pistons,,,,0.532,53%,,6
+Nuggets,35,2027-01-05,Jan 5,vs Suns,,,,0.71,71%,,7
+Nuggets,36,2027-01-07,Jan 7,at Hornets,,,,0.558,56%,,8
+Nuggets,37,2027-01-09,Jan 9,at Cavaliers,,,,0.503,50%,,9
+Nuggets,38,2027-01-11,Jan 11,at Knicks,,,,0.435,44%,,10
+Nuggets,39,2027-01-12,Jan 12,at Bucks,,,,0.734,73%,,11
+Nuggets,40,2027-01-14,Jan 14,vs Grizzlies,,,,0.621,62%,,12
+Nuggets,41,2027-01-16,Jan 16,vs Hornets,,,,0.68,68%,,13
+Nuggets,42,2027-01-17,Jan 17,vs Magic,,,,0.611,61%,,14
+Nuggets,43,2027-01-19,Jan 19,vs Jazz,,,,0.752,75%,,15
+Nuggets,44,2027-01-21,Jan 21,vs Wizards,,,,0.827,83%,,16
+Nuggets,45,2027-01-23,Jan 23,vs Bucks,,,,0.88,88%,,17
+Nuggets,46,2027-01-25,Jan 25,vs Kings,,,,0.845,84%,,18
+Nuggets,47,2027-01-27,Jan 27,at Timberwolves,,,,0.428,43%,,19
+Nuggets,48,2027-01-30,Jan 30,at Thunder,,,,0.474,47%,,20
+Nuggets,49,2027-01-31,Jan 31,vs Trail Blazers,,,,0.595,60%,,21
+Nuggets,50,2027-02-02,Feb 2,vs Thunder,,,,0.603,60%,,22
+Nuggets,51,2027-02-04,Feb 4,vs Mavericks,,,,0.639,64%,,23
+Nuggets,52,2027-02-05,Feb 5,vs Clippers,,,,0.731,73%,,24
+Nuggets,53,2027-02-07,Feb 7,at Hawks,,,,0.46,46%,,25
+Nuggets,54,2027-02-09,Feb 9,at Celtics,,,,0.302,30%,,26
+Nuggets,55,2027-02-11,Feb 11,vs Bulls,,,,0.663,66%,,27
+Nuggets,56,2027-02-12,Feb 12,at Lakers,,,,0.307,31%,,28
+Nuggets,57,2027-02-14,Feb 14,at Rockets,,,,0.338,34%,,29
+Nuggets,58,2027-02-17,Feb 17,vs Jazz,,,,0.752,75%,,30
+Nuggets,59,2027-02-26,Feb 26,vs Lakers,,,,0.484,48%,,31
+Nuggets,60,2027-02-28,Feb 28,at Spurs,,,,0.286,29%,,32
+Nuggets,61,2027-03-01,Mar 1,vs Nets,,,,0.73,73%,,33
+Nuggets,62,2027-03-03,Mar 3,vs Spurs,,,,0.402,40%,,34
+Nuggets,63,2027-03-07,Mar 7,vs Timberwolves,,,,0.557,56%,,35
+Nuggets,64,2027-03-08,Mar 8,at Kings,,,,0.721,72%,,36
+Nuggets,65,2027-03-10,Mar 10,at Trail Blazers,,,,0.58,58%,,37
+Nuggets,66,2027-03-12,Mar 12,vs Warriors,,,,0.684,68%,,38
+Nuggets,67,2027-03-14,Mar 14,vs Heat,,,,0.605,60%,,39
+Nuggets,68,2027-03-16,Mar 16,at Clippers,,,,0.671,67%,,40
+Nuggets,69,2027-03-18,Mar 18,vs Cavaliers,,,,0.63,63%,,41
+Nuggets,70,2027-03-20,Mar 20,at Magic,,,,0.541,54%,,42
+Nuggets,71,2027-03-21,Mar 21,at Heat,,,,0.42,42%,,43
+Nuggets,72,2027-03-24,Mar 24,at Wizards,,,,0.739,74%,,44
+Nuggets,73,2027-03-25,Mar 25,at Nets,,,,0.617,62%,,45
+Nuggets,74,2027-03-28,Mar 28,vs Sixers,,,,0.661,66%,,46
+Nuggets,75,2027-03-29,Mar 29,at Kings,,,,0.721,72%,,47
+Nuggets,76,2027-03-31,Mar 31,at Mavericks,,,,0.513,51%,,48
+Nuggets,77,2027-04-02,Apr 2,at Suns,,,,0.536,54%,,49
+Nuggets,78,2027-04-04,Apr 4,vs Grizzlies,,,,0.621,62%,,50
+Nuggets,79,2027-04-06,Apr 6,vs Pelicans,,,,0.847,85%,,51
+Nuggets,80,2027-04-08,Apr 8,vs Clippers,,,,0.774,77%,,52
+Nuggets,81,2027-04-09,Apr 9,at Spurs,,,,0.241,24%,,53
+Nuggets,82,2027-04-11,Apr 11,vs Thunder,,,,0.603,60%,,54
+Pacers,1,2026-10-21,Oct 21,at Pelicans,W 123-120,W,3.0,,,30,
+Pacers,2,2026-10-23,Oct 23,vs Mavericks,L 105-121,L,-16.0,,,29,
+Pacers,3,2026-10-25,Oct 25,at Nets,W 136-109,W,27.0,,,28,
+Pacers,4,2026-10-26,Oct 26,at Bucks,L 102-110,L,-8.0,,,27,
+Pacers,5,2026-10-28,Oct 28,vs Sixers,L 109-114,L,-5.0,,,26,
+Pacers,6,2026-10-30,Oct 30,at Heat,L 125-145,L,-20.0,,,25,
+Pacers,7,2026-11-01,Nov 1,vs Nets,L 90-98,L,-8.0,,,24,
+Pacers,8,2026-11-02,Nov 2,vs Hawks,L 104-108,L,-4.0,,,23,
+Pacers,9,2026-11-04,Nov 4,at Grizzlies,W 107-103,W,4.0,,,22,
+Pacers,10,2026-11-07,Nov 7,vs Nuggets,L 102-114,L,-12.0,,,21,
+Pacers,11,2026-11-09,Nov 9,at Mavericks,L 122-125,L,-3.0,,,20,
+Pacers,12,2026-11-11,Nov 11,vs Wizards,W 114-101,W,13.0,,,19,
+Pacers,13,2026-11-13,Nov 13,vs Knicks,W 106-104,W,2.0,,,18,
+Pacers,14,2026-11-15,Nov 15,at Sixers,L 124-131,L,-7.0,,,17,
+Pacers,15,2026-11-18,Nov 18,vs Rockets,L 104-119,L,-15.0,,,16,
+Pacers,16,2026-11-20,Nov 20,at Cavaliers,L 119-128,L,-9.0,,,15,
+Pacers,17,2026-11-22,Nov 22,at Knicks,L 106-113,L,-7.0,,,14,
+Pacers,18,2026-11-23,Nov 23,vs Thunder,W 125-120,W,5.0,,,13,
+Pacers,19,2026-11-27,Nov 27,vs Sixers,L 87-111,L,-24.0,,,12,
+Pacers,20,2026-11-28,Nov 28,at Bulls,L 107-108,L,-1.0,,,11,
+Pacers,21,2026-12-01,Dec 1,at Cavaliers,W 124-107,W,17.0,,,10,
+Pacers,22,2026-12-02,Dec 2,at Hawks,W 127-119,W,8.0,,,9,
+Pacers,23,2026-12-07,Dec 7,vs Heat,W 138-110,W,28.0,,,8,
+Pacers,24,2026-12-10,Dec 10,at Wizards,L 105-106,L,-1.0,,,7,
+Pacers,25,2026-12-13,Dec 13,vs Pistons,W 122-108,W,14.0,,,6,
+Pacers,26,2026-12-16,Dec 16,vs Warriors,W 129-106,W,23.0,,,5,
+Pacers,27,2026-12-17,Dec 17,vs Trail Blazers,L 100-108,L,-8.0,,,4,
+Pacers,28,2026-12-20,Dec 20,at Clippers,W 132-124,W,8.0,,,3,
+Pacers,29,2026-12-21,Dec 21,at Lakers,L 108-109,L,-1.0,,,2,
+Pacers,30,2026-12-23,Dec 23,at Suns,W 111-82,W,29.0,,,1,
+Pacers,31,2026-12-26,Dec 26,at Jazz,,,,0.517,52%,,1
+Pacers,32,2026-12-27,Dec 27,at Nuggets,,,,0.267,27%,,2
+Pacers,33,2026-12-29,Dec 29,vs Clippers,,,,0.671,67%,,3
+Pacers,34,2026-12-31,Dec 31,vs Magic,,,,0.541,54%,,4
+Pacers,35,2027-01-02,Jan 2,vs Timberwolves,,,,0.429,43%,,5
+Pacers,36,2027-01-04,Jan 4,vs Bulls,,,,0.54,54%,,6
+Pacers,37,2027-01-06,Jan 6,at Spurs,,,,0.192,19%,,7
+Pacers,38,2027-01-07,Jan 7,at Hawks,,,,0.288,29%,,8
+Pacers,39,2027-01-09,Jan 9,vs Bucks,,,,0.777,78%,,9
+Pacers,40,2027-01-11,Jan 11,vs Nets,,,,0.67,67%,,10
+Pacers,41,2027-01-13,Jan 13,vs Bucks,,,,0.814,81%,,11
+Pacers,42,2027-01-15,Jan 15,vs Suns,,,,0.537,54%,,12
+Pacers,43,2027-01-17,Jan 17,at Wizards,,,,0.628,63%,,13
+Pacers,44,2027-01-19,Jan 19,at Sixers,,,,0.464,46%,,14
+Pacers,45,2027-01-20,Jan 20,at Celtics,,,,0.17,17%,,15
+Pacers,46,2027-01-22,Jan 22,at Pistons,,,,0.336,34%,,16
+Pacers,47,2027-01-26,Jan 26,vs Bulls,,,,0.596,60%,,17
+Pacers,48,2027-01-28,Jan 28,vs Lakers,,,,0.358,36%,,18
+Pacers,49,2027-01-30,Jan 30,vs Wizards,,,,0.74,74%,,19
+Pacers,50,2027-02-01,Feb 1,vs Heat,,,,0.477,48%,,20
+Pacers,51,2027-02-03,Feb 3,vs Hawks,,,,0.461,46%,,21
+Pacers,52,2027-02-05,Feb 5,at Thunder,,,,0.403,40%,,22
+Pacers,53,2027-02-08,Feb 8,vs Pelicans,,,,0.724,72%,,23
+Pacers,54,2027-02-10,Feb 10,vs Cavaliers,,,,0.561,56%,,24
+Pacers,55,2027-02-11,Feb 11,vs Jazz,,,,0.589,59%,,25
+Pacers,56,2027-02-13,Feb 13,vs Kings,,,,0.765,76%,,26
+Pacers,57,2027-02-15,Feb 15,at Warriors,,,,0.433,43%,,27
+Pacers,58,2027-02-17,Feb 17,at Kings,,,,0.659,66%,,28
+Pacers,59,2027-02-18,Feb 18,at Trail Blazers,,,,0.342,34%,,29
+Pacers,60,2027-02-26,Feb 26,at Timberwolves,,,,0.308,31%,,30
+Pacers,61,2027-02-28,Feb 28,vs Raptors,,,,0.604,60%,,31
+Pacers,62,2027-03-02,Mar 2,vs Celtics,,,,0.303,30%,,32
+Pacers,63,2027-03-04,Mar 4,at Magic,,,,0.412,41%,,33
+Pacers,64,2027-03-06,Mar 6,at Heat,,,,0.352,35%,,34
+Pacers,65,2027-03-08,Mar 8,vs Hornets,,,,0.559,56%,,35
+Pacers,66,2027-03-11,Mar 11,at Hornets,,,,0.486,49%,,36
+Pacers,67,2027-03-13,Mar 13,at Rockets,,,,0.233,23%,,37
+Pacers,68,2027-03-15,Mar 15,at Nets,,,,0.547,55%,,38
+Pacers,69,2027-03-16,Mar 16,vs Pistons,,,,0.404,40%,,39
+Pacers,70,2027-03-18,Mar 18,vs Raptors,,,,0.604,60%,,40
+Pacers,71,2027-03-20,Mar 20,at Bucks,,,,0.674,67%,,41
+Pacers,72,2027-03-22,Mar 22,at Magic,,,,0.412,41%,,42
+Pacers,73,2027-03-24,Mar 24,vs Grizzlies,,,,0.494,49%,,43
+Pacers,74,2027-03-25,Mar 25,vs Spurs,,,,0.286,29%,,44
+Pacers,75,2027-03-29,Mar 29,at Bulls,,,,0.411,41%,,45
+Pacers,76,2027-03-30,Mar 30,vs Celtics,,,,0.257,26%,,46
+Pacers,77,2027-04-01,Apr 1,vs Magic,,,,0.541,54%,,47
+Pacers,78,2027-04-04,Apr 4,at Raptors,,,,0.476,48%,,48
+Pacers,79,2027-04-06,Apr 6,at Hornets,,,,0.429,43%,,49
+Pacers,80,2027-04-07,Apr 7,at Pistons,,,,0.336,34%,,50
+Pacers,81,2027-04-09,Apr 9,vs Cavaliers,,,,0.504,50%,,51
+Pacers,82,2027-04-11,Apr 11,at Knicks,,,,0.314,31%,,52
+Pelicans,1,2026-10-21,Oct 21,vs Pacers,L 120-123,L,-3.0,,,32,
+Pelicans,2,2026-10-23,Oct 23,at Jazz,L 119-120,L,-1.0,,,31,
+Pelicans,3,2026-10-24,Oct 24,at Nuggets,L 135-141,L,-6.0,,,30,
+Pelicans,4,2026-10-28,Oct 28,vs Nuggets,L 91-104,L,-13.0,,,29,
+Pelicans,5,2026-10-29,Oct 29,vs Kings,W 132-120,W,12.0,,,28,
+Pelicans,6,2026-10-31,Oct 31,vs Hawks,W 121-99,W,22.0,,,27,
+Pelicans,7,2026-11-02,Nov 2,at Grizzlies,W 135-134,W,1.0,,,26,
+Pelicans,8,2026-11-04,Nov 4,vs Jazz,W 120-113,W,7.0,,,25,
+Pelicans,9,2026-11-06,Nov 6,vs Timberwolves,L 109-115,L,-6.0,,,24,
+Pelicans,10,2026-11-08,Nov 8,at Clippers,L 123-139,L,-16.0,,,23,
+Pelicans,11,2026-11-09,Nov 9,at Warriors,L 87-138,L,-51.0,,,22,
+Pelicans,12,2026-11-11,Nov 11,vs Nets,L 111-145,L,-34.0,,,21,
+Pelicans,13,2026-11-13,Nov 13,vs Grizzlies,L 111-142,L,-31.0,,,20,
+Pelicans,14,2026-11-14,Nov 14,vs Nuggets,L 108-116,L,-8.0,,,19,
+Pelicans,15,2026-11-16,Nov 16,vs Warriors,W 115-94,W,21.0,,,18,
+Pelicans,16,2026-11-18,Nov 18,vs Pistons,L 109-122,L,-13.0,,,17,
+Pelicans,17,2026-11-20,Nov 20,at Thunder,L 120-126,L,-6.0,,,16,
+Pelicans,18,2026-11-21,Nov 21,at Spurs,L 91-114,L,-23.0,,,15,
+Pelicans,19,2026-11-23,Nov 23,vs Suns,L 119-123,L,-4.0,,,14,
+Pelicans,20,2026-11-27,Nov 27,at Clippers,W 105-104,W,1.0,,,13,
+Pelicans,21,2026-11-29,Nov 29,at Trail Blazers,L 109-112,L,-3.0,,,12,
+Pelicans,22,2026-11-30,Nov 30,at Kings,W 113-105,W,8.0,,,11,
+Pelicans,23,2026-12-02,Dec 2,vs Lakers,L 123-129,L,-6.0,,,10,
+Pelicans,24,2026-12-07,Dec 7,vs Warriors,L 119-120,L,-1.0,,,9,
+Pelicans,25,2026-12-10,Dec 10,at Nets,L 116-121,L,-5.0,,,8,
+Pelicans,26,2026-12-13,Dec 13,at Kings,W 122-110,W,12.0,,,7,
+Pelicans,27,2026-12-14,Dec 14,at Lakers,L 103-111,L,-8.0,,,6,
+Pelicans,28,2026-12-16,Dec 16,vs Knicks,L 113-114,L,-1.0,,,5,
+Pelicans,29,2026-12-18,Dec 18,vs Kings,L 112-123,L,-11.0,,,4,
+Pelicans,30,2026-12-20,Dec 20,vs Spurs,L 96-109,L,-13.0,,,3,
+Pelicans,31,2026-12-21,Dec 21,vs Grizzlies,L 90-102,L,-12.0,,,2,
+Pelicans,32,2026-12-23,Dec 23,vs Thunder,L 98-108,L,-10.0,,,1,
+Pelicans,33,2026-12-26,Dec 26,at Nets,,,,0.374,37%,,1
+Pelicans,34,2026-12-28,Dec 28,at Raptors,,,,0.31,31%,,2
+Pelicans,35,2026-12-30,Dec 30,at Pistons,,,,0.2,20%,,3
+Pelicans,36,2026-12-31,Dec 31,vs Lakers,,,,0.18,18%,,4
+Pelicans,37,2027-01-02,Jan 2,vs Heat,,,,0.311,31%,,5
+Pelicans,38,2027-01-04,Jan 4,vs Mavericks,,,,0.343,34%,,6
+Pelicans,39,2027-01-06,Jan 6,vs Trail Blazers,,,,0.353,35%,,7
+Pelicans,40,2027-01-08,Jan 8,vs Magic,,,,0.424,42%,,8
+Pelicans,41,2027-01-10,Jan 10,at Heat,,,,0.212,21%,,9
+Pelicans,42,2027-01-14,Jan 14,at Spurs,,,,0.133,13%,,10
+Pelicans,43,2027-01-17,Jan 17,vs Spurs,,,,0.133,13%,,11
+Pelicans,44,2027-01-20,Jan 20,vs Thunder,,,,0.309,31%,,12
+Pelicans,45,2027-01-22,Jan 22,vs Mavericks,,,,0.343,34%,,13
+Pelicans,46,2027-01-25,Jan 25,vs Cavaliers,,,,0.335,34%,,14
+Pelicans,47,2027-01-27,Jan 27,at Rockets,,,,0.159,16%,,15
+Pelicans,48,2027-01-28,Jan 28,vs Sixers,,,,0.365,36%,,16
+Pelicans,49,2027-01-30,Jan 30,at Cavaliers,,,,0.273,27%,,17
+Pelicans,50,2027-02-01,Feb 1,at Sixers,,,,0.254,25%,,18
+Pelicans,51,2027-02-02,Feb 2,at Magic,,,,0.216,22%,,19
+Pelicans,52,2027-02-04,Feb 4,at Wizards,,,,0.455,46%,,20
+Pelicans,53,2027-02-06,Feb 6,at Bulls,,,,0.257,26%,,21
+Pelicans,54,2027-02-08,Feb 8,at Pacers,,,,0.276,28%,,22
+Pelicans,55,2027-02-10,Feb 10,at Hawks,,,,0.201,20%,,23
+Pelicans,56,2027-02-12,Feb 12,vs Rockets,,,,0.242,24%,,24
+Pelicans,57,2027-02-14,Feb 14,vs Clippers,,,,0.503,50%,,25
+Pelicans,58,2027-02-16,Feb 16,at Trail Blazers,,,,0.244,24%,,26
+Pelicans,59,2027-02-17,Feb 17,at Warriors,,,,0.231,23%,,27
+Pelicans,60,2027-02-25,Feb 25,vs Suns,,,,0.364,36%,,28
+Pelicans,61,2027-02-27,Feb 27,at Suns,,,,0.254,25%,,29
+Pelicans,62,2027-03-01,Mar 1,vs Jazz,,,,0.472,47%,,30
+Pelicans,63,2027-03-03,Mar 3,at Rockets,,,,0.131,13%,,31
+Pelicans,64,2027-03-05,Mar 5,vs Bucks,,,,0.633,63%,,32
+Pelicans,65,2027-03-06,Mar 6,at Grizzlies,,,,0.186,19%,,33
+Pelicans,66,2027-03-08,Mar 8,at Timberwolves,,,,0.218,22%,,34
+Pelicans,67,2027-03-10,Mar 10,at Hornets,,,,0.271,27%,,35
+Pelicans,68,2027-03-12,Mar 12,vs Raptors,,,,0.431,43%,,36
+Pelicans,69,2027-03-13,Mar 13,at Mavericks,,,,0.198,20%,,37
+Pelicans,70,2027-03-16,Mar 16,vs Timberwolves,,,,0.271,27%,,38
+Pelicans,71,2027-03-18,Mar 18,vs Hornets,,,,0.385,38%,,39
+Pelicans,72,2027-03-19,Mar 19,vs Rockets,,,,0.167,17%,,40
+Pelicans,73,2027-03-21,Mar 21,at Celtics,,,,0.113,11%,,41
+Pelicans,74,2027-03-23,Mar 23,at Knicks,,,,0.185,18%,,42
+Pelicans,75,2027-03-26,Mar 26,at Mavericks,,,,0.237,24%,,43
+Pelicans,76,2027-03-28,Mar 28,vs Celtics,,,,0.213,21%,,44
+Pelicans,77,2027-03-31,Mar 31,at Bucks,,,,0.506,51%,,45
+Pelicans,78,2027-04-03,Apr 3,at Thunder,,,,0.21,21%,,46
+Pelicans,79,2027-04-05,Apr 5,vs Wizards,,,,0.585,58%,,47
+Pelicans,80,2027-04-06,Apr 6,at Nuggets,,,,0.153,15%,,48
+Pelicans,81,2027-04-08,Apr 8,at Jazz,,,,0.347,35%,,49
+Pelicans,82,2027-04-11,Apr 11,vs Bulls,,,,0.367,37%,,50
+Pistons,1,2026-10-20,Oct 20,vs Celtics,W 121-113,W,8.0,,,30,
+Pistons,2,2026-10-23,Oct 23,at Heat,W 128-111,W,17.0,,,29,
+Pistons,3,2026-10-25,Oct 25,at Sixers,W 106-93,W,13.0,,,28,
+Pistons,4,2026-10-27,Oct 27,at Knicks,L 97-111,L,-14.0,,,27,
+Pistons,5,2026-10-28,Oct 28,vs Hornets,W 97-89,W,8.0,,,26,
+Pistons,6,2026-10-30,Oct 30,at Nets,W 110-94,W,16.0,,,25,
+Pistons,7,2026-11-02,Nov 2,at Hornets,W 124-91,W,33.0,,,24,
+Pistons,8,2026-11-04,Nov 4,vs Sixers,L 106-112,L,-6.0,,,23,
+Pistons,9,2026-11-08,Nov 8,vs Lakers,L 116-121,L,-5.0,,,22,
+Pistons,10,2026-11-09,Nov 9,vs Wizards,W 122-111,W,11.0,,,21,
+Pistons,11,2026-11-12,Nov 12,at Wizards,W 144-140,W,4.0,,,20,
+Pistons,12,2026-11-14,Nov 14,at Heat,L 117-137,L,-20.0,,,19,
+Pistons,13,2026-11-17,Nov 17,at Spurs,W 105-93,W,12.0,,,18,
+Pistons,14,2026-11-18,Nov 18,at Pelicans,W 122-109,W,13.0,,,17,
+Pistons,15,2026-11-20,Nov 20,vs Raptors,L 102-105,L,-3.0,,,16,
+Pistons,16,2026-11-22,Nov 22,at Hawks,L 97-107,L,-10.0,,,15,
+Pistons,17,2026-11-24,Nov 24,at Magic,W 104-86,W,18.0,,,14,
+Pistons,18,2026-11-27,Nov 27,vs Bucks,W 113-98,W,15.0,,,13,
+Pistons,19,2026-11-29,Nov 29,vs Magic,L 101-108,L,-7.0,,,12,
+Pistons,20,2026-11-30,Nov 30,vs Nuggets,W 112-99,W,13.0,,,11,
+Pistons,21,2026-12-02,Dec 2,vs Grizzlies,W 97-89,W,8.0,,,10,
+Pistons,22,2026-12-05,Dec 5,vs Celtics,L 103-117,L,-14.0,,,9,
+Pistons,23,2026-12-10,Dec 10,at Sixers,W 110-93,W,17.0,,,8,
+Pistons,24,2026-12-13,Dec 13,at Pacers,L 108-122,L,-14.0,,,7,
+Pistons,25,2026-12-14,Dec 14,vs Nets,L 106-108,L,-2.0,,,6,
+Pistons,26,2026-12-16,Dec 16,vs Suns,L 108-120,L,-12.0,,,5,
+Pistons,27,2026-12-18,Dec 18,vs Cavaliers,W 118-109,W,9.0,,,4,
+Pistons,28,2026-12-20,Dec 20,at Celtics,L 115-118,L,-3.0,,,3,
+Pistons,29,2026-12-22,Dec 22,at Thunder,W 127-117,W,10.0,,,2,
+Pistons,30,2026-12-23,Dec 23,at Hawks,L 102-129,L,-27.0,,,1,
+Pistons,31,2026-12-26,Dec 26,at Bulls,,,,0.515,52%,,1
+Pistons,32,2026-12-27,Dec 27,vs Trail Blazers,,,,0.626,63%,,2
+Pistons,33,2026-12-30,Dec 30,vs Pelicans,,,,0.8,80%,,3
+Pistons,34,2027-01-01,Jan 1,vs Magic,,,,0.693,69%,,4
+Pistons,35,2027-01-03,Jan 3,at Nuggets,,,,0.468,47%,,5
+Pistons,36,2027-01-05,Jan 5,at Kings,,,,0.747,75%,,6
+Pistons,37,2027-01-07,Jan 7,at Warriors,,,,0.594,59%,,7
+Pistons,38,2027-01-08,Jan 8,at Lakers,,,,0.336,34%,,8
+Pistons,39,2027-01-10,Jan 10,vs Jazz,,,,0.733,73%,,9
+Pistons,40,2027-01-12,Jan 12,at Raptors,,,,0.58,58%,,10
+Pistons,41,2027-01-14,Jan 14,vs Mavericks,,,,0.617,62%,,11
+Pistons,42,2027-01-16,Jan 16,at Rockets,,,,0.368,37%,,12
+Pistons,43,2027-01-18,Jan 18,at Cavaliers,,,,0.479,48%,,13
+Pistons,44,2027-01-22,Jan 22,vs Pacers,,,,0.664,66%,,14
+Pistons,45,2027-01-24,Jan 24,vs Timberwolves,,,,0.533,53%,,15
+Pistons,46,2027-01-26,Jan 26,vs Hawks,,,,0.566,57%,,16
+Pistons,47,2027-01-27,Jan 27,at Cavaliers,,,,0.422,42%,,17
+Pistons,48,2027-01-29,Jan 29,at Mavericks,,,,0.489,49%,,18
+Pistons,49,2027-01-31,Jan 31,vs Kings,,,,0.832,83%,,19
+Pistons,50,2027-02-02,Feb 2,vs Bulls,,,,0.641,64%,,20
+Pistons,51,2027-02-03,Feb 3,vs Knicks,,,,0.483,48%,,21
+Pistons,52,2027-02-05,Feb 5,at Sixers,,,,0.512,51%,,22
+Pistons,53,2027-02-07,Feb 7,vs Warriors,,,,0.662,66%,,23
+Pistons,54,2027-02-09,Feb 9,at Clippers,,,,0.649,65%,,24
+Pistons,55,2027-02-10,Feb 10,at Suns,,,,0.454,45%,,25
+Pistons,56,2027-02-13,Feb 13,at Trail Blazers,,,,0.499,50%,,26
+Pistons,57,2027-02-15,Feb 15,at Jazz,,,,0.62,62%,,27
+Pistons,58,2027-02-17,Feb 17,vs Knicks,,,,0.54,54%,,28
+Pistons,59,2027-02-25,Feb 25,vs Heat,,,,0.582,58%,,29
+Pistons,60,2027-02-27,Feb 27,vs Thunder,,,,0.579,58%,,30
+Pistons,61,2027-03-01,Mar 1,vs Bulls,,,,0.641,64%,,31
+Pistons,62,2027-03-02,Mar 2,at Bucks,,,,0.715,72%,,32
+Pistons,63,2027-03-05,Mar 5,vs Celtics,,,,0.398,40%,,33
+Pistons,64,2027-03-09,Mar 9,vs Cavaliers,,,,0.607,61%,,34
+Pistons,65,2027-03-11,Mar 11,vs Bucks,,,,0.841,84%,,35
+Pistons,66,2027-03-13,Mar 13,vs Nets,,,,0.755,76%,,36
+Pistons,67,2027-03-14,Mar 14,at Raptors,,,,0.523,52%,,37
+Pistons,68,2027-03-16,Mar 16,at Pacers,,,,0.596,60%,,38
+Pistons,69,2027-03-18,Mar 18,at Bucks,,,,0.759,76%,,39
+Pistons,70,2027-03-20,Mar 20,vs Hornets,,,,0.658,66%,,40
+Pistons,71,2027-03-22,Mar 22,at Timberwolves,,,,0.404,40%,,41
+Pistons,72,2027-03-24,Mar 24,at Hornets,,,,0.534,53%,,42
+Pistons,73,2027-03-25,Mar 25,vs Rockets,,,,0.438,44%,,43
+Pistons,74,2027-03-27,Mar 27,vs Spurs,,,,0.379,38%,,44
+Pistons,75,2027-03-29,Mar 29,vs Clippers,,,,0.757,76%,,45
+Pistons,76,2027-03-31,Mar 31,vs Raptors,,,,0.699,70%,,46
+Pistons,77,2027-04-02,Apr 2,at Bulls,,,,0.515,52%,,47
+Pistons,78,2027-04-04,Apr 4,vs Heat,,,,0.582,58%,,48
+Pistons,79,2027-04-06,Apr 6,at Grizzlies,,,,0.47,47%,,49
+Pistons,80,2027-04-07,Apr 7,vs Pacers,,,,0.664,66%,,50
+Pistons,81,2027-04-09,Apr 9,at Knicks,,,,0.468,47%,,51
+Pistons,82,2027-04-11,Apr 11,at Wizards,,,,0.72,72%,,52
+Raptors,1,2026-10-21,Oct 21,vs Bulls,W 135-92,W,43.0,,,30,
+Raptors,2,2026-10-23,Oct 23,at Wizards,W 112-102,W,10.0,,,29,
+Raptors,3,2026-10-25,Oct 25,at Timberwolves,L 94-117,L,-23.0,,,28,
+Raptors,4,2026-10-28,Oct 28,vs Magic,W 129-99,W,30.0,,,27,
+Raptors,5,2026-10-30,Oct 30,vs Magic,L 114-121,L,-7.0,,,26,
+Raptors,6,2026-11-01,Nov 1,at Lakers,L 125-131,L,-6.0,,,25,
+Raptors,7,2026-11-02,Nov 2,at Clippers,W 125-118,W,7.0,,,24,
+Raptors,8,2026-11-04,Nov 4,at Nuggets,L 109-128,L,-19.0,,,23,
+Raptors,9,2026-11-06,Nov 6,at Bucks,W 121-107,W,14.0,,,22,
+Raptors,10,2026-11-09,Nov 9,vs Grizzlies,L 102-118,L,-16.0,,,21,
+Raptors,11,2026-11-11,Nov 11,vs Celtics,L 93-98,L,-5.0,,,20,
+Raptors,12,2026-11-12,Nov 12,at Sixers,L 112-123,L,-11.0,,,19,
+Raptors,13,2026-11-15,Nov 15,vs Knicks,L 108-112,L,-4.0,,,18,
+Raptors,14,2026-11-17,Nov 17,vs Knicks,L 102-111,L,-9.0,,,17,
+Raptors,15,2026-11-18,Nov 18,vs Wizards,L 99-103,L,-4.0,,,16,
+Raptors,16,2026-11-20,Nov 20,at Pistons,W 105-102,W,3.0,,,15,
+Raptors,17,2026-11-23,Nov 23,vs Bucks,L 111-116,L,-5.0,,,14,
+Raptors,18,2026-11-27,Nov 27,vs Nets,W 124-100,W,24.0,,,13,
+Raptors,19,2026-11-29,Nov 29,vs Nuggets,W 118-105,W,13.0,,,12,
+Raptors,20,2026-12-01,Dec 1,at Rockets,L 114-119,L,-5.0,,,11,
+Raptors,21,2026-12-02,Dec 2,at Spurs,L 109-120,L,-11.0,,,10,
+Raptors,22,2026-12-07,Dec 7,vs Hornets,W 117-111,W,6.0,,,9,
+Raptors,23,2026-12-10,Dec 10,at Bucks,W 130-119,W,11.0,,,8,
+Raptors,24,2026-12-13,Dec 13,at Thunder,L 110-116,L,-6.0,,,7,
+Raptors,25,2026-12-14,Dec 14,at Hornets,L 99-110,L,-11.0,,,6,
+Raptors,26,2026-12-16,Dec 16,vs Spurs,L 93-106,L,-13.0,,,5,
+Raptors,27,2026-12-18,Dec 18,vs Warriors,W 115-112,W,3.0,,,4,
+Raptors,28,2026-12-20,Dec 20,vs Rockets,W 108-106,W,2.0,,,3,
+Raptors,29,2026-12-22,Dec 22,at Wizards,L 102-109,L,-7.0,,,2,
+Raptors,30,2026-12-23,Dec 23,at Grizzlies,L 104-141,L,-37.0,,,1,
+Raptors,31,2026-12-26,Dec 26,at Magic,,,,0.373,37%,,1
+Raptors,32,2026-12-28,Dec 28,vs Pelicans,,,,0.69,69%,,2
+Raptors,33,2026-12-30,Dec 30,vs Wizards,,,,0.707,71%,,3
+Raptors,34,2027-01-01,Jan 1,vs Clippers,,,,0.686,69%,,4
+Raptors,35,2027-01-03,Jan 3,vs Lakers,,,,0.374,37%,,5
+Raptors,36,2027-01-05,Jan 5,at Cavaliers,,,,0.339,34%,,6
+Raptors,37,2027-01-07,Jan 7,vs Timberwolves,,,,0.389,39%,,7
+Raptors,38,2027-01-08,Jan 8,vs Jazz,,,,0.549,55%,,8
+Raptors,39,2027-01-10,Jan 10,vs Sixers,,,,0.496,50%,,9
+Raptors,40,2027-01-12,Jan 12,vs Pistons,,,,0.42,42%,,10
+Raptors,41,2027-01-13,Jan 13,vs Suns,,,,0.439,44%,,11
+Raptors,42,2027-01-15,Jan 15,vs Heat,,,,0.494,49%,,12
+Raptors,43,2027-01-17,Jan 17,at Bulls,,,,0.372,37%,,13
+Raptors,44,2027-01-19,Jan 19,vs Bulls,,,,0.499,50%,,14
+Raptors,45,2027-01-20,Jan 20,at Knicks,,,,0.236,24%,,15
+Raptors,46,2027-01-23,Jan 23,at Nets,,,,0.506,51%,,16
+Raptors,47,2027-01-25,Jan 25,at Celtics,,,,0.18,18%,,17
+Raptors,48,2027-01-27,Jan 27,vs Mavericks,,,,0.473,47%,,18
+Raptors,49,2027-01-29,Jan 29,vs Cavaliers,,,,0.463,46%,,19
+Raptors,50,2027-01-31,Jan 31,vs Celtics,,,,0.269,27%,,20
+Raptors,51,2027-02-02,Feb 2,at Mavericks,,,,0.348,35%,,21
+Raptors,52,2027-02-04,Feb 4,at Knicks,,,,0.329,33%,,22
+Raptors,53,2027-02-06,Feb 6,vs Bucks,,,,0.747,75%,,23
+Raptors,54,2027-02-07,Feb 7,vs Hornets,,,,0.461,46%,,24
+Raptors,55,2027-02-09,Feb 9,at Cavaliers,,,,0.339,34%,,25
+Raptors,56,2027-02-12,Feb 12,vs Cavaliers,,,,0.463,46%,,26
+Raptors,57,2027-02-14,Feb 14,at Celtics,,,,0.18,18%,,27
+Raptors,58,2027-02-16,Feb 16,at Hawks,,,,0.301,30%,,28
+Raptors,59,2027-02-17,Feb 17,at Hornets,,,,0.337,34%,,29
+Raptors,60,2027-02-26,Feb 26,vs Hawks,,,,0.478,48%,,30
+Raptors,61,2027-02-28,Feb 28,at Pacers,,,,0.396,40%,,31
+Raptors,62,2027-03-02,Mar 2,at Heat,,,,0.315,32%,,32
+Raptors,63,2027-03-03,Mar 3,at Heat,,,,0.315,32%,,33
+Raptors,64,2027-03-05,Mar 5,vs Trail Blazers,,,,0.54,54%,,34
+Raptors,65,2027-03-10,Mar 10,vs Thunder,,,,0.434,43%,,35
+Raptors,66,2027-03-12,Mar 12,at Pelicans,,,,0.569,57%,,36
+Raptors,67,2027-03-14,Mar 14,vs Pistons,,,,0.477,48%,,37
+Raptors,68,2027-03-15,Mar 15,at Sixers,,,,0.317,32%,,38
+Raptors,69,2027-03-18,Mar 18,at Pacers,,,,0.396,40%,,39
+Raptors,70,2027-03-19,Mar 19,vs Kings,,,,0.687,69%,,40
+Raptors,71,2027-03-21,Mar 21,at Jazz,,,,0.476,48%,,41
+Raptors,72,2027-03-23,Mar 23,at Trail Blazers,,,,0.357,36%,,42
+Raptors,73,2027-03-25,Mar 25,at Warriors,,,,0.45,45%,,43
+Raptors,74,2027-03-27,Mar 27,at Kings,,,,0.622,62%,,44
+Raptors,75,2027-03-28,Mar 28,at Suns,,,,0.317,32%,,45
+Raptors,76,2027-03-31,Mar 31,at Pistons,,,,0.301,30%,,46
+Raptors,77,2027-04-02,Apr 2,vs Hawks,,,,0.421,42%,,47
+Raptors,78,2027-04-04,Apr 4,vs Pacers,,,,0.524,52%,,48
+Raptors,79,2027-04-06,Apr 6,vs Sixers,,,,0.496,50%,,49
+Raptors,80,2027-04-07,Apr 7,vs Nets,,,,0.578,58%,,50
+Raptors,81,2027-04-09,Apr 9,at Magic,,,,0.373,37%,,51
+Raptors,82,2027-04-11,Apr 11,at Nets,,,,0.506,51%,,52
+Rockets,1,2026-10-21,Oct 21,vs Mavericks,W 128-110,W,18.0,,,30,
+Rockets,2,2026-10-23,Oct 23,at Spurs,W 114-110,W,4.0,,,29,
+Rockets,3,2026-10-24,Oct 24,at Hawks,W 121-114,W,7.0,,,28,
+Rockets,4,2026-10-26,Oct 26,vs Hawks,W 120-110,W,10.0,,,27,
+Rockets,5,2026-10-28,Oct 28,at Bucks,W 132-100,W,32.0,,,26,
+Rockets,6,2026-10-30,Oct 30,at Mavericks,L 111-116,L,-5.0,,,25,
+Rockets,7,2026-10-31,Oct 31,vs Thunder,W 119-98,W,21.0,,,24,
+Rockets,8,2026-11-02,Nov 2,vs Celtics,W 109-93,W,16.0,,,23,
+Rockets,9,2026-11-04,Nov 4,vs Timberwolves,L 107-117,L,-10.0,,,22,
+Rockets,10,2026-11-07,Nov 7,at Suns,L 99-102,L,-3.0,,,21,
+Rockets,11,2026-11-09,Nov 9,vs Nuggets,W 110-100,W,10.0,,,20,
+Rockets,12,2026-11-11,Nov 11,vs Warriors,W 115-108,W,7.0,,,19,
+Rockets,13,2026-11-13,Nov 13,vs Jazz,W 125-118,W,7.0,,,18,
+Rockets,14,2026-11-15,Nov 15,at Wizards,W 147-119,W,28.0,,,17,
+Rockets,15,2026-11-16,Nov 16,at Heat,L 110-128,L,-18.0,,,16,
+Rockets,16,2026-11-18,Nov 18,at Pacers,W 119-104,W,15.0,,,15,
+Rockets,17,2026-11-20,Nov 20,at Nuggets,L 124-133,L,-9.0,,,14,
+Rockets,18,2026-11-23,Nov 23,vs Clippers,W 116-104,W,12.0,,,13,
+Rockets,19,2026-11-25,Nov 25,vs Suns,W 116-104,W,12.0,,,12,
+Rockets,20,2026-11-28,Nov 28,vs Sixers,W 131-93,W,38.0,,,11,
+Rockets,21,2026-11-30,Nov 30,vs Lakers,W 110-105,W,5.0,,,10,
+Rockets,22,2026-12-01,Dec 1,vs Raptors,W 119-114,W,5.0,,,9,
+Rockets,23,2026-12-06,Dec 6,vs Suns,W 121-110,W,11.0,,,8,
+Rockets,24,2026-12-10,Dec 10,at Clippers,W 127-113,W,14.0,,,7,
+Rockets,25,2026-12-13,Dec 13,at Bulls,L 107-115,L,-8.0,,,6,
+Rockets,26,2026-12-14,Dec 14,vs Knicks,L 107-113,L,-6.0,,,5,
+Rockets,27,2026-12-16,Dec 16,vs Bucks,W 122-111,W,11.0,,,4,
+Rockets,28,2026-12-18,Dec 18,at Grizzlies,W 131-104,W,27.0,,,3,
+Rockets,29,2026-12-20,Dec 20,at Raptors,L 106-108,L,-2.0,,,2,
+Rockets,30,2026-12-23,Dec 23,at Sixers,W 124-97,W,27.0,,,1,
+Rockets,31,2026-12-27,Dec 27,vs Thunder,,,,0.697,70%,,1
+Rockets,32,2026-12-29,Dec 29,at Lakers,,,,0.457,46%,,2
+Rockets,33,2026-12-30,Dec 30,at Warriors,,,,0.607,61%,,3
+Rockets,34,2027-01-01,Jan 1,vs Mavericks,,,,0.728,73%,,4
+Rockets,35,2027-01-03,Jan 3,vs Cavaliers,,,,0.764,76%,,5
+Rockets,36,2027-01-05,Jan 5,vs Timberwolves,,,,0.656,66%,,6
+Rockets,37,2027-01-07,Jan 7,vs Grizzlies,,,,0.713,71%,,7
+Rockets,38,2027-01-09,Jan 9,at Nets,,,,0.754,75%,,8
+Rockets,39,2027-01-11,Jan 11,at Celtics,,,,0.396,40%,,9
+Rockets,40,2027-01-13,Jan 13,at Thunder,,,,0.577,58%,,10
+Rockets,41,2027-01-15,Jan 15,vs Wizards,,,,0.878,88%,,11
+Rockets,42,2027-01-16,Jan 16,vs Pistons,,,,0.632,63%,,12
+Rockets,43,2027-01-18,Jan 18,at Grizzlies,,,,0.596,60%,,13
+Rockets,44,2027-01-20,Jan 20,at Timberwolves,,,,0.531,53%,,14
+Rockets,45,2027-01-22,Jan 22,at Hornets,,,,0.656,66%,,15
+Rockets,46,2027-01-24,Jan 24,at Magic,,,,0.64,64%,,16
+Rockets,47,2027-01-26,Jan 26,at Spurs,,,,0.377,38%,,17
+Rockets,48,2027-01-27,Jan 27,vs Pelicans,,,,0.841,84%,,18
+Rockets,49,2027-01-29,Jan 29,vs Magic,,,,0.79,79%,,19
+Rockets,50,2027-01-31,Jan 31,at Mavericks,,,,0.614,61%,,20
+Rockets,51,2027-02-03,Feb 3,vs Jazz,,,,0.821,82%,,21
+Rockets,52,2027-02-05,Feb 5,at Suns,,,,0.636,64%,,22
+Rockets,53,2027-02-07,Feb 7,at Kings,,,,0.861,86%,,23
+Rockets,54,2027-02-09,Feb 9,at Jazz,,,,0.731,73%,,24
+Rockets,55,2027-02-11,Feb 11,vs Kings,,,,0.892,89%,,25
+Rockets,56,2027-02-12,Feb 12,at Pelicans,,,,0.758,76%,,26
+Rockets,57,2027-02-14,Feb 14,vs Nuggets,,,,0.662,66%,,27
+Rockets,58,2027-02-16,Feb 16,at Clippers,,,,0.755,76%,,28
+Rockets,59,2027-02-18,Feb 18,at Lakers,,,,0.457,46%,,29
+Rockets,60,2027-02-26,Feb 26,vs Hornets,,,,0.802,80%,,30
+Rockets,61,2027-02-28,Feb 28,vs Heat,,,,0.699,70%,,31
+Rockets,62,2027-03-01,Mar 1,vs Warriors,,,,0.722,72%,,32
+Rockets,63,2027-03-03,Mar 3,vs Pelicans,,,,0.869,87%,,33
+Rockets,64,2027-03-05,Mar 5,vs Spurs,,,,0.504,50%,,34
+Rockets,65,2027-03-07,Mar 7,at Warriors,,,,0.66,66%,,35
+Rockets,66,2027-03-08,Mar 8,at Clippers,,,,0.71,71%,,36
+Rockets,67,2027-03-10,Mar 10,at Jazz,,,,0.731,73%,,37
+Rockets,68,2027-03-13,Mar 13,vs Pacers,,,,0.767,77%,,38
+Rockets,69,2027-03-16,Mar 16,vs Spurs,,,,0.504,50%,,39
+Rockets,70,2027-03-17,Mar 17,vs Nets,,,,0.804,80%,,40
+Rockets,71,2027-03-19,Mar 19,at Pelicans,,,,0.833,83%,,41
+Rockets,72,2027-03-22,Mar 22,at Cavaliers,,,,0.605,60%,,42
+Rockets,73,2027-03-24,Mar 24,at Knicks,,,,0.594,59%,,43
+Rockets,74,2027-03-25,Mar 25,at Pistons,,,,0.562,56%,,44
+Rockets,75,2027-03-28,Mar 28,vs Lakers,,,,0.586,59%,,45
+Rockets,76,2027-03-30,Mar 30,at Trail Blazers,,,,0.624,62%,,46
+Rockets,77,2027-03-31,Mar 31,at Trail Blazers,,,,0.624,62%,,47
+Rockets,78,2027-04-02,Apr 2,vs Grizzlies,,,,0.713,71%,,48
+Rockets,79,2027-04-04,Apr 4,vs Bulls,,,,0.749,75%,,49
+Rockets,80,2027-04-07,Apr 7,vs Kings,,,,0.912,91%,,50
+Rockets,81,2027-04-09,Apr 9,vs Trail Blazers,,,,0.736,74%,,51
+Rockets,82,2027-04-11,Apr 11,at Timberwolves,,,,0.531,53%,,52
+Sixers,1,2026-10-20,Oct 20,at Knicks,W 106-100,W,6.0,,,30,
+Sixers,2,2026-10-22,Oct 22,vs Cavaliers,W 114-106,W,8.0,,,29,
+Sixers,3,2026-10-24,Oct 24,vs Bucks,W 127-116,W,11.0,,,28,
+Sixers,4,2026-10-25,Oct 25,vs Pistons,L 93-106,L,-13.0,,,27,
+Sixers,5,2026-10-28,Oct 28,at Pacers,W 114-109,W,5.0,,,26,
+Sixers,6,2026-10-30,Oct 30,vs Knicks,W 98-93,W,5.0,,,25,
+Sixers,7,2026-10-31,Oct 31,at Hornets,W 109-104,W,5.0,,,24,
+Sixers,8,2026-11-02,Nov 2,vs Bulls,W 126-107,W,19.0,,,23,
+Sixers,9,2026-11-04,Nov 4,at Pistons,W 112-106,W,6.0,,,22,
+Sixers,10,2026-11-06,Nov 6,at Cavaliers,L 95-119,L,-24.0,,,21,
+Sixers,11,2026-11-08,Nov 8,at Bulls,W 127-121,W,6.0,,,20,
+Sixers,12,2026-11-10,Nov 10,vs Celtics,L 101-123,L,-22.0,,,19,
+Sixers,13,2026-11-12,Nov 12,vs Raptors,W 123-112,W,11.0,,,18,
+Sixers,14,2026-11-15,Nov 15,vs Pacers,W 131-124,W,7.0,,,17,
+Sixers,15,2026-11-16,Nov 16,at Nets,W 135-123,W,12.0,,,16,
+Sixers,16,2026-11-18,Nov 18,at Magic,W 121-116,W,5.0,,,15,
+Sixers,17,2026-11-21,Nov 21,vs Bucks,W 132-129,W,3.0,,,14,
+Sixers,18,2026-11-23,Nov 23,vs Trail Blazers,L 111-128,L,-17.0,,,13,
+Sixers,19,2026-11-25,Nov 25,vs Heat,W 111-104,W,7.0,,,12,
+Sixers,20,2026-11-27,Nov 27,at Pacers,W 111-87,W,24.0,,,11,
+Sixers,21,2026-11-28,Nov 28,at Rockets,L 93-131,L,-38.0,,,10,
+Sixers,22,2026-12-01,Dec 1,vs Grizzlies,W 103-97,W,6.0,,,9,
+Sixers,23,2026-12-02,Dec 2,vs Nuggets,W 119-103,W,16.0,,,8,
+Sixers,24,2026-12-04,Dec 4,at Hawks,L 98-107,L,-9.0,,,7,
+Sixers,25,2026-12-10,Dec 10,vs Pistons,L 93-110,L,-17.0,,,6,
+Sixers,26,2026-12-12,Dec 12,vs Magic,L 100-118,L,-18.0,,,5,
+Sixers,27,2026-12-14,Dec 14,at Magic,L 101-133,L,-32.0,,,4,
+Sixers,28,2026-12-17,Dec 17,vs Mavericks,W 111-108,W,3.0,,,3,
+Sixers,29,2026-12-21,Dec 21,at Hornets,L 96-107,L,-11.0,,,2,
+Sixers,30,2026-12-23,Dec 23,vs Rockets,L 97-124,L,-27.0,,,1,
+Sixers,31,2026-12-25,Dec 25,at Lakers,,,,0.271,27%,,1
+Sixers,32,2026-12-27,Dec 27,at Clippers,,,,0.631,63%,,2
+Sixers,33,2026-12-29,Dec 29,at Kings,,,,0.684,68%,,3
+Sixers,34,2026-12-30,Dec 30,at Suns,,,,0.38,38%,,4
+Sixers,35,2027-01-01,Jan 1,at Bucks,,,,0.745,74%,,5
+Sixers,36,2027-01-04,Jan 4,vs Hawks,,,,0.489,49%,,6
+Sixers,37,2027-01-06,Jan 6,vs Thunder,,,,0.503,50%,,7
+Sixers,38,2027-01-08,Jan 8,vs Heat,,,,0.563,56%,,8
+Sixers,39,2027-01-10,Jan 10,at Raptors,,,,0.504,50%,,9
+Sixers,40,2027-01-12,Jan 12,vs Wizards,,,,0.8,80%,,10
+Sixers,41,2027-01-14,Jan 14,vs Nets,,,,0.694,69%,,11
+Sixers,42,2027-01-16,Jan 16,vs Timberwolves,,,,0.456,46%,,12
+Sixers,43,2027-01-18,Jan 18,at Hawks,,,,0.362,36%,,13
+Sixers,44,2027-01-19,Jan 19,vs Pacers,,,,0.536,54%,,14
+Sixers,45,2027-01-21,Jan 21,at Celtics,,,,0.267,27%,,15
+Sixers,46,2027-01-23,Jan 23,at Bulls,,,,0.438,44%,,16
+Sixers,47,2027-01-25,Jan 25,vs Clippers,,,,0.742,74%,,17
+Sixers,48,2027-01-27,Jan 27,vs Kings,,,,0.785,78%,,18
+Sixers,49,2027-01-28,Jan 28,at Pelicans,,,,0.635,64%,,19
+Sixers,50,2027-01-30,Jan 30,at Heat,,,,0.378,38%,,20
+Sixers,51,2027-02-01,Feb 1,vs Pelicans,,,,0.746,75%,,21
+Sixers,52,2027-02-03,Feb 3,at Grizzlies,,,,0.394,39%,,22
+Sixers,53,2027-02-05,Feb 5,vs Pistons,,,,0.488,49%,,23
+Sixers,54,2027-02-07,Feb 7,vs Celtics,,,,0.327,33%,,24
+Sixers,55,2027-02-08,Feb 8,vs Nets,,,,0.643,64%,,25
+Sixers,56,2027-02-11,Feb 11,vs Knicks,,,,0.463,46%,,26
+Sixers,57,2027-02-13,Feb 13,at Thunder,,,,0.375,38%,,27
+Sixers,58,2027-02-15,Feb 15,at Mavericks,,,,0.413,41%,,28
+Sixers,59,2027-02-17,Feb 17,vs Suns,,,,0.564,56%,,29
+Sixers,60,2027-02-25,Feb 25,at Nets,,,,0.574,57%,,30
+Sixers,61,2027-02-27,Feb 27,at Knicks,,,,0.339,34%,,31
+Sixers,62,2027-03-01,Mar 1,at Cavaliers,,,,0.403,40%,,32
+Sixers,63,2027-03-03,Mar 3,vs Hornets,,,,0.586,59%,,33
+Sixers,64,2027-03-04,Mar 4,vs Lakers,,,,0.332,33%,,34
+Sixers,65,2027-03-07,Mar 7,at Celtics,,,,0.224,22%,,35
+Sixers,66,2027-03-08,Mar 8,vs Jazz,,,,0.616,62%,,36
+Sixers,67,2027-03-11,Mar 11,at Spurs,,,,0.21,21%,,37
+Sixers,68,2027-03-13,Mar 13,at Timberwolves,,,,0.333,33%,,38
+Sixers,69,2027-03-15,Mar 15,vs Raptors,,,,0.683,68%,,39
+Sixers,70,2027-03-17,Mar 17,vs Bulls,,,,0.567,57%,,40
+Sixers,71,2027-03-18,Mar 18,at Wizards,,,,0.6,60%,,41
+Sixers,72,2027-03-21,Mar 21,vs Spurs,,,,0.31,31%,,42
+Sixers,73,2027-03-23,Mar 23,at Jazz,,,,0.545,55%,,43
+Sixers,74,2027-03-24,Mar 24,at Warriors,,,,0.405,40%,,44
+Sixers,75,2027-03-26,Mar 26,at Trail Blazers,,,,0.422,42%,,45
+Sixers,76,2027-03-28,Mar 28,at Nuggets,,,,0.339,34%,,46
+Sixers,77,2027-03-31,Mar 31,vs Warriors,,,,0.59,59%,,47
+Sixers,78,2027-04-02,Apr 2,at Wizards,,,,0.654,65%,,48
+Sixers,79,2027-04-04,Apr 4,vs Hawks,,,,0.489,49%,,49
+Sixers,80,2027-04-06,Apr 6,at Raptors,,,,0.504,50%,,50
+Sixers,81,2027-04-08,Apr 8,at Heat,,,,0.378,38%,,51
+Sixers,82,2027-04-11,Apr 11,vs Hornets,,,,0.586,59%,,52
+Spurs,1,2026-10-20,Oct 20,vs Thunder,L 104-116,L,-12.0,,,32,
+Spurs,2,2026-10-23,Oct 23,vs Rockets,L 110-114,L,-4.0,,,31,
+Spurs,3,2026-10-24,Oct 24,at Mavericks,W 122-106,W,16.0,,,30,
+Spurs,4,2026-10-27,Oct 27,vs Kings,W 130-103,W,27.0,,,29,
+Spurs,5,2026-10-28,Oct 28,at Jazz,W 117-111,W,6.0,,,28,
+Spurs,6,2026-10-31,Oct 31,vs Timberwolves,W 121-111,W,10.0,,,27,
+Spurs,7,2026-11-02,Nov 2,vs Jazz,W 119-97,W,22.0,,,26,
+Spurs,8,2026-11-04,Nov 4,vs Mavericks,W 112-111,W,1.0,,,25,
+Spurs,9,2026-11-06,Nov 6,at Kings,W 124-109,W,15.0,,,24,
+Spurs,10,2026-11-07,Nov 7,at Trail Blazers,W 125-103,W,22.0,,,23,
+Spurs,11,2026-11-09,Nov 9,at Suns,W 122-96,W,26.0,,,22,
+Spurs,12,2026-11-11,Nov 11,at Bulls,W 124-119,W,5.0,,,21,
+Spurs,13,2026-11-13,Nov 13,vs Warriors,W 123-85,W,38.0,,,20,
+Spurs,14,2026-11-15,Nov 15,at Jazz,W 110-102,W,8.0,,,19,
+Spurs,15,2026-11-17,Nov 17,vs Pistons,L 93-105,L,-12.0,,,18,
+Spurs,16,2026-11-19,Nov 19,vs Clippers,W 124-112,W,12.0,,,17,
+Spurs,17,2026-11-21,Nov 21,vs Pelicans,W 114-91,W,23.0,,,16,
+Spurs,18,2026-11-23,Nov 23,at Kings,W 123-107,W,16.0,,,15,
+Spurs,19,2026-11-25,Nov 25,at Trail Blazers,L 111-116,L,-5.0,,,14,
+Spurs,20,2026-11-27,Nov 27,vs Lakers,W 99-96,W,3.0,,,13,
+Spurs,21,2026-11-29,Nov 29,vs Celtics,W 126-105,W,21.0,,,12,
+Spurs,22,2026-11-30,Nov 30,at Bucks,L 125-132,L,-7.0,,,11,
+Spurs,23,2026-12-02,Dec 2,vs Raptors,W 120-109,W,11.0,,,10,
+Spurs,24,2026-12-04,Dec 4,at Mavericks,W 129-122,W,7.0,,,9,
+Spurs,25,2026-12-08,Dec 8,at Grizzlies,W 109-91,W,18.0,,,8,
+Spurs,26,2026-12-13,Dec 13,vs Clippers,W 111-106,W,5.0,,,7,
+Spurs,27,2026-12-15,Dec 15,at Cavaliers,W 117-113,W,4.0,,,6,
+Spurs,28,2026-12-16,Dec 16,at Raptors,W 106-93,W,13.0,,,5,
+Spurs,29,2026-12-18,Dec 18,vs Bulls,L 107-111,L,-4.0,,,4,
+Spurs,30,2026-12-20,Dec 20,at Pelicans,W 109-96,W,13.0,,,3,
+Spurs,31,2026-12-21,Dec 21,vs Bucks,W 118-103,W,15.0,,,2,
+Spurs,32,2026-12-23,Dec 23,at Nets,W 94-90,W,4.0,,,1,
+Spurs,33,2026-12-25,Dec 25,at Knicks,,,,0.597,60%,,1
+Spurs,34,2026-12-27,Dec 27,vs Hawks,,,,0.777,78%,,2
+Spurs,35,2026-12-29,Dec 29,at Grizzlies,,,,0.653,65%,,3
+Spurs,36,2026-12-31,Dec 31,at Hornets,,,,0.709,71%,,4
+Spurs,37,2027-01-01,Jan 1,at Wizards,,,,0.813,81%,,5
+Spurs,38,2027-01-03,Jan 3,at Timberwolves,,,,0.645,64%,,6
+Spurs,39,2027-01-06,Jan 6,vs Pacers,,,,0.808,81%,,7
+Spurs,40,2027-01-08,Jan 8,vs Grizzlies,,,,0.799,80%,,8
+Spurs,41,2027-01-10,Jan 10,at Hawks,,,,0.622,62%,,9
+Spurs,42,2027-01-14,Jan 14,vs Pelicans,,,,0.867,87%,,10
+Spurs,43,2027-01-17,Jan 17,at Pelicans,,,,0.867,87%,,11
+Spurs,44,2027-01-20,Jan 20,vs Heat,,,,0.788,79%,,12
+Spurs,45,2027-01-22,Jan 22,vs Timberwolves,,,,0.708,71%,,13
+Spurs,46,2027-01-24,Jan 24,vs Trail Blazers,,,,0.781,78%,,14
+Spurs,47,2027-01-26,Jan 26,vs Rockets,,,,0.623,62%,,15
+Spurs,48,2027-01-27,Jan 27,vs Hornets,,,,0.765,76%,,16
+Spurs,49,2027-01-30,Jan 30,at Warriors,,,,0.712,71%,,17
+Spurs,50,2027-02-01,Feb 1,at Warriors,,,,0.712,71%,,18
+Spurs,51,2027-02-02,Feb 2,at Clippers,,,,0.757,76%,,19
+Spurs,52,2027-02-04,Feb 4,vs Magic,,,,0.792,79%,,20
+Spurs,53,2027-02-06,Feb 6,vs Lakers,,,,0.644,64%,,21
+Spurs,54,2027-02-09,Feb 9,at Mavericks,,,,0.67,67%,,22
+Spurs,55,2027-02-11,Feb 11,at Thunder,,,,0.635,64%,,23
+Spurs,56,2027-02-13,Feb 13,at Magic,,,,0.741,74%,,24
+Spurs,57,2027-02-15,Feb 15,at Heat,,,,0.689,69%,,25
+Spurs,58,2027-02-17,Feb 17,at Grizzlies,,,,0.653,65%,,26
+Spurs,59,2027-02-18,Feb 18,at Timberwolves,,,,0.534,53%,,27
+Spurs,60,2027-02-26,Feb 26,vs Grizzlies,,,,0.76,76%,,28
+Spurs,61,2027-02-28,Feb 28,vs Nuggets,,,,0.714,71%,,29
+Spurs,62,2027-03-03,Mar 3,at Nuggets,,,,0.598,60%,,30
+Spurs,63,2027-03-05,Mar 5,at Rockets,,,,0.496,50%,,31
+Spurs,64,2027-03-07,Mar 7,vs Knicks,,,,0.714,71%,,32
+Spurs,65,2027-03-09,Mar 9,vs Wizards,,,,0.902,90%,,33
+Spurs,66,2027-03-11,Mar 11,vs Sixers,,,,0.79,79%,,34
+Spurs,67,2027-03-14,Mar 14,at Thunder,,,,0.635,64%,,35
+Spurs,68,2027-03-16,Mar 16,at Rockets,,,,0.496,50%,,36
+Spurs,69,2027-03-18,Mar 18,vs Nets,,,,0.892,89%,,37
+Spurs,70,2027-03-19,Mar 19,vs Mavericks,,,,0.731,73%,,38
+Spurs,71,2027-03-21,Mar 21,at Sixers,,,,0.69,69%,,39
+Spurs,72,2027-03-24,Mar 24,at Celtics,,,,0.513,51%,,40
+Spurs,73,2027-03-25,Mar 25,at Pacers,,,,0.714,71%,,41
+Spurs,74,2027-03-27,Mar 27,at Pistons,,,,0.621,62%,,42
+Spurs,75,2027-03-29,Mar 29,vs Suns,,,,0.825,82%,,43
+Spurs,76,2027-03-31,Mar 31,vs Suns,,,,0.789,79%,,44
+Spurs,77,2027-04-02,Apr 2,at Clippers,,,,0.797,80%,,45
+Spurs,78,2027-04-04,Apr 4,at Lakers,,,,0.518,52%,,46
+Spurs,79,2027-04-06,Apr 6,vs Kings,,,,0.913,91%,,47
+Spurs,80,2027-04-07,Apr 7,vs Cavaliers,,,,0.723,72%,,48
+Spurs,81,2027-04-09,Apr 9,vs Nuggets,,,,0.759,76%,,49
+Spurs,82,2027-04-11,Apr 11,vs Trail Blazers,,,,0.781,78%,,50
+Suns,1,2026-10-21,Oct 21,at Trail Blazers,L 83-124,L,-41.0,,,30,
+Suns,2,2026-10-24,Oct 24,vs Warriors,W 131-122,W,9.0,,,29,
+Suns,3,2026-10-26,Oct 26,at Thunder,L 114-125,L,-11.0,,,28,
+Suns,4,2026-10-30,Oct 30,vs Nuggets,L 120-127,L,-7.0,,,27,
+Suns,5,2026-11-02,Nov 2,at Warriors,L 113-116,L,-3.0,,,26,
+Suns,6,2026-11-04,Nov 4,vs Trail Blazers,L 119-132,L,-13.0,,,25,
+Suns,7,2026-11-05,Nov 5,vs Magic,W 117-104,W,13.0,,,24,
+Suns,8,2026-11-07,Nov 7,vs Rockets,W 102-99,W,3.0,,,23,
+Suns,9,2026-11-09,Nov 9,vs Spurs,L 96-122,L,-26.0,,,22,
+Suns,10,2026-11-10,Nov 10,vs Clippers,W 133-110,W,23.0,,,21,
+Suns,11,2026-11-12,Nov 12,vs Hornets,W 101-96,W,5.0,,,20,
+Suns,12,2026-11-15,Nov 15,vs Lakers,L 123-131,L,-8.0,,,19,
+Suns,13,2026-11-16,Nov 16,at Nuggets,W 117-105,W,12.0,,,18,
+Suns,14,2026-11-18,Nov 18,at Kings,W 128-107,W,21.0,,,17,
+Suns,15,2026-11-20,Nov 20,at Jazz,W 111-101,W,10.0,,,16,
+Suns,16,2026-11-23,Nov 23,at Pelicans,W 123-119,W,4.0,,,15,
+Suns,17,2026-11-25,Nov 25,at Rockets,L 104-116,L,-12.0,,,14,
+Suns,18,2026-11-27,Nov 27,vs Mavericks,L 109-113,L,-4.0,,,13,
+Suns,19,2026-11-29,Nov 29,at Jazz,L 105-112,L,-7.0,,,12,
+Suns,20,2026-12-01,Dec 1,vs Clippers,L 94-104,L,-10.0,,,11,
+Suns,21,2026-12-02,Dec 2,vs Kings,W 116-101,W,15.0,,,10,
+Suns,22,2026-12-06,Dec 6,at Rockets,L 110-121,L,-11.0,,,9,
+Suns,23,2026-12-10,Dec 10,vs Thunder,L 104-123,L,-19.0,,,8,
+Suns,24,2026-12-12,Dec 12,vs Timberwolves,L 119-131,L,-12.0,,,7,
+Suns,25,2026-12-14,Dec 14,vs Hawks,W 124-106,W,18.0,,,6,
+Suns,26,2026-12-16,Dec 16,at Pistons,W 120-108,W,12.0,,,5,
+Suns,27,2026-12-18,Dec 18,at Bucks,W 119-113,W,6.0,,,4,
+Suns,28,2026-12-20,Dec 20,at Grizzlies,W 105-96,W,9.0,,,3,
+Suns,29,2026-12-21,Dec 21,at Timberwolves,W 119-113,W,6.0,,,2,
+Suns,30,2026-12-23,Dec 23,vs Pacers,L 82-111,L,-29.0,,,1,
+Suns,31,2026-12-26,Dec 26,at Mavericks,,,,0.413,41%,,1
+Suns,32,2026-12-28,Dec 28,vs Warriors,,,,0.645,64%,,2
+Suns,33,2026-12-30,Dec 30,vs Sixers,,,,0.62,62%,,3
+Suns,34,2026-12-31,Dec 31,vs Knicks,,,,0.464,46%,,4
+Suns,35,2027-01-02,Jan 2,vs Kings,,,,0.785,78%,,5
+Suns,36,2027-01-04,Jan 4,vs Celtics,,,,0.327,33%,,6
+Suns,37,2027-01-05,Jan 5,at Nuggets,,,,0.29,29%,,7
+Suns,38,2027-01-08,Jan 8,at Mavericks,,,,0.47,47%,,8
+Suns,39,2027-01-10,Jan 10,vs Bulls,,,,0.623,62%,,9
+Suns,40,2027-01-13,Jan 13,at Raptors,,,,0.561,56%,,10
+Suns,41,2027-01-15,Jan 15,at Pacers,,,,0.463,46%,,11
+Suns,42,2027-01-18,Jan 18,at Clippers,,,,0.576,58%,,12
+Suns,43,2027-01-20,Jan 20,vs Grizzlies,,,,0.523,52%,,13
+Suns,44,2027-01-22,Jan 22,vs Jazz,,,,0.669,67%,,14
+Suns,45,2027-01-24,Jan 24,vs Jazz,,,,0.669,67%,,15
+Suns,46,2027-01-26,Jan 26,at Knicks,,,,0.339,34%,,16
+Suns,47,2027-01-27,Jan 27,at Nets,,,,0.518,52%,,17
+Suns,48,2027-01-29,Jan 29,at Celtics,,,,0.224,22%,,18
+Suns,49,2027-01-31,Jan 31,at Timberwolves,,,,0.333,33%,,19
+Suns,50,2027-02-03,Feb 3,vs Cavaliers,,,,0.532,53%,,20
+Suns,51,2027-02-05,Feb 5,vs Rockets,,,,0.364,36%,,21
+Suns,52,2027-02-06,Feb 6,at Kings,,,,0.633,63%,,22
+Suns,53,2027-02-08,Feb 8,vs Lakers,,,,0.385,38%,,23
+Suns,54,2027-02-10,Feb 10,vs Pistons,,,,0.546,55%,,24
+Suns,55,2027-02-12,Feb 12,at Hawks,,,,0.363,36%,,25
+Suns,56,2027-02-14,Feb 14,at Cavaliers,,,,0.403,40%,,26
+Suns,57,2027-02-15,Feb 15,at Wizards,,,,0.6,60%,,27
+Suns,58,2027-02-17,Feb 17,at Sixers,,,,0.436,44%,,28
+Suns,59,2027-02-25,Feb 25,at Pelicans,,,,0.636,64%,,29
+Suns,60,2027-02-27,Feb 27,vs Pelicans,,,,0.746,75%,,30
+Suns,61,2027-03-01,Mar 1,vs Wizards,,,,0.761,76%,,31
+Suns,62,2027-03-03,Mar 3,vs Nets,,,,0.694,69%,,32
+Suns,63,2027-03-05,Mar 5,vs Timberwolves,,,,0.457,46%,,33
+Suns,64,2027-03-08,Mar 8,at Heat,,,,0.378,38%,,34
+Suns,65,2027-03-09,Mar 9,at Magic,,,,0.384,38%,,35
+Suns,66,2027-03-11,Mar 11,at Bulls,,,,0.438,44%,,36
+Suns,67,2027-03-13,Mar 13,at Hornets,,,,0.457,46%,,37
+Suns,68,2027-03-15,Mar 15,at Grizzlies,,,,0.394,39%,,38
+Suns,69,2027-03-17,Mar 17,at Lakers,,,,0.319,32%,,39
+Suns,70,2027-03-19,Mar 19,vs Heat,,,,0.506,51%,,40
+Suns,71,2027-03-21,Mar 21,vs Trail Blazers,,,,0.552,55%,,41
+Suns,72,2027-03-23,Mar 23,vs Thunder,,,,0.503,50%,,42
+Suns,73,2027-03-24,Mar 24,vs Thunder,,,,0.503,50%,,43
+Suns,74,2027-03-26,Mar 26,vs Bucks,,,,0.796,80%,,44
+Suns,75,2027-03-28,Mar 28,vs Raptors,,,,0.683,68%,,45
+Suns,76,2027-03-29,Mar 29,at Spurs,,,,0.175,18%,,46
+Suns,77,2027-03-31,Mar 31,at Spurs,,,,0.211,21%,,47
+Suns,78,2027-04-02,Apr 2,vs Nuggets,,,,0.464,46%,,48
+Suns,79,2027-04-04,Apr 4,at Clippers,,,,0.576,58%,,49
+Suns,80,2027-04-06,Apr 6,at Warriors,,,,0.461,46%,,50
+Suns,81,2027-04-09,Apr 9,vs Grizzlies,,,,0.523,52%,,51
+Suns,82,2027-04-11,Apr 11,at Lakers,,,,0.271,27%,,52
+Thunder,1,2026-10-20,Oct 20,at Spurs,W 116-104,W,12.0,,,30,
+Thunder,2,2026-10-22,Oct 22,vs Nuggets,W 96-84,W,12.0,,,29,
+Thunder,3,2026-10-25,Oct 25,vs Clippers,W 108-101,W,7.0,,,28,
+Thunder,4,2026-10-26,Oct 26,vs Suns,W 125-114,W,11.0,,,27,
+Thunder,5,2026-10-28,Oct 28,at Mavericks,L 96-120,L,-24.0,,,26,
+Thunder,6,2026-10-31,Oct 31,at Rockets,L 98-119,L,-21.0,,,25,
+Thunder,7,2026-11-02,Nov 2,at Cavaliers,W 117-112,W,5.0,,,24,
+Thunder,8,2026-11-04,Nov 4,vs Cavaliers,W 124-116,W,8.0,,,23,
+Thunder,9,2026-11-06,Nov 6,at Grizzlies,W 128-97,W,31.0,,,22,
+Thunder,10,2026-11-07,Nov 7,vs Wizards,W 114-75,W,39.0,,,21,
+Thunder,11,2026-11-10,Nov 10,at Trail Blazers,L 103-123,L,-20.0,,,20,
+Thunder,12,2026-11-11,Nov 11,at Trail Blazers,L 108-118,L,-10.0,,,19,
+Thunder,13,2026-11-13,Nov 13,at Clippers,L 112-113,L,-1.0,,,18,
+Thunder,14,2026-11-15,Nov 15,at Kings,W 125-103,W,22.0,,,17,
+Thunder,15,2026-11-18,Nov 18,vs Hawks,L 112-117,L,-5.0,,,16,
+Thunder,16,2026-11-20,Nov 20,vs Pelicans,W 126-120,W,6.0,,,15,
+Thunder,17,2026-11-22,Nov 22,at Heat,L 113-123,L,-10.0,,,14,
+Thunder,18,2026-11-23,Nov 23,at Pacers,L 120-125,L,-5.0,,,13,
+Thunder,19,2026-11-25,Nov 25,vs Timberwolves,L 106-113,L,-7.0,,,12,
+Thunder,20,2026-11-28,Nov 28,at Bucks,L 111-119,L,-8.0,,,11,
+Thunder,21,2026-11-30,Nov 30,at Nets,W 109-101,W,8.0,,,10,
+Thunder,22,2026-12-02,Dec 2,vs Nets,L 111-119,L,-8.0,,,9,
+Thunder,23,2026-12-06,Dec 6,vs Lakers,L 113-117,L,-4.0,,,8,
+Thunder,24,2026-12-10,Dec 10,at Suns,W 123-104,W,19.0,,,7,
+Thunder,25,2026-12-13,Dec 13,vs Raptors,W 116-110,W,6.0,,,6,
+Thunder,26,2026-12-16,Dec 16,vs Kings,W 113-102,W,11.0,,,5,
+Thunder,27,2026-12-18,Dec 18,at Hornets,L 109-121,L,-12.0,,,4,
+Thunder,28,2026-12-20,Dec 20,at Hawks,W 120-110,W,10.0,,,3,
+Thunder,29,2026-12-22,Dec 22,vs Pistons,L 117-127,L,-10.0,,,2,
+Thunder,30,2026-12-23,Dec 23,at Pelicans,W 108-98,W,10.0,,,1,
+Thunder,31,2026-12-25,Dec 25,at Timberwolves,,,,0.39,39%,,1
+Thunder,32,2026-12-27,Dec 27,at Rockets,,,,0.303,30%,,2
+Thunder,33,2026-12-29,Dec 29,vs Bucks,,,,0.833,83%,,3
+Thunder,34,2026-12-31,Dec 31,vs Heat,,,,0.567,57%,,4
+Thunder,35,2027-01-02,Jan 2,vs Jazz,,,,0.765,76%,,5
+Thunder,36,2027-01-03,Jan 3,vs Kings,,,,0.824,82%,,6
+Thunder,37,2027-01-06,Jan 6,at Sixers,,,,0.497,50%,,7
+Thunder,38,2027-01-07,Jan 7,at Wizards,,,,0.658,66%,,8
+Thunder,39,2027-01-10,Jan 10,at Magic,,,,0.501,50%,,9
+Thunder,40,2027-01-13,Jan 13,vs Rockets,,,,0.423,42%,,10
+Thunder,41,2027-01-15,Jan 15,vs Jazz,,,,0.765,76%,,11
+Thunder,42,2027-01-17,Jan 17,vs Trail Blazers,,,,0.612,61%,,12
+Thunder,43,2027-01-18,Jan 18,at Mavericks,,,,0.417,42%,,13
+Thunder,44,2027-01-20,Jan 20,at Pelicans,,,,0.691,69%,,14
+Thunder,45,2027-01-22,Jan 22,vs Grizzlies,,,,0.584,58%,,15
+Thunder,46,2027-01-24,Jan 24,at Warriors,,,,0.523,52%,,16
+Thunder,47,2027-01-26,Jan 26,at Lakers,,,,0.323,32%,,17
+Thunder,48,2027-01-28,Jan 28,vs Grizzlies,,,,0.584,58%,,18
+Thunder,49,2027-01-30,Jan 30,vs Nuggets,,,,0.526,53%,,19
+Thunder,50,2027-01-31,Jan 31,vs Bulls,,,,0.572,57%,,20
+Thunder,51,2027-02-02,Feb 2,at Nuggets,,,,0.397,40%,,21
+Thunder,52,2027-02-04,Feb 4,at Bulls,,,,0.5,50%,,22
+Thunder,53,2027-02-05,Feb 5,vs Pacers,,,,0.597,60%,,23
+Thunder,54,2027-02-07,Feb 7,vs Knicks,,,,0.525,52%,,24
+Thunder,55,2027-02-09,Feb 9,vs Trail Blazers,,,,0.665,66%,,25
+Thunder,56,2027-02-11,Feb 11,vs Spurs,,,,0.365,36%,,26
+Thunder,57,2027-02-13,Feb 13,vs Sixers,,,,0.625,62%,,27
+Thunder,58,2027-02-15,Feb 15,vs Magic,,,,0.629,63%,,28
+Thunder,59,2027-02-17,Feb 17,vs Celtics,,,,0.384,38%,,29
+Thunder,60,2027-02-25,Feb 25,at Knicks,,,,0.397,40%,,30
+Thunder,61,2027-02-27,Feb 27,at Pistons,,,,0.421,42%,,31
+Thunder,62,2027-03-02,Mar 2,vs Timberwolves,,,,0.519,52%,,32
+Thunder,63,2027-03-04,Mar 4,at Kings,,,,0.735,74%,,33
+Thunder,64,2027-03-06,Mar 6,at Lakers,,,,0.323,32%,,34
+Thunder,65,2027-03-08,Mar 8,vs Mavericks,,,,0.602,60%,,35
+Thunder,66,2027-03-10,Mar 10,at Raptors,,,,0.566,57%,,36
+Thunder,67,2027-03-12,Mar 12,at Celtics,,,,0.318,32%,,37
+Thunder,68,2027-03-14,Mar 14,vs Spurs,,,,0.365,36%,,38
+Thunder,69,2027-03-16,Mar 16,vs Hornets,,,,0.645,64%,,39
+Thunder,70,2027-03-17,Mar 17,vs Mavericks,,,,0.546,55%,,40
+Thunder,71,2027-03-20,Mar 20,at Grizzlies,,,,0.455,46%,,41
+Thunder,72,2027-03-23,Mar 23,at Suns,,,,0.497,50%,,42
+Thunder,73,2027-03-24,Mar 24,at Suns,,,,0.497,50%,,43
+Thunder,74,2027-03-26,Mar 26,vs Clippers,,,,0.746,75%,,44
+Thunder,75,2027-03-28,Mar 28,at Timberwolves,,,,0.39,39%,,45
+Thunder,76,2027-03-30,Mar 30,at Jazz,,,,0.606,61%,,46
+Thunder,77,2027-04-01,Apr 1,vs Lakers,,,,0.445,44%,,47
+Thunder,78,2027-04-03,Apr 3,vs Pelicans,,,,0.79,79%,,48
+Thunder,79,2027-04-06,Apr 6,at Jazz,,,,0.606,61%,,49
+Thunder,80,2027-04-08,Apr 8,vs Warriors,,,,0.649,65%,,50
+Thunder,81,2027-04-09,Apr 9,vs Warriors,,,,0.649,65%,,51
+Thunder,82,2027-04-11,Apr 11,at Nuggets,,,,0.397,40%,,52
+Timberwolves,1,2026-10-21,Oct 21,at Heat,W 131-106,W,25.0,,,31,
+Timberwolves,2,2026-10-23,Oct 23,at Magic,W 115-93,W,22.0,,,30,
+Timberwolves,3,2026-10-25,Oct 25,vs Raptors,W 117-94,W,23.0,,,29,
+Timberwolves,4,2026-10-26,Oct 26,at Cavaliers,L 125-127,L,-2.0,,,28,
+Timberwolves,5,2026-10-28,Oct 28,vs Warriors,L 114-119,L,-5.0,,,27,
+Timberwolves,6,2026-10-30,Oct 30,vs Clippers,W 127-101,W,26.0,,,26,
+Timberwolves,7,2026-10-31,Oct 31,at Spurs,L 111-121,L,-10.0,,,25,
+Timberwolves,8,2026-11-02,Nov 2,vs Bucks,W 112-100,W,12.0,,,24,
+Timberwolves,9,2026-11-04,Nov 4,at Rockets,W 117-107,W,10.0,,,23,
+Timberwolves,10,2026-11-06,Nov 6,at Pelicans,W 115-109,W,6.0,,,22,
+Timberwolves,11,2026-11-08,Nov 8,vs Jazz,W 115-100,W,15.0,,,21,
+Timberwolves,12,2026-11-12,Nov 12,vs Mavericks,W 133-94,W,39.0,,,20,
+Timberwolves,13,2026-11-14,Nov 14,vs Bulls,L 106-117,L,-11.0,,,19,
+Timberwolves,14,2026-11-16,Nov 16,vs Trail Blazers,W 106-98,W,8.0,,,18,
+Timberwolves,15,2026-11-17,Nov 17,vs Trail Blazers,W 106-105,W,1.0,,,17,
+Timberwolves,16,2026-11-19,Nov 19,vs Knicks,L 99-102,L,-3.0,,,16,
+Timberwolves,17,2026-11-21,Nov 21,vs Grizzlies,W 104-95,W,9.0,,,15,
+Timberwolves,18,2026-11-23,Nov 23,vs Nets,W 142-116,W,26.0,,,14,
+Timberwolves,19,2026-11-25,Nov 25,at Thunder,W 113-106,W,7.0,,,13,
+Timberwolves,20,2026-11-27,Nov 27,vs Grizzlies,L 109-114,L,-5.0,,,12,
+Timberwolves,21,2026-11-29,Nov 29,at Kings,W 116-98,W,18.0,,,11,
+Timberwolves,22,2026-12-01,Dec 1,at Trail Blazers,W 113-104,W,9.0,,,10,
+Timberwolves,23,2026-12-02,Dec 2,at Clippers,W 124-122,W,2.0,,,9,
+Timberwolves,24,2026-12-06,Dec 6,vs Clippers,W 105-104,W,1.0,,,8,
+Timberwolves,25,2026-12-10,Dec 10,at Kings,L 106-109,L,-3.0,,,7,
+Timberwolves,26,2026-12-12,Dec 12,at Suns,W 131-119,W,12.0,,,6,
+Timberwolves,27,2026-12-14,Dec 14,at Jazz,W 119-115,W,4.0,,,5,
+Timberwolves,28,2026-12-16,Dec 16,vs Lakers,L 118-121,L,-3.0,,,4,
+Timberwolves,29,2026-12-18,Dec 18,vs Lakers,L 116-131,L,-15.0,,,3,
+Timberwolves,30,2026-12-21,Dec 21,vs Suns,L 113-119,L,-6.0,,,2,
+Timberwolves,31,2026-12-23,Dec 23,at Bucks,W 104-96,W,8.0,,,1,
+Timberwolves,32,2026-12-25,Dec 25,vs Thunder,,,,0.61,61%,,1
+Timberwolves,33,2026-12-27,Dec 27,at Warriors,,,,0.569,57%,,2
+Timberwolves,34,2026-12-28,Dec 28,at Nuggets,,,,0.443,44%,,3
+Timberwolves,35,2026-12-31,Dec 31,vs Nuggets,,,,0.572,57%,,4
+Timberwolves,36,2027-01-02,Jan 2,at Pacers,,,,0.571,57%,,5
+Timberwolves,37,2027-01-03,Jan 3,vs Spurs,,,,0.355,36%,,6
+Timberwolves,38,2027-01-05,Jan 5,at Rockets,,,,0.344,34%,,7
+Timberwolves,39,2027-01-07,Jan 7,at Raptors,,,,0.611,61%,,8
+Timberwolves,40,2027-01-08,Jan 8,at Wizards,,,,0.745,74%,,9
+Timberwolves,41,2027-01-11,Jan 11,vs Cavaliers,,,,0.637,64%,,10
+Timberwolves,42,2027-01-14,Jan 14,at Bulls,,,,0.546,55%,,11
+Timberwolves,43,2027-01-16,Jan 16,at Sixers,,,,0.544,54%,,12
+Timberwolves,44,2027-01-18,Jan 18,at Knicks,,,,0.442,44%,,13
+Timberwolves,45,2027-01-20,Jan 20,vs Rockets,,,,0.469,47%,,14
+Timberwolves,46,2027-01-22,Jan 22,at Spurs,,,,0.292,29%,,15
+Timberwolves,47,2027-01-24,Jan 24,at Pistons,,,,0.467,47%,,16
+Timberwolves,48,2027-01-25,Jan 25,at Grizzlies,,,,0.444,44%,,17
+Timberwolves,49,2027-01-27,Jan 27,vs Nuggets,,,,0.572,57%,,18
+Timberwolves,50,2027-01-29,Jan 29,vs Hornets,,,,0.686,69%,,19
+Timberwolves,51,2027-01-31,Jan 31,vs Suns,,,,0.667,67%,,20
+Timberwolves,52,2027-02-02,Feb 2,at Trail Blazers,,,,0.53,53%,,21
+Timberwolves,53,2027-02-04,Feb 4,at Kings,,,,0.77,77%,,22
+Timberwolves,54,2027-02-06,Feb 6,vs Heat,,,,0.612,61%,,23
+Timberwolves,55,2027-02-07,Feb 7,vs Jazz,,,,0.757,76%,,24
+Timberwolves,56,2027-02-09,Feb 9,at Nets,,,,0.724,72%,,25
+Timberwolves,57,2027-02-12,Feb 12,at Celtics,,,,0.308,31%,,26
+Timberwolves,58,2027-02-15,Feb 15,at Hornets,,,,0.565,56%,,27
+Timberwolves,59,2027-02-18,Feb 18,vs Spurs,,,,0.466,47%,,28
+Timberwolves,60,2027-02-26,Feb 26,vs Pacers,,,,0.692,69%,,29
+Timberwolves,61,2027-02-28,Feb 28,vs Celtics,,,,0.429,43%,,30
+Timberwolves,62,2027-03-02,Mar 2,at Thunder,,,,0.481,48%,,31
+Timberwolves,63,2027-03-05,Mar 5,at Suns,,,,0.543,54%,,32
+Timberwolves,64,2027-03-07,Mar 7,at Nuggets,,,,0.443,44%,,33
+Timberwolves,65,2027-03-08,Mar 8,vs Pelicans,,,,0.782,78%,,34
+Timberwolves,66,2027-03-10,Mar 10,vs Hawks,,,,0.596,60%,,35
+Timberwolves,67,2027-03-13,Mar 13,vs Sixers,,,,0.667,67%,,36
+Timberwolves,68,2027-03-14,Mar 14,vs Wizards,,,,0.796,80%,,37
+Timberwolves,69,2027-03-16,Mar 16,at Pelicans,,,,0.729,73%,,38
+Timberwolves,70,2027-03-18,Mar 18,at Jazz,,,,0.7,70%,,39
+Timberwolves,71,2027-03-22,Mar 22,vs Pistons,,,,0.596,60%,,40
+Timberwolves,72,2027-03-24,Mar 24,vs Mavericks,,,,0.646,65%,,41
+Timberwolves,73,2027-03-26,Mar 26,vs Magic,,,,0.671,67%,,42
+Timberwolves,74,2027-03-28,Mar 28,vs Thunder,,,,0.61,61%,,43
+Timberwolves,75,2027-03-29,Mar 29,at Hawks,,,,0.411,41%,,44
+Timberwolves,76,2027-03-31,Mar 31,vs Kings,,,,0.849,85%,,45
+Timberwolves,77,2027-04-02,Apr 2,vs Warriors,,,,0.69,69%,,46
+Timberwolves,78,2027-04-04,Apr 4,at Mavericks,,,,0.52,52%,,47
+Timberwolves,79,2027-04-06,Apr 6,at Clippers,,,,0.677,68%,,48
+Timberwolves,80,2027-04-07,Apr 7,at Lakers,,,,0.364,36%,,49
+Timberwolves,81,2027-04-09,Apr 9,at Lakers,,,,0.364,36%,,50
+Timberwolves,82,2027-04-11,Apr 11,vs Rockets,,,,0.469,47%,,51
+Trail Blazers,1,2026-10-21,Oct 21,vs Suns,W 124-83,W,41.0,,,30,
+Trail Blazers,2,2026-10-23,Oct 23,at Kings,W 128-120,W,8.0,,,29,
+Trail Blazers,3,2026-10-27,Oct 27,at Lakers,W 136-129,W,7.0,,,28,
+Trail Blazers,4,2026-10-29,Oct 29,vs Grizzlies,L 103-124,L,-21.0,,,27,
+Trail Blazers,5,2026-10-31,Oct 31,at Jazz,W 112-90,W,22.0,,,26,
+Trail Blazers,6,2026-11-02,Nov 2,at Nuggets,W 118-110,W,8.0,,,25,
+Trail Blazers,7,2026-11-04,Nov 4,at Suns,W 132-119,W,13.0,,,24,
+Trail Blazers,8,2026-11-06,Nov 6,at Lakers,L 118-124,L,-6.0,,,23,
+Trail Blazers,9,2026-11-07,Nov 7,vs Spurs,L 103-125,L,-22.0,,,22,
+Trail Blazers,10,2026-11-10,Nov 10,vs Thunder,W 123-103,W,20.0,,,21,
+Trail Blazers,11,2026-11-11,Nov 11,vs Thunder,W 118-108,W,10.0,,,20,
+Trail Blazers,12,2026-11-13,Nov 13,at Kings,W 120-107,W,13.0,,,19,
+Trail Blazers,13,2026-11-16,Nov 16,at Timberwolves,L 98-106,L,-8.0,,,18,
+Trail Blazers,14,2026-11-17,Nov 17,at Timberwolves,L 105-106,L,-1.0,,,17,
+Trail Blazers,15,2026-11-19,Nov 19,at Bucks,W 124-114,W,10.0,,,16,
+Trail Blazers,16,2026-11-21,Nov 21,at Knicks,L 96-97,L,-1.0,,,15,
+Trail Blazers,17,2026-11-23,Nov 23,at Sixers,W 128-111,W,17.0,,,14,
+Trail Blazers,18,2026-11-25,Nov 25,vs Spurs,W 116-111,W,5.0,,,13,
+Trail Blazers,19,2026-11-27,Nov 27,vs Warriors,W 116-94,W,22.0,,,12,
+Trail Blazers,20,2026-11-29,Nov 29,vs Pelicans,W 112-109,W,3.0,,,11,
+Trail Blazers,21,2026-12-01,Dec 1,vs Timberwolves,L 104-113,L,-9.0,,,10,
+Trail Blazers,22,2026-12-03,Dec 3,vs Jazz,W 118-109,W,9.0,,,9,
+Trail Blazers,23,2026-12-05,Dec 5,vs Grizzlies,L 88-102,L,-14.0,,,8,
+Trail Blazers,24,2026-12-10,Dec 10,at Mavericks,L 95-129,L,-34.0,,,7,
+Trail Blazers,25,2026-12-12,Dec 12,vs Hawks,L 114-121,L,-7.0,,,6,
+Trail Blazers,26,2026-12-15,Dec 15,vs Nuggets,L 111-120,L,-9.0,,,5,
+Trail Blazers,27,2026-12-17,Dec 17,at Pacers,W 108-100,W,8.0,,,4,
+Trail Blazers,28,2026-12-19,Dec 19,at Hornets,W 119-108,W,11.0,,,3,
+Trail Blazers,29,2026-12-21,Dec 21,at Nets,L 95-112,L,-17.0,,,2,
+Trail Blazers,30,2026-12-23,Dec 23,at Celtics,L 104-107,L,-3.0,,,1,
+Trail Blazers,31,2026-12-26,Dec 26,at Wizards,,,,0.666,67%,,1
+Trail Blazers,32,2026-12-27,Dec 27,at Pistons,,,,0.374,37%,,2
+Trail Blazers,33,2026-12-29,Dec 29,vs Nets,,,,0.705,70%,,3
+Trail Blazers,34,2027-01-02,Jan 2,vs Celtics,,,,0.392,39%,,4
+Trail Blazers,35,2027-01-04,Jan 4,vs Knicks,,,,0.476,48%,,5
+Trail Blazers,36,2027-01-06,Jan 6,at Pelicans,,,,0.647,65%,,6
+Trail Blazers,37,2027-01-07,Jan 7,at Mavericks,,,,0.37,37%,,7
+Trail Blazers,38,2027-01-09,Jan 9,vs Hornets,,,,0.599,60%,,8
+Trail Blazers,39,2027-01-12,Jan 12,vs Magic,,,,0.582,58%,,9
+Trail Blazers,40,2027-01-13,Jan 13,vs Lakers,,,,0.344,34%,,10
+Trail Blazers,41,2027-01-15,Jan 15,vs Kings,,,,0.829,83%,,11
+Trail Blazers,42,2027-01-17,Jan 17,at Thunder,,,,0.388,39%,,12
+Trail Blazers,43,2027-01-19,Jan 19,at Heat,,,,0.39,39%,,13
+Trail Blazers,44,2027-01-20,Jan 20,at Hawks,,,,0.323,32%,,14
+Trail Blazers,45,2027-01-22,Jan 22,at Magic,,,,0.453,45%,,15
+Trail Blazers,46,2027-01-24,Jan 24,at Spurs,,,,0.219,22%,,16
+Trail Blazers,47,2027-01-26,Jan 26,vs Wizards,,,,0.77,77%,,17
+Trail Blazers,48,2027-01-27,Jan 27,vs Warriors,,,,0.547,55%,,18
+Trail Blazers,49,2027-01-31,Jan 31,at Nuggets,,,,0.405,40%,,19
+Trail Blazers,50,2027-02-02,Feb 2,vs Timberwolves,,,,0.47,47%,,20
+Trail Blazers,51,2027-02-04,Feb 4,vs Cavaliers,,,,0.601,60%,,21
+Trail Blazers,52,2027-02-06,Feb 6,at Grizzlies,,,,0.407,41%,,22
+Trail Blazers,53,2027-02-08,Feb 8,at Grizzlies,,,,0.407,41%,,23
+Trail Blazers,54,2027-02-09,Feb 9,at Thunder,,,,0.335,34%,,24
+Trail Blazers,55,2027-02-11,Feb 11,at Mavericks,,,,0.425,42%,,25
+Trail Blazers,56,2027-02-13,Feb 13,vs Pistons,,,,0.501,50%,,26
+Trail Blazers,57,2027-02-14,Feb 14,vs Bulls,,,,0.524,52%,,27
+Trail Blazers,58,2027-02-16,Feb 16,vs Pelicans,,,,0.756,76%,,28
+Trail Blazers,59,2027-02-18,Feb 18,vs Pacers,,,,0.658,66%,,29
+Trail Blazers,60,2027-02-26,Feb 26,vs Mavericks,,,,0.611,61%,,30
+Trail Blazers,61,2027-02-28,Feb 28,at Clippers,,,,0.589,59%,,31
+Trail Blazers,62,2027-03-02,Mar 2,vs Clippers,,,,0.707,71%,,32
+Trail Blazers,63,2027-03-04,Mar 4,at Cavaliers,,,,0.416,42%,,33
+Trail Blazers,64,2027-03-05,Mar 5,at Raptors,,,,0.46,46%,,34
+Trail Blazers,65,2027-03-07,Mar 7,at Bulls,,,,0.508,51%,,35
+Trail Blazers,66,2027-03-09,Mar 9,at Warriors,,,,0.474,47%,,36
+Trail Blazers,67,2027-03-10,Mar 10,vs Nuggets,,,,0.42,42%,,37
+Trail Blazers,68,2027-03-13,Mar 13,vs Clippers,,,,0.707,71%,,38
+Trail Blazers,69,2027-03-16,Mar 16,vs Lakers,,,,0.397,40%,,39
+Trail Blazers,70,2027-03-17,Mar 17,vs Heat,,,,0.461,46%,,40
+Trail Blazers,71,2027-03-19,Mar 19,at Warriors,,,,0.474,47%,,41
+Trail Blazers,72,2027-03-21,Mar 21,at Suns,,,,0.448,45%,,42
+Trail Blazers,73,2027-03-23,Mar 23,vs Raptors,,,,0.643,64%,,43
+Trail Blazers,74,2027-03-26,Mar 26,vs Sixers,,,,0.578,58%,,44
+Trail Blazers,75,2027-03-27,Mar 27,vs Bucks,,,,0.804,80%,,45
+Trail Blazers,76,2027-03-30,Mar 30,vs Rockets,,,,0.376,38%,,46
+Trail Blazers,77,2027-03-31,Mar 31,vs Rockets,,,,0.376,38%,,47
+Trail Blazers,78,2027-04-02,Apr 2,vs Jazz,,,,0.68,68%,,48
+Trail Blazers,79,2027-04-04,Apr 4,at Jazz,,,,0.558,56%,,49
+Trail Blazers,80,2027-04-07,Apr 7,vs Mavericks,,,,0.611,61%,,50
+Trail Blazers,81,2027-04-09,Apr 9,at Rockets,,,,0.264,26%,,51
+Trail Blazers,82,2027-04-11,Apr 11,at Spurs,,,,0.219,22%,,52
+Warriors,1,2026-10-21,Oct 21,at Lakers,L 105-127,L,-22.0,,,30,
+Warriors,2,2026-10-23,Oct 23,vs Grizzlies,L 108-111,L,-3.0,,,29,
+Warriors,3,2026-10-24,Oct 24,at Suns,L 122-131,L,-9.0,,,28,
+Warriors,4,2026-10-26,Oct 26,at Nuggets,W 134-114,W,20.0,,,27,
+Warriors,5,2026-10-28,Oct 28,at Timberwolves,W 119-114,W,5.0,,,26,
+Warriors,6,2026-10-30,Oct 30,vs Lakers,W 112-95,W,17.0,,,25,
+Warriors,7,2026-11-01,Nov 1,vs Clippers,W 124-112,W,12.0,,,24,
+Warriors,8,2026-11-02,Nov 2,vs Suns,W 116-113,W,3.0,,,23,
+Warriors,9,2026-11-05,Nov 5,vs Heat,W 120-100,W,20.0,,,22,
+Warriors,10,2026-11-07,Nov 7,vs Magic,W 126-119,W,7.0,,,21,
+Warriors,11,2026-11-09,Nov 9,vs Pelicans,W 138-87,W,51.0,,,20,
+Warriors,12,2026-11-11,Nov 11,at Rockets,L 108-115,L,-7.0,,,19,
+Warriors,13,2026-11-13,Nov 13,at Spurs,L 85-123,L,-38.0,,,18,
+Warriors,14,2026-11-16,Nov 16,at Pelicans,L 94-115,L,-21.0,,,17,
+Warriors,15,2026-11-18,Nov 18,at Mavericks,L 94-116,L,-22.0,,,16,
+Warriors,16,2026-11-19,Nov 19,at Grizzlies,L 98-126,L,-28.0,,,15,
+Warriors,17,2026-11-22,Nov 22,vs Celtics,W 88-87,W,1.0,,,14,
+Warriors,18,2026-11-25,Nov 25,vs Kings,W 129-110,W,19.0,,,13,
+Warriors,19,2026-11-27,Nov 27,at Trail Blazers,L 94-116,L,-22.0,,,12,
+Warriors,20,2026-11-29,Nov 29,vs Clippers,W 105-103,W,2.0,,,11,
+Warriors,21,2026-12-01,Dec 1,vs Jazz,L 110-114,L,-4.0,,,10,
+Warriors,22,2026-12-07,Dec 7,at Pelicans,W 120-119,W,1.0,,,9,
+Warriors,23,2026-12-10,Dec 10,vs Nuggets,W 142-117,W,25.0,,,8,
+Warriors,24,2026-12-12,Dec 12,at Cavaliers,W 116-106,W,10.0,,,7,
+Warriors,25,2026-12-14,Dec 14,at Grizzlies,L 129-135,L,-6.0,,,6,
+Warriors,26,2026-12-16,Dec 16,at Pacers,L 106-129,L,-23.0,,,5,
+Warriors,27,2026-12-18,Dec 18,at Raptors,L 112-115,L,-3.0,,,4,
+Warriors,28,2026-12-20,Dec 20,at Bucks,W 116-101,W,15.0,,,3,
+Warriors,29,2026-12-22,Dec 22,vs Mavericks,L 118-128,L,-10.0,,,2,
+Warriors,30,2026-12-23,Dec 23,at Clippers,L 109-114,L,-5.0,,,1,
+Warriors,31,2026-12-25,Dec 25,vs Nuggets,,,,0.438,44%,,1
+Warriors,32,2026-12-27,Dec 27,vs Timberwolves,,,,0.431,43%,,2
+Warriors,33,2026-12-28,Dec 28,at Suns,,,,0.355,36%,,3
+Warriors,34,2026-12-30,Dec 30,vs Rockets,,,,0.393,39%,,4
+Warriors,35,2027-01-02,Jan 2,vs Nets,,,,0.672,67%,,5
+Warriors,36,2027-01-06,Jan 6,vs Knicks,,,,0.437,44%,,6
+Warriors,37,2027-01-07,Jan 7,vs Pistons,,,,0.406,41%,,7
+Warriors,38,2027-01-09,Jan 9,vs Bulls,,,,0.542,54%,,8
+Warriors,39,2027-01-12,Jan 12,vs Kings,,,,0.766,77%,,9
+Warriors,40,2027-01-13,Jan 13,vs Hornets,,,,0.503,50%,,10
+Warriors,41,2027-01-15,Jan 15,at Hawks,,,,0.339,34%,,11
+Warriors,42,2027-01-17,Jan 17,at Heat,,,,0.354,35%,,12
+Warriors,43,2027-01-19,Jan 19,at Magic,,,,0.414,41%,,13
+Warriors,44,2027-01-21,Jan 21,vs Lakers,,,,0.36,36%,,14
+Warriors,45,2027-01-22,Jan 22,vs Bucks,,,,0.736,74%,,15
+Warriors,46,2027-01-24,Jan 24,vs Thunder,,,,0.477,48%,,16
+Warriors,47,2027-01-27,Jan 27,at Trail Blazers,,,,0.453,45%,,17
+Warriors,48,2027-01-28,Jan 28,at Jazz,,,,0.462,46%,,18
+Warriors,49,2027-01-30,Jan 30,vs Spurs,,,,0.288,29%,,19
+Warriors,50,2027-02-01,Feb 1,vs Spurs,,,,0.288,29%,,20
+Warriors,51,2027-02-03,Feb 3,at Clippers,,,,0.606,61%,,21
+Warriors,52,2027-02-05,Feb 5,at Hornets,,,,0.488,49%,,22
+Warriors,53,2027-02-07,Feb 7,at Pistons,,,,0.338,34%,,23
+Warriors,54,2027-02-09,Feb 9,at Bulls,,,,0.469,47%,,24
+Warriors,55,2027-02-10,Feb 10,at Celtics,,,,0.206,21%,,25
+Warriors,56,2027-02-13,Feb 13,at Knicks,,,,0.316,32%,,26
+Warriors,57,2027-02-15,Feb 15,vs Pacers,,,,0.567,57%,,27
+Warriors,58,2027-02-17,Feb 17,vs Pelicans,,,,0.769,77%,,28
+Warriors,59,2027-02-25,Feb 25,vs Mavericks,,,,0.516,52%,,29
+Warriors,60,2027-03-01,Mar 1,at Rockets,,,,0.278,28%,,30
+Warriors,61,2027-03-02,Mar 2,at Mavericks,,,,0.335,34%,,31
+Warriors,62,2027-03-04,Mar 4,vs Wizards,,,,0.741,74%,,32
+Warriors,63,2027-03-07,Mar 7,vs Rockets,,,,0.34,34%,,33
+Warriors,64,2027-03-09,Mar 9,vs Trail Blazers,,,,0.526,53%,,34
+Warriors,65,2027-03-10,Mar 10,at Kings,,,,0.608,61%,,35
+Warriors,66,2027-03-12,Mar 12,at Nuggets,,,,0.316,32%,,36
+Warriors,67,2027-03-14,Mar 14,at Lakers,,,,0.251,25%,,37
+Warriors,68,2027-03-16,Mar 16,vs Cavaliers,,,,0.506,51%,,38
+Warriors,69,2027-03-17,Mar 17,vs Grizzlies,,,,0.439,44%,,39
+Warriors,70,2027-03-19,Mar 19,vs Trail Blazers,,,,0.526,53%,,40
+Warriors,71,2027-03-22,Mar 22,vs Hawks,,,,0.463,46%,,41
+Warriors,72,2027-03-24,Mar 24,vs Sixers,,,,0.595,60%,,42
+Warriors,73,2027-03-25,Mar 25,vs Raptors,,,,0.55,55%,,43
+Warriors,74,2027-03-27,Mar 27,at Wizards,,,,0.63,63%,,44
+Warriors,75,2027-03-29,Mar 29,at Nets,,,,0.605,60%,,45
+Warriors,76,2027-03-31,Mar 31,at Sixers,,,,0.41,41%,,46
+Warriors,77,2027-04-02,Apr 2,at Timberwolves,,,,0.31,31%,,47
+Warriors,78,2027-04-04,Apr 4,at Kings,,,,0.661,66%,,48
+Warriors,79,2027-04-06,Apr 6,vs Suns,,,,0.539,54%,,49
+Warriors,80,2027-04-08,Apr 8,at Thunder,,,,0.351,35%,,50
+Warriors,81,2027-04-09,Apr 9,at Thunder,,,,0.351,35%,,51
+Warriors,82,2027-04-11,Apr 11,vs Jazz,,,,0.645,64%,,52
+Wizards,1,2026-10-21,Oct 21,vs Bucks,W 128-116,W,12.0,,,31,
+Wizards,2,2026-10-23,Oct 23,vs Raptors,L 102-112,L,-10.0,,,30,
+Wizards,3,2026-10-24,Oct 24,at Bulls,W 124-120,W,4.0,,,29,
+Wizards,4,2026-10-26,Oct 26,at Hornets,L 103-110,L,-7.0,,,28,
+Wizards,5,2026-10-28,Oct 28,at Cavaliers,L 111-121,L,-10.0,,,27,
+Wizards,6,2026-10-30,Oct 30,vs Hornets,W 95-79,W,16.0,,,26,
+Wizards,7,2026-11-02,Nov 2,at Magic,W 103-94,W,9.0,,,25,
+Wizards,8,2026-11-04,Nov 4,vs Hawks,L 105-120,L,-15.0,,,24,
+Wizards,9,2026-11-06,Nov 6,at Hawks,L 132-139,L,-7.0,,,23,
+Wizards,10,2026-11-07,Nov 7,at Thunder,L 75-114,L,-39.0,,,22,
+Wizards,11,2026-11-09,Nov 9,at Pistons,L 111-122,L,-11.0,,,21,
+Wizards,12,2026-11-11,Nov 11,at Pacers,L 101-114,L,-13.0,,,20,
+Wizards,13,2026-11-12,Nov 12,vs Pistons,L 140-144,L,-4.0,,,19,
+Wizards,14,2026-11-15,Nov 15,vs Rockets,L 119-147,L,-28.0,,,18,
+Wizards,15,2026-11-16,Nov 16,vs Grizzlies,L 120-136,L,-16.0,,,17,
+Wizards,16,2026-11-18,Nov 18,at Raptors,W 103-99,W,4.0,,,16,
+Wizards,17,2026-11-20,Nov 20,at Bulls,W 98-94,W,4.0,,,15,
+Wizards,18,2026-11-22,Nov 22,vs Magic,W 116-96,W,20.0,,,14,
+Wizards,19,2026-11-24,Nov 24,vs Celtics,L 116-131,L,-15.0,,,13,
+Wizards,20,2026-11-28,Nov 28,vs Magic,L 91-116,L,-25.0,,,12,
+Wizards,21,2026-11-30,Nov 30,at Hornets,L 103-115,L,-12.0,,,11,
+Wizards,22,2026-12-03,Dec 3,at Heat,L 121-125,L,-4.0,,,10,
+Wizards,23,2026-12-06,Dec 6,at Knicks,W 115-112,W,3.0,,,9,
+Wizards,24,2026-12-10,Dec 10,vs Pacers,W 106-105,W,1.0,,,8,
+Wizards,25,2026-12-12,Dec 12,vs Hornets,L 90-96,L,-6.0,,,7,
+Wizards,26,2026-12-14,Dec 14,at Celtics,L 103-134,L,-31.0,,,6,
+Wizards,27,2026-12-16,Dec 16,at Celtics,L 114-119,L,-5.0,,,5,
+Wizards,28,2026-12-18,Dec 18,vs Knicks,W 108-105,W,3.0,,,4,
+Wizards,29,2026-12-20,Dec 20,at Nets,L 102-105,L,-3.0,,,3,
+Wizards,30,2026-12-22,Dec 22,vs Raptors,W 109-102,W,7.0,,,2,
+Wizards,31,2026-12-23,Dec 23,vs Cavaliers,L 112-125,L,-13.0,,,1,
+Wizards,32,2026-12-26,Dec 26,vs Trail Blazers,,,,0.334,33%,,1
+Wizards,33,2026-12-27,Dec 27,at Cavaliers,,,,0.18,18%,,2
+Wizards,34,2026-12-30,Dec 30,at Raptors,,,,0.293,29%,,3
+Wizards,35,2027-01-01,Jan 1,vs Spurs,,,,0.187,19%,,4
+Wizards,36,2027-01-03,Jan 3,vs Clippers,,,,0.482,48%,,5
+Wizards,37,2027-01-05,Jan 5,vs Lakers,,,,0.203,20%,,6
+Wizards,38,2027-01-07,Jan 7,vs Thunder,,,,0.342,34%,,7
+Wizards,39,2027-01-08,Jan 8,vs Timberwolves,,,,0.255,26%,,8
+Wizards,40,2027-01-11,Jan 11,vs Hawks,,,,0.329,33%,,9
+Wizards,41,2027-01-12,Jan 12,at Sixers,,,,0.2,20%,,10
+Wizards,42,2027-01-15,Jan 15,at Rockets,,,,0.122,12%,,11
+Wizards,43,2027-01-17,Jan 17,vs Pacers,,,,0.372,37%,,12
+Wizards,44,2027-01-18,Jan 18,vs Celtics,,,,0.136,14%,,13
+Wizards,45,2027-01-21,Jan 21,at Nuggets,,,,0.173,17%,,14
+Wizards,46,2027-01-22,Jan 22,at Clippers,,,,0.306,31%,,15
+Wizards,47,2027-01-24,Jan 24,at Lakers,,,,0.132,13%,,16
+Wizards,48,2027-01-26,Jan 26,at Trail Blazers,,,,0.23,23%,,17
+Wizards,49,2027-01-28,Jan 28,vs Kings,,,,0.652,65%,,18
+Wizards,50,2027-01-30,Jan 30,at Pacers,,,,0.26,26%,,19
+Wizards,51,2027-02-01,Feb 1,at Hawks,,,,0.188,19%,,20
+Wizards,52,2027-02-04,Feb 4,vs Pelicans,,,,0.545,55%,,21
+Wizards,53,2027-02-06,Feb 6,at Nets,,,,0.355,36%,,22
+Wizards,54,2027-02-08,Feb 8,vs Bulls,,,,0.349,35%,,23
+Wizards,55,2027-02-10,Feb 10,vs Heat,,,,0.294,29%,,24
+Wizards,56,2027-02-12,Feb 12,vs Nets,,,,0.481,48%,,25
+Wizards,57,2027-02-13,Feb 13,vs Bucks,,,,0.558,56%,,26
+Wizards,58,2027-02-15,Feb 15,vs Suns,,,,0.4,40%,,27
+Wizards,59,2027-02-17,Feb 17,vs Heat,,,,0.294,29%,,28
+Wizards,60,2027-02-25,Feb 25,at Bucks,,,,0.486,49%,,29
+Wizards,61,2027-02-27,Feb 27,at Jazz,,,,0.328,33%,,30
+Wizards,62,2027-03-01,Mar 1,at Suns,,,,0.239,24%,,31
+Wizards,63,2027-03-02,Mar 2,at Kings,,,,0.412,41%,,32
+Wizards,64,2027-03-04,Mar 4,at Warriors,,,,0.259,26%,,33
+Wizards,65,2027-03-06,Mar 6,vs Jazz,,,,0.509,51%,,34
+Wizards,66,2027-03-09,Mar 9,at Spurs,,,,0.098,10%,,35
+Wizards,67,2027-03-11,Mar 11,at Mavericks,,,,0.223,22%,,36
+Wizards,68,2027-03-14,Mar 14,at Timberwolves,,,,0.204,20%,,37
+Wizards,69,2027-03-16,Mar 16,vs Knicks,,,,0.26,26%,,38
+Wizards,70,2027-03-18,Mar 18,vs Sixers,,,,0.4,40%,,39
+Wizards,71,2027-03-20,Mar 20,at Knicks,,,,0.173,17%,,40
+Wizards,72,2027-03-22,Mar 22,at Bucks,,,,0.486,49%,,41
+Wizards,73,2027-03-24,Mar 24,vs Nuggets,,,,0.261,26%,,42
+Wizards,74,2027-03-27,Mar 27,vs Warriors,,,,0.37,37%,,43
+Wizards,75,2027-03-28,Mar 28,vs Mavericks,,,,0.277,28%,,44
+Wizards,76,2027-03-31,Mar 31,vs Bulls,,,,0.349,35%,,45
+Wizards,77,2027-04-02,Apr 2,vs Sixers,,,,0.346,35%,,46
+Wizards,78,2027-04-03,Apr 3,at Magic,,,,0.203,20%,,47
+Wizards,79,2027-04-05,Apr 5,at Pelicans,,,,0.415,42%,,48
+Wizards,80,2027-04-07,Apr 7,at Grizzlies,,,,0.25,25%,,49
+Wizards,81,2027-04-09,Apr 9,at Heat,,,,0.238,24%,,50
+Wizards,82,2027-04-11,Apr 11,vs Pistons,,,,0.28,28%,,51

@@ -1,0 +1,43 @@
+table 'Team facts'
+	lineageTag: 3cbb209a-ee4f-5ad7-ad0c-5376bd8814f6
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 946e87dc-190e-56ba-8bb1-5f7b8c2050a4
+		summarizeBy: none
+		sourceColumn: Order
+
+	column Fact
+		dataType: string
+		lineageTag: f626175f-1acd-59e6-8112-526ec3ccf41d
+		summarizeBy: none
+		sourceColumn: Fact
+		sortByColumn: Order
+
+	column 'On first page'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 336b915c-de7b-585d-ad43-07a12eb8a9f3
+		summarizeBy: none
+		sourceColumn: On first page
+
+	column 'On team page'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 87823a0d-1451-5e4e-bd8f-edea6be09a1c
+		summarizeBy: none
+		sourceColumn: On team page
+
+	partition 'Team facts' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("team_facts.csv"),
+				    Named = Table.RenameColumns(Source, {{"order", "Order"}, {"fact", "Fact"}, {"on_first_page", "On first page"}, {"on_team_page", "On team page"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Order", Int64.Type}, {"Fact", type text}, {"On first page", Int64.Type}, {"On team page", Int64.Type}}, "en-US")
+				in
+				    Typed

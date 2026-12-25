@@ -1,0 +1,84 @@
+table Info
+	lineageTag: 00f711cb-1692-5a80-9ea5-87127fedbce8
+
+	column 'Season label'
+		dataType: string
+		lineageTag: 991969f8-830a-5172-9646-977140082164
+		summarizeBy: none
+		sourceColumn: Season label
+
+	column 'As of'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 1d55f90b-1546-5b16-8662-127c7976cd42
+		summarizeBy: none
+		sourceColumn: As of
+
+	column 'As of text'
+		dataType: string
+		lineageTag: 8a011186-4b50-538a-93c1-d49e5a4fae8d
+		summarizeBy: none
+		sourceColumn: As of text
+
+	column 'Games played'
+		dataType: int64
+		formatString: 0
+		lineageTag: 84f19bdd-0512-52d0-bbbc-1e220854f0b4
+		summarizeBy: none
+		sourceColumn: Games played
+
+	column 'Nearest stage'
+		dataType: int64
+		formatString: 0
+		lineageTag: 98725a78-0c81-56ae-8667-382b84187096
+		summarizeBy: none
+		sourceColumn: Nearest stage
+
+	column 'Record games'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8efd3c55-0fb6-53ab-8d07-6481ce034a73
+		summarizeBy: none
+		sourceColumn: Record games
+
+	column 'Seasons compared'
+		dataType: int64
+		formatString: 0
+		lineageTag: f808bd80-6ff1-5677-aa8f-f8a7f745c2da
+		summarizeBy: none
+		sourceColumn: Seasons compared
+
+	column 'First season'
+		dataType: string
+		lineageTag: 976ef513-88fa-5e70-a4bd-fcdb13ba7cea
+		summarizeBy: none
+		sourceColumn: First season
+
+	column 'Tested seasons'
+		dataType: int64
+		formatString: 0
+		lineageTag: 393815eb-7689-5a47-a848-5f4e8779516d
+		summarizeBy: none
+		sourceColumn: Tested seasons
+
+	column 'Tested from'
+		dataType: string
+		lineageTag: 20aadfa6-485d-5838-a791-138569105a72
+		summarizeBy: none
+		sourceColumn: Tested from
+
+	column 'Tested to'
+		dataType: string
+		lineageTag: 81a2eb72-d4a1-599a-9449-0178877e1381
+		summarizeBy: none
+		sourceColumn: Tested to
+
+	partition Info = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("info.csv"),
+				    Named = Table.RenameColumns(Source, {{"season_label", "Season label"}, {"as_of", "As of"}, {"as_of_text", "As of text"}, {"games_played", "Games played"}, {"nearest_stage", "Nearest stage"}, {"record_games", "Record games"}, {"seasons_compared", "Seasons compared"}, {"first_season", "First season"}, {"tested_seasons", "Tested seasons"}, {"tested_from", "Tested from"}, {"tested_to", "Tested to"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season label", type text}, {"As of", type date}, {"As of text", type text}, {"Games played", Int64.Type}, {"Nearest stage", Int64.Type}, {"Record games", Int64.Type}, {"Seasons compared", Int64.Type}, {"First season", type text}, {"Tested seasons", Int64.Type}, {"Tested from", type text}, {"Tested to", type text}}, "en-US")
+				in
+				    Typed

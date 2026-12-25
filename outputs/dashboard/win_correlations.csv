@@ -1,0 +1,226 @@
+season,statistic,correlation,order
+2003,Shooting (eFG%),0.738,1
+2003,Defensive rebounds,0.07,2
+2003,Blocks,-0.037,3
+2003,Three-point share,0.241,4
+2003,Steals,0.267,5
+2003,Forced turnovers,0.221,6
+2003,Offensive rebounds,-0.144,7
+2003,Turnovers,-0.537,8
+2003,Opponent shooting,-0.51,9
+2004,Shooting (eFG%),0.534,1
+2004,Defensive rebounds,0.499,2
+2004,Blocks,0.387,3
+2004,Three-point share,-0.045,4
+2004,Steals,0.26,5
+2004,Forced turnovers,0.29,6
+2004,Offensive rebounds,-0.018,7
+2004,Turnovers,-0.402,8
+2004,Opponent shooting,-0.493,9
+2005,Shooting (eFG%),0.692,1
+2005,Defensive rebounds,0.151,2
+2005,Blocks,0.311,3
+2005,Three-point share,0.399,4
+2005,Steals,0.053,5
+2005,Forced turnovers,-0.003,6
+2005,Offensive rebounds,-0.175,7
+2005,Turnovers,-0.463,8
+2005,Opponent shooting,-0.685,9
+2006,Shooting (eFG%),0.51,1
+2006,Defensive rebounds,0.413,2
+2006,Blocks,0.431,3
+2006,Three-point share,0.297,4
+2006,Steals,-0.112,5
+2006,Forced turnovers,-0.151,6
+2006,Offensive rebounds,-0.101,7
+2006,Turnovers,-0.517,8
+2006,Opponent shooting,-0.644,9
+2007,Shooting (eFG%),0.541,1
+2007,Defensive rebounds,0.478,2
+2007,Blocks,0.275,3
+2007,Three-point share,0.341,4
+2007,Steals,0.006,5
+2007,Forced turnovers,0.001,6
+2007,Offensive rebounds,-0.08,7
+2007,Turnovers,-0.539,8
+2007,Opponent shooting,-0.72,9
+2008,Shooting (eFG%),0.705,1
+2008,Defensive rebounds,0.323,2
+2008,Blocks,0.369,3
+2008,Three-point share,0.413,4
+2008,Steals,0.351,5
+2008,Forced turnovers,0.263,6
+2008,Offensive rebounds,0.104,7
+2008,Turnovers,-0.488,8
+2008,Opponent shooting,-0.756,9
+2009,Shooting (eFG%),0.757,1
+2009,Defensive rebounds,0.47,2
+2009,Blocks,0.224,3
+2009,Three-point share,0.328,4
+2009,Steals,0.297,5
+2009,Forced turnovers,0.087,6
+2009,Offensive rebounds,0.172,7
+2009,Turnovers,-0.318,8
+2009,Opponent shooting,-0.852,9
+2010,Shooting (eFG%),0.65,1
+2010,Defensive rebounds,0.501,2
+2010,Blocks,0.405,3
+2010,Three-point share,0.318,4
+2010,Steals,0.03,5
+2010,Forced turnovers,-0.086,6
+2010,Offensive rebounds,0.056,7
+2010,Turnovers,-0.391,8
+2010,Opponent shooting,-0.751,9
+2011,Shooting (eFG%),0.725,1
+2011,Defensive rebounds,0.392,2
+2011,Blocks,0.073,3
+2011,Three-point share,0.33,4
+2011,Steals,0.238,5
+2011,Forced turnovers,0.08,6
+2011,Offensive rebounds,-0.247,7
+2011,Turnovers,-0.422,8
+2011,Opponent shooting,-0.744,9
+2012,Shooting (eFG%),0.727,1
+2012,Defensive rebounds,0.554,2
+2012,Blocks,0.252,3
+2012,Three-point share,0.153,4
+2012,Steals,0.289,5
+2012,Forced turnovers,0.125,6
+2012,Offensive rebounds,0.182,7
+2012,Turnovers,-0.193,8
+2012,Opponent shooting,-0.632,9
+2013,Shooting (eFG%),0.715,1
+2013,Defensive rebounds,0.291,2
+2013,Blocks,0.351,3
+2013,Three-point share,0.327,4
+2013,Steals,0.58,5
+2013,Forced turnovers,0.355,6
+2013,Offensive rebounds,0.004,7
+2013,Turnovers,-0.043,8
+2013,Opponent shooting,-0.665,9
+2014,Shooting (eFG%),0.679,1
+2014,Defensive rebounds,0.334,2
+2014,Blocks,0.289,3
+2014,Three-point share,0.304,4
+2014,Steals,0.072,5
+2014,Forced turnovers,0.109,6
+2014,Offensive rebounds,-0.089,7
+2014,Turnovers,-0.228,8
+2014,Opponent shooting,-0.724,9
+2015,Shooting (eFG%),0.851,1
+2015,Defensive rebounds,0.076,2
+2015,Blocks,0.191,3
+2015,Three-point share,0.471,4
+2015,Steals,0.184,5
+2015,Forced turnovers,0.105,6
+2015,Offensive rebounds,-0.178,7
+2015,Turnovers,-0.303,8
+2015,Opponent shooting,-0.688,9
+2016,Shooting (eFG%),0.757,1
+2016,Defensive rebounds,0.309,2
+2016,Blocks,0.328,3
+2016,Three-point share,0.249,4
+2016,Steals,0.102,5
+2016,Forced turnovers,0.032,6
+2016,Offensive rebounds,0.101,7
+2016,Turnovers,-0.378,8
+2016,Opponent shooting,-0.754,9
+2017,Shooting (eFG%),0.721,1
+2017,Defensive rebounds,-0.014,2
+2017,Blocks,0.303,3
+2017,Three-point share,0.302,4
+2017,Steals,0.314,5
+2017,Forced turnovers,0.184,6
+2017,Offensive rebounds,0.099,7
+2017,Turnovers,-0.189,8
+2017,Opponent shooting,-0.637,9
+2018,Shooting (eFG%),0.767,1
+2018,Defensive rebounds,0.188,2
+2018,Blocks,0.463,3
+2018,Three-point share,0.261,4
+2018,Steals,0.448,5
+2018,Forced turnovers,0.209,6
+2018,Offensive rebounds,0.251,7
+2018,Turnovers,-0.165,8
+2018,Opponent shooting,-0.535,9
+2019,Shooting (eFG%),0.783,1
+2019,Defensive rebounds,0.45,2
+2019,Blocks,0.429,3
+2019,Three-point share,0.285,4
+2019,Steals,0.096,5
+2019,Forced turnovers,-0.049,6
+2019,Offensive rebounds,0.233,7
+2019,Turnovers,-0.304,8
+2019,Opponent shooting,-0.777,9
+2020,Shooting (eFG%),0.755,1
+2020,Defensive rebounds,0.439,2
+2020,Blocks,0.402,3
+2020,Three-point share,0.188,4
+2020,Steals,-0.046,5
+2020,Forced turnovers,-0.082,6
+2020,Offensive rebounds,-0.176,7
+2020,Turnovers,-0.313,8
+2020,Opponent shooting,-0.877,9
+2021,Shooting (eFG%),0.809,1
+2021,Defensive rebounds,0.406,2
+2021,Blocks,0.022,3
+2021,Three-point share,0.125,4
+2021,Steals,-0.039,5
+2021,Forced turnovers,-0.223,6
+2021,Offensive rebounds,0.193,7
+2021,Turnovers,-0.317,8
+2021,Opponent shooting,-0.677,9
+2022,Shooting (eFG%),0.657,1
+2022,Defensive rebounds,0.422,2
+2022,Blocks,-0.009,3
+2022,Three-point share,-0.05,4
+2022,Steals,0.414,5
+2022,Forced turnovers,0.253,6
+2022,Offensive rebounds,0.223,7
+2022,Turnovers,-0.403,8
+2022,Opponent shooting,-0.657,9
+2023,Shooting (eFG%),0.663,1
+2023,Defensive rebounds,0.484,2
+2023,Blocks,0.173,3
+2023,Three-point share,0.322,4
+2023,Steals,0.02,5
+2023,Forced turnovers,0.039,6
+2023,Offensive rebounds,-0.191,7
+2023,Turnovers,-0.363,8
+2023,Opponent shooting,-0.668,9
+2024,Shooting (eFG%),0.772,1
+2024,Defensive rebounds,0.319,2
+2024,Blocks,0.266,3
+2024,Three-point share,0.201,4
+2024,Steals,0.292,5
+2024,Forced turnovers,0.045,6
+2024,Offensive rebounds,0.055,7
+2024,Turnovers,-0.535,8
+2024,Opponent shooting,-0.768,9
+2025,Shooting (eFG%),0.734,1
+2025,Defensive rebounds,0.481,2
+2025,Blocks,0.234,3
+2025,Three-point share,0.06,4
+2025,Steals,0.339,5
+2025,Forced turnovers,0.267,6
+2025,Offensive rebounds,0.04,7
+2025,Turnovers,-0.724,8
+2025,Opponent shooting,-0.778,9
+2026,Shooting (eFG%),0.662,1
+2026,Defensive rebounds,0.555,2
+2026,Blocks,0.365,3
+2026,Three-point share,0.043,4
+2026,Steals,0.284,5
+2026,Forced turnovers,0.252,6
+2026,Offensive rebounds,0.374,7
+2026,Turnovers,-0.413,8
+2026,Opponent shooting,-0.863,9
+2027,Shooting (eFG%),0.606,1
+2027,Defensive rebounds,0.124,2
+2027,Blocks,0.441,3
+2027,Three-point share,0.068,4
+2027,Steals,0.33,5
+2027,Forced turnovers,0.429,6
+2027,Offensive rebounds,0.329,7
+2027,Turnovers,-0.352,8
+2027,Opponent shooting,-0.638,9

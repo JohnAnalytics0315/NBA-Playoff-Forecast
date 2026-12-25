@@ -1,0 +1,91 @@
+table Games
+	lineageTag: 303534a2-8518-571b-bc19-a42e330596d7
+
+	column Team
+		dataType: string
+		lineageTag: 2b3927aa-3780-5c6b-a12a-b21db1099b96
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Game
+		dataType: int64
+		formatString: 0
+		lineageTag: eb988da8-d45b-5d62-b3a4-0d892d3520aa
+		summarizeBy: none
+		sourceColumn: Game
+
+	column Date
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 6c115e81-0874-52c5-8c10-83e4a7976b90
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Date text'
+		dataType: string
+		lineageTag: 30df67bb-7d80-5f7b-b1b1-ea0da13fc91e
+		summarizeBy: none
+		sourceColumn: Date text
+		sortByColumn: Date
+
+	column Opponent
+		dataType: string
+		lineageTag: 438c929d-5f7c-5923-ba32-20d7dee29527
+		summarizeBy: none
+		sourceColumn: Opponent
+
+	column Score
+		dataType: string
+		lineageTag: 705fc325-c2e5-5012-ae98-6cd337bca092
+		summarizeBy: none
+		sourceColumn: Score
+
+	column Result
+		dataType: string
+		lineageTag: 9376850c-bab0-5fde-b517-87c554ac2e22
+		summarizeBy: none
+		sourceColumn: Result
+
+	column Margin
+		dataType: int64
+		formatString: 0
+		lineageTag: c5b7ff55-4232-5649-8f9c-1dd359ce11f8
+		summarizeBy: none
+		sourceColumn: Margin
+
+	column 'Win chance'
+		dataType: double
+		formatString: 0%
+		lineageTag: 07f6814d-804e-5e5f-a8a6-8b1e9ac945b9
+		summarizeBy: none
+		sourceColumn: Win chance
+
+	column 'Win chance text'
+		dataType: string
+		lineageTag: 12be6881-7451-5aff-9122-c235f2bbc542
+		summarizeBy: none
+		sourceColumn: Win chance text
+
+	column 'Games ago'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c1e5af4-dad8-5fb7-afea-4d515460fa48
+		summarizeBy: none
+		sourceColumn: Games ago
+
+	column 'Games ahead'
+		dataType: int64
+		formatString: 0
+		lineageTag: d21a275e-90b2-583e-b007-ed5be72cce49
+		summarizeBy: none
+		sourceColumn: Games ahead
+
+	partition Games = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("games.csv"),
+				    Named = Table.RenameColumns(Source, {{"team", "Team"}, {"game", "Game"}, {"date", "Date"}, {"date_text", "Date text"}, {"opponent", "Opponent"}, {"score", "Score"}, {"result", "Result"}, {"margin", "Margin"}, {"win_chance", "Win chance"}, {"win_chance_text", "Win chance text"}, {"games_ago", "Games ago"}, {"games_ahead", "Games ahead"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Game", Int64.Type}, {"Date", type date}, {"Date text", type text}, {"Opponent", type text}, {"Score", type text}, {"Result", type text}, {"Margin", Int64.Type}, {"Win chance", type number}, {"Win chance text", type text}, {"Games ago", Int64.Type}, {"Games ahead", Int64.Type}}, "en-US")
+				in
+				    Typed

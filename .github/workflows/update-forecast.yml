@@ -1,0 +1,54 @@
+name: Update NBA forecast
+
+on:
+  schedule:
+    - cron: "17 13 * * *"      # after the night's games
+    - cron: "43 18 * * *"      # again, in case the data was late
+  workflow_dispatch:
+
+permissions:
+  contents: write              # to save the new tables
+
+concurrency:
+  group: update-forecast
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # Finished seasons are downloaded once and kept between runs.
+      - uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Test the code
+        run: python -m pytest -q
+
+      - name: Update results, forecast and dashboard tables
+        run: python src/update.py
+
+      - name: Save new tables
+        run: |
+          git add outputs models
+          if git diff --cached --quiet; then
+            echo "No new results."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update forecast $(date -u +%F)"
+          git pull --rebase
+          git push

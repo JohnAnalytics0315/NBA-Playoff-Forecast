@@ -1,0 +1,9 @@
+order,side,topic,note
+1,Trust,Confident calls,"Right 97% of the time after 20, 40 and 60 games."
+2,Trust,The percentages,"Within 2 points of what happened, on average."
+3,Trust,Early forecasts,"After 10 games: model 78%, standings 70%."
+4,Trust,Who is missing,Leaving this out makes the forecasts worse.
+5,Careful,Return dates,"It sees who is missing, not when he comes back."
+6,Careful,Late season,"From about 40 games, the standings are just as accurate."
+7,Careful,Recent seasons,"Last 3: standings 90% right, model 84%."
+8,Careful,Chances near 35%,54% of these teams made it (24 cases).

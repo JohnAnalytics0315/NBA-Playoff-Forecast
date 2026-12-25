@@ -1,0 +1,33 @@
+table Stage
+	lineageTag: 6653c3b8-6d42-5471-ad28-172d596173ce
+
+	column Stage
+		dataType: int64
+		formatString: 0
+		lineageTag: ad4e89dd-e66b-53aa-847c-848c63d55915
+		summarizeBy: none
+		sourceColumn: Stage
+
+	column 'Stage label'
+		dataType: string
+		lineageTag: 82af98ad-c996-562c-ab92-f32fc17f2e7d
+		summarizeBy: none
+		sourceColumn: Stage label
+		sortByColumn: Stage
+
+	column 'Is now'
+		dataType: int64
+		formatString: 0
+		lineageTag: 968dbb04-fae6-570a-8385-8765d2c718ca
+		summarizeBy: none
+		sourceColumn: Is now
+
+	partition Stage = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("stages.csv"),
+				    Named = Table.RenameColumns(Source, {{"stage", "Stage"}, {"stage_label", "Stage label"}, {"is_now", "Is now"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Stage", Int64.Type}, {"Stage label", type text}, {"Is now", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,48 @@
+table 'Record odds'
+	lineageTag: 00021ca9-c692-58e3-aa4c-ce348f0f26ad
+
+	column 'After games'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bfd7306-9ed9-5811-a01e-8cf030b8e581
+		summarizeBy: none
+		sourceColumn: After games
+
+	column Wins
+		dataType: string
+		lineageTag: 7489dc03-cecc-56a5-b14d-edeb37324a6d
+		summarizeBy: none
+		sourceColumn: Wins
+		sortByColumn: Order
+
+	column 'Playoff rate'
+		dataType: double
+		formatString: 0%
+		lineageTag: af8863df-f16f-58ff-a192-bf327d009deb
+		summarizeBy: none
+		sourceColumn: Playoff rate
+
+	column Teams
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e2ee0d7-3e3a-5669-82ba-9af3353d734b
+		summarizeBy: none
+		sourceColumn: Teams
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 51a3ec31-e2d4-5ee8-a0bf-85af9b80a084
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Record odds' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("record_odds.csv"),
+				    Named = Table.RenameColumns(Source, {{"after_games", "After games"}, {"wins", "Wins"}, {"playoff_rate", "Playoff rate"}, {"teams", "Teams"}, {"order", "Order"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"After games", Int64.Type}, {"Wins", type text}, {"Playoff rate", type number}, {"Teams", Int64.Type}, {"Order", Int64.Type}}, "en-US")
+				in
+				    Typed

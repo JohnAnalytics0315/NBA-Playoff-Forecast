@@ -1,0 +1,151 @@
+season,statistic,order,value,value_text,rank_text,change_text
+2003,Shots taken from three,1,18.17,18.2%,25th of 25,–
+2004,Shots taken from three,1,18.7,18.7%,24th of 25,+0.5
+2005,Shots taken from three,1,19.61,19.6%,23rd of 25,+0.9
+2006,Shots taken from three,1,20.23,20.2%,22nd of 25,+0.6
+2007,Shots taken from three,1,21.25,21.2%,21st of 25,+1.0
+2008,Shots taken from three,1,22.22,22.2%,18th of 25,+1.0
+2009,Shots taken from three,1,22.4,22.4%,17th of 25,+0.2
+2010,Shots taken from three,1,22.2,22.2%,19th of 25,−0.2
+2011,Shots taken from three,1,22.18,22.2%,20th of 25,−0.0
+2012,Shots taken from three,1,22.57,22.6%,16th of 25,+0.4
+2013,Shots taken from three,1,24.34,24.3%,15th of 25,+1.8
+2014,Shots taken from three,1,25.95,25.9%,14th of 25,+1.6
+2015,Shots taken from three,1,26.82,26.8%,13th of 25,+0.9
+2016,Shots taken from three,1,28.47,28.5%,12th of 25,+1.7
+2017,Shots taken from three,1,31.61,31.6%,11th of 25,+3.1
+2018,Shots taken from three,1,33.69,33.7%,10th of 25,+2.1
+2019,Shots taken from three,1,35.88,35.9%,9th of 25,+2.2
+2020,Shots taken from three,1,38.41,38.4%,8th of 25,+2.5
+2021,Shots taken from three,1,39.18,39.2%,6th of 25,+0.8
+2022,Shots taken from three,1,39.93,39.9%,4th of 25,+0.8
+2023,Shots taken from three,1,38.75,38.8%,7th of 25,−1.2
+2024,Shots taken from three,1,39.49,39.5%,5th of 25,+0.7
+2025,Shots taken from three,1,42.12,42.1%,2nd of 25,+2.6
+2026,Shots taken from three,1,41.51,41.5%,3rd of 25,−0.6
+2027,Shots taken from three,1,42.98,43.0%,1st of 25,+1.5
+2003,Points per 100 possessions,2,100.71,100.7,24th of 25,–
+2004,Points per 100 possessions,2,100.05,100.0,25th of 25,−0.7
+2005,Points per 100 possessions,2,103.08,103.1,21st of 25,+3.0
+2006,Points per 100 possessions,2,103.42,103.4,19th of 25,+0.3
+2007,Points per 100 possessions,2,103.73,103.7,18th of 25,+0.3
+2008,Points per 100 possessions,2,104.75,104.7,14th of 25,+1.0
+2009,Points per 100 possessions,2,105.44,105.4,12th of 25,+0.7
+2010,Points per 100 possessions,2,104.89,104.9,13th of 25,−0.6
+2011,Points per 100 possessions,2,104.48,104.5,15th of 25,−0.4
+2012,Points per 100 possessions,2,101.85,101.8,23rd of 25,−2.6
+2013,Points per 100 possessions,2,103.11,103.1,20th of 25,+1.3
+2014,Points per 100 possessions,2,104.03,104.0,16th of 25,+0.9
+2015,Points per 100 possessions,2,103.01,103.0,22nd of 25,−1.0
+2016,Points per 100 possessions,2,103.9,103.9,17th of 25,+0.9
+2017,Points per 100 possessions,2,106.24,106.2,11th of 25,+2.3
+2018,Points per 100 possessions,2,106.8,106.8,10th of 25,+0.6
+2019,Points per 100 possessions,2,107.87,107.9,9th of 25,+1.1
+2020,Points per 100 possessions,2,108.07,108.1,8th of 25,+0.2
+2021,Points per 100 possessions,2,109.87,109.9,6th of 25,+1.8
+2022,Points per 100 possessions,2,109.36,109.4,7th of 25,−0.5
+2023,Points per 100 possessions,2,112.1,112.1,3rd of 25,+2.7
+2024,Points per 100 possessions,2,112.51,112.5,2nd of 25,+0.4
+2025,Points per 100 possessions,2,111.67,111.7,4th of 25,−0.8
+2026,Points per 100 possessions,2,112.75,112.7,1st of 25,+1.1
+2027,Points per 100 possessions,2,111.31,111.3,5th of 25,−1.4
+2003,Possessions per game,3,94.4,94.4,22nd of 25,–
+2004,Possessions per game,3,93.35,93.4,25th of 25,−1.1
+2005,Possessions per game,3,94.29,94.3,23rd of 25,+0.9
+2006,Possessions per game,3,93.8,93.8,24th of 25,−0.5
+2007,Possessions per game,3,95.19,95.2,18th of 25,+1.4
+2008,Possessions per game,3,95.39,95.4,16th of 25,+0.2
+2009,Possessions per game,3,94.79,94.8,20th of 25,−0.6
+2010,Possessions per game,3,95.76,95.8,15th of 25,+1.0
+2011,Possessions per game,3,95.28,95.3,17th of 25,−0.5
+2012,Possessions per game,3,94.52,94.5,21st of 25,−0.8
+2013,Possessions per game,3,95.16,95.2,19th of 25,+0.6
+2014,Possessions per game,3,97.11,97.1,13th of 25,+1.9
+2015,Possessions per game,3,97.08,97.1,14th of 25,−0.0
+2016,Possessions per game,3,98.82,98.8,12th of 25,+1.7
+2017,Possessions per game,3,99.37,99.4,11th of 25,+0.5
+2018,Possessions per game,3,99.56,99.6,10th of 25,+0.2
+2019,Possessions per game,3,103.1,103.1,2nd of 25,+3.5
+2020,Possessions per game,3,103.45,103.5,1st of 25,+0.4
+2021,Possessions per game,3,102.02,102.0,5th of 25,−1.4
+2022,Possessions per game,3,101.14,101.1,9th of 25,−0.9
+2023,Possessions per game,3,102.31,102.3,4th of 25,+1.2
+2024,Possessions per game,3,101.52,101.5,7th of 25,−0.8
+2025,Possessions per game,3,101.93,101.9,6th of 25,+0.4
+2026,Possessions per game,3,102.54,102.5,3rd of 25,+0.6
+2027,Possessions per game,3,101.18,101.2,8th of 25,−1.4
+2003,Offensive rebounds,4,28.48,28.5%,3rd of 25,–
+2004,Offensive rebounds,4,28.65,28.6%,2nd of 25,+0.2
+2005,Offensive rebounds,4,28.69,28.7%,1st of 25,+0.0
+2006,Offensive rebounds,4,27.29,27.3%,5th of 25,−1.4
+2007,Offensive rebounds,4,27.09,27.1%,6th of 25,−0.2
+2008,Offensive rebounds,4,26.68,26.7%,9th of 25,−0.4
+2009,Offensive rebounds,4,26.73,26.7%,8th of 25,+0.1
+2010,Offensive rebounds,4,26.26,26.3%,12th of 25,−0.5
+2011,Offensive rebounds,4,26.37,26.4%,11th of 25,+0.1
+2012,Offensive rebounds,4,26.96,27.0%,7th of 25,+0.6
+2013,Offensive rebounds,4,26.5,26.5%,10th of 25,−0.5
+2014,Offensive rebounds,4,25.53,25.5%,14th of 25,−1.0
+2015,Offensive rebounds,4,25.15,25.1%,16th of 25,−0.4
+2016,Offensive rebounds,4,23.8,23.8%,19th of 25,−1.4
+2017,Offensive rebounds,4,23.29,23.3%,20th of 25,−0.5
+2018,Offensive rebounds,4,22.32,22.3%,24th of 25,−1.0
+2019,Offensive rebounds,4,22.91,22.9%,22nd of 25,+0.6
+2020,Offensive rebounds,4,22.47,22.5%,23rd of 25,−0.4
+2021,Offensive rebounds,4,22.19,22.2%,25th of 25,−0.3
+2022,Offensive rebounds,4,23.25,23.2%,21st of 25,+1.1
+2023,Offensive rebounds,4,24.02,24.0%,18th of 25,+0.8
+2024,Offensive rebounds,4,24.24,24.2%,17th of 25,+0.2
+2025,Offensive rebounds,4,25.21,25.2%,15th of 25,+1.0
+2026,Offensive rebounds,4,25.99,26.0%,13th of 25,+0.8
+2027,Offensive rebounds,4,27.32,27.3%,4th of 25,+1.3
+2003,Turnovers,5,15.8,15.8%,3rd of 25,–
+2004,Turnovers,5,16.04,16.0%,1st of 25,+0.2
+2005,Turnovers,5,15.38,15.4%,5th of 25,−0.7
+2006,Turnovers,5,15.37,15.4%,6th of 25,−0.0
+2007,Turnovers,5,15.9,15.9%,2nd of 25,+0.5
+2008,Turnovers,5,14.79,14.8%,13th of 25,−1.1
+2009,Turnovers,5,14.8,14.8%,12th of 25,+0.0
+2010,Turnovers,5,14.85,14.8%,11th of 25,+0.1
+2011,Turnovers,5,14.96,15.0%,9th of 25,+0.1
+2012,Turnovers,5,15.42,15.4%,4th of 25,+0.5
+2013,Turnovers,5,15.29,15.3%,7th of 25,−0.1
+2014,Turnovers,5,15.08,15.1%,8th of 25,−0.2
+2015,Turnovers,5,14.79,14.8%,13th of 25,−0.3
+2016,Turnovers,5,14.56,14.6%,15th of 25,−0.2
+2017,Turnovers,5,14.04,14.0%,18th of 25,−0.5
+2018,Turnovers,5,13.74,13.7%,21st of 25,−0.3
+2019,Turnovers,5,13.66,13.7%,22nd of 25,−0.1
+2020,Turnovers,5,14.06,14.1%,17th of 25,+0.4
+2021,Turnovers,5,13.56,13.6%,24th of 25,−0.5
+2022,Turnovers,5,13.61,13.6%,23rd of 25,+0.1
+2023,Turnovers,5,13.77,13.8%,20th of 25,+0.2
+2024,Turnovers,5,13.41,13.4%,25th of 25,−0.4
+2025,Turnovers,5,14.01,14.0%,19th of 25,+0.6
+2026,Turnovers,5,14.14,14.1%,16th of 25,+0.1
+2027,Turnovers,5,14.89,14.9%,10th of 25,+0.8
+2003,Home wins,6,62.83,62.8%,1st of 25,–
+2004,Home wins,6,61.42,61.4%,2nd of 25,−1.4
+2005,Home wins,6,60.49,60.5%,5th of 25,−0.9
+2006,Home wins,6,60.33,60.3%,7th of 25,−0.2
+2007,Home wins,6,59.11,59.1%,11th of 25,−1.2
+2008,Home wins,6,60.08,60.1%,8th of 25,+1.0
+2009,Home wins,6,60.81,60.8%,4th of 25,+0.7
+2010,Home wins,6,59.43,59.4%,9th of 25,−1.4
+2011,Home wins,6,60.34,60.3%,6th of 25,+0.9
+2012,Home wins,6,58.59,58.6%,13th of 25,−1.8
+2013,Home wins,6,61.24,61.2%,3rd of 25,+2.7
+2014,Home wins,6,58.1,58.1%,15th of 25,−3.1
+2015,Home wins,6,57.49,57.5%,18th of 25,−0.6
+2016,Home wins,6,58.96,59.0%,12th of 25,+1.5
+2017,Home wins,6,58.35,58.4%,14th of 25,−0.6
+2018,Home wins,6,57.95,58.0%,17th of 25,−0.4
+2019,Home wins,6,59.17,59.2%,10th of 25,+1.2
+2020,Home wins,6,55.3,55.3%,20th of 25,−3.9
+2021,Home wins,6,54.35,54.4%,23rd of 25,−1.0
+2022,Home wins,6,54.39,54.4%,22nd of 25,+0.0
+2023,Home wins,6,58.1,58.1%,15th of 25,+3.7
+2024,Home wins,6,54.32,54.3%,24th of 25,−3.8
+2025,Home wins,6,54.45,54.4%,21st of 25,+0.1
+2026,Home wins,6,55.43,55.4%,19th of 25,+1.0
+2027,Home wins,6,50.33,50.3%,25th of 25,−5.1

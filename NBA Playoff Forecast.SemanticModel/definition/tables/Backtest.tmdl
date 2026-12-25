@@ -1,0 +1,94 @@
+table Backtest
+	lineageTag: 547ea1ae-718e-5dac-87fd-5959a375bcc5
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 0137d2c3-cea4-5765-8892-a9a5879a3ab3
+		summarizeBy: none
+		sourceColumn: Season
+
+	column 'Games stage'
+		dataType: int64
+		formatString: 0
+		lineageTag: 724a7576-932c-5bad-9f48-9afc08dc06aa
+		summarizeBy: none
+		sourceColumn: Games stage
+
+	column Team
+		dataType: string
+		lineageTag: 8188c153-ca96-59fd-b46f-f29de76584a5
+		summarizeBy: none
+		sourceColumn: Team
+
+	column Conference
+		dataType: string
+		lineageTag: f2f20cdc-c4f8-5139-b587-bc93cb5c8bf5
+		summarizeBy: none
+		sourceColumn: Conference
+
+	column 'Playoff prob'
+		dataType: double
+		formatString: 0%
+		lineageTag: a1c10b16-aa19-542c-91cd-a003743fc221
+		summarizeBy: none
+		sourceColumn: Playoff prob
+
+	column Pick
+		dataType: int64
+		formatString: 0
+		lineageTag: f933bf69-d8c6-5f88-a4e0-94dcd7a71887
+		summarizeBy: none
+		sourceColumn: Pick
+
+	column 'Standings pick'
+		dataType: int64
+		formatString: 0
+		lineageTag: 97f9ece3-5d2d-575b-926e-113146c813ad
+		summarizeBy: none
+		sourceColumn: Standings pick
+
+	column Made
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a3ffa7c-8052-549d-9dca-6358fe182300
+		summarizeBy: none
+		sourceColumn: Made
+
+	column Correct
+		dataType: int64
+		formatString: 0
+		lineageTag: 8641d282-9ba1-5453-8d44-03e1e3b2d1b4
+		summarizeBy: none
+		sourceColumn: Correct
+
+	column 'Standings correct'
+		dataType: int64
+		formatString: 0
+		lineageTag: 217c69c9-baaf-515a-9a32-80a1028654d0
+		summarizeBy: none
+		sourceColumn: Standings correct
+
+	column Confident
+		dataType: int64
+		formatString: 0
+		lineageTag: a1400c71-83e9-5918-9ec5-b1fc29a31621
+		summarizeBy: none
+		sourceColumn: Confident
+
+	column 'Chance band'
+		dataType: double
+		formatString: 0%
+		lineageTag: 022dca9e-429d-5e3a-8741-e79757cc8bbf
+		summarizeBy: none
+		sourceColumn: Chance band
+
+	partition Backtest = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("backtest.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"games_stage", "Games stage"}, {"team", "Team"}, {"conference", "Conference"}, {"playoff_prob", "Playoff prob"}, {"pick", "Pick"}, {"standings_pick", "Standings pick"}, {"made", "Made"}, {"correct", "Correct"}, {"standings_correct", "Standings correct"}, {"confident", "Confident"}, {"chance_band", "Chance band"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Games stage", Int64.Type}, {"Team", type text}, {"Conference", type text}, {"Playoff prob", type number}, {"Pick", Int64.Type}, {"Standings pick", Int64.Type}, {"Made", Int64.Type}, {"Correct", Int64.Type}, {"Standings correct", Int64.Type}, {"Confident", Int64.Type}, {"Chance band", type number}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,4 @@
+situation,win_rate,expected,team_games
+All stars play,0.5707,0.5404,14240
+1 star out,0.469,0.5318,4013
+2+ stars out,0.3571,0.545,448

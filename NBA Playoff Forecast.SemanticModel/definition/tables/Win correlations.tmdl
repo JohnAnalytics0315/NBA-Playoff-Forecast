@@ -1,0 +1,41 @@
+table 'Win correlations'
+	lineageTag: 7aa057cf-2042-5d85-85b8-67c9c84e0c8e
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 779353d3-53f7-5ce6-8e7a-c7b05a491c1f
+		summarizeBy: none
+		sourceColumn: Season
+
+	column Statistic
+		dataType: string
+		lineageTag: 4063bbe6-7483-54bb-b4fa-646cfb3965b5
+		summarizeBy: none
+		sourceColumn: Statistic
+		sortByColumn: Order
+
+	column Correlation
+		dataType: double
+		formatString: 0.00
+		lineageTag: 4c2914ce-4dd3-5fa7-a1f2-d93654601af0
+		summarizeBy: none
+		sourceColumn: Correlation
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3ca65ac3-db0b-505a-9df8-02c13ef3c5cd
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Win correlations' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("win_correlations.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"statistic", "Statistic"}, {"correlation", "Correlation"}, {"order", "Order"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Correlation", type number}, {"Order", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,451 @@
+team,place,probability,zone,zone_order,probability_text
+Bucks,1,0.0,Straight into the playoffs,1,<1%
+Bucks,2,0.0,Straight into the playoffs,1,<1%
+Bucks,3,0.0,Straight into the playoffs,1,<1%
+Bucks,4,0.0,Straight into the playoffs,1,<1%
+Bucks,5,0.0,Straight into the playoffs,1,<1%
+Bucks,6,0.0,Straight into the playoffs,1,<1%
+Bucks,7,0.0,Play-in,2,<1%
+Bucks,8,0.0,Play-in,2,<1%
+Bucks,9,0.0001,Play-in,2,<1%
+Bucks,10,0.0004,Play-in,2,<1%
+Bucks,11,0.0018,Season over,3,<1%
+Bucks,12,0.0072,Season over,3,<1%
+Bucks,13,0.0284,Season over,3,3%
+Bucks,14,0.1226,Season over,3,12%
+Bucks,15,0.8396,Season over,3,84%
+Bulls,1,0.0012,Straight into the playoffs,1,<1%
+Bulls,2,0.0115,Straight into the playoffs,1,1%
+Bulls,3,0.0269,Straight into the playoffs,1,3%
+Bulls,4,0.048,Straight into the playoffs,1,5%
+Bulls,5,0.07,Straight into the playoffs,1,7%
+Bulls,6,0.0887,Straight into the playoffs,1,9%
+Bulls,7,0.1103,Play-in,2,11%
+Bulls,8,0.131,Play-in,2,13%
+Bulls,9,0.1397,Play-in,2,14%
+Bulls,10,0.1296,Play-in,2,13%
+Bulls,11,0.1094,Season over,3,11%
+Bulls,12,0.0802,Season over,3,8%
+Bulls,13,0.0396,Season over,3,4%
+Bulls,14,0.0134,Season over,3,1%
+Bulls,15,0.0004,Season over,3,<1%
+Cavaliers,1,0.0022,Straight into the playoffs,1,<1%
+Cavaliers,2,0.0188,Straight into the playoffs,1,2%
+Cavaliers,3,0.0408,Straight into the playoffs,1,4%
+Cavaliers,4,0.0643,Straight into the playoffs,1,6%
+Cavaliers,5,0.0856,Straight into the playoffs,1,9%
+Cavaliers,6,0.1184,Straight into the playoffs,1,12%
+Cavaliers,7,0.1365,Play-in,2,14%
+Cavaliers,8,0.1404,Play-in,2,14%
+Cavaliers,9,0.127,Play-in,2,13%
+Cavaliers,10,0.1084,Play-in,2,11%
+Cavaliers,11,0.08,Season over,3,8%
+Cavaliers,12,0.0489,Season over,3,5%
+Cavaliers,13,0.023,Season over,3,2%
+Cavaliers,14,0.0054,Season over,3,<1%
+Cavaliers,15,0.0003,Season over,3,<1%
+Celtics,1,0.8138,Straight into the playoffs,1,81%
+Celtics,2,0.121,Straight into the playoffs,1,12%
+Celtics,3,0.039,Straight into the playoffs,1,4%
+Celtics,4,0.0152,Straight into the playoffs,1,2%
+Celtics,5,0.006,Straight into the playoffs,1,<1%
+Celtics,6,0.0032,Straight into the playoffs,1,<1%
+Celtics,7,0.0011,Play-in,2,<1%
+Celtics,8,0.0005,Play-in,2,<1%
+Celtics,9,0.0001,Play-in,2,<1%
+Celtics,10,0.0,Play-in,2,<1%
+Celtics,11,0.0,Season over,3,<1%
+Celtics,12,0.0,Season over,3,<1%
+Celtics,13,0.0,Season over,3,<1%
+Celtics,14,0.0,Season over,3,<1%
+Celtics,15,0.0,Season over,3,<1%
+Clippers,1,0.0,Straight into the playoffs,1,<1%
+Clippers,2,0.0,Straight into the playoffs,1,<1%
+Clippers,3,0.0,Straight into the playoffs,1,<1%
+Clippers,4,0.0,Straight into the playoffs,1,<1%
+Clippers,5,0.0,Straight into the playoffs,1,<1%
+Clippers,6,0.0,Straight into the playoffs,1,<1%
+Clippers,7,0.0003,Play-in,2,<1%
+Clippers,8,0.0012,Play-in,2,<1%
+Clippers,9,0.0032,Play-in,2,<1%
+Clippers,10,0.0091,Play-in,2,<1%
+Clippers,11,0.0391,Season over,3,4%
+Clippers,12,0.2242,Season over,3,22%
+Clippers,13,0.3714,Season over,3,37%
+Clippers,14,0.2458,Season over,3,25%
+Clippers,15,0.1054,Season over,3,11%
+Grizzlies,1,0.004,Straight into the playoffs,1,<1%
+Grizzlies,2,0.0158,Straight into the playoffs,1,2%
+Grizzlies,3,0.0455,Straight into the playoffs,1,5%
+Grizzlies,4,0.1064,Straight into the playoffs,1,11%
+Grizzlies,5,0.142,Straight into the playoffs,1,14%
+Grizzlies,6,0.153,Straight into the playoffs,1,15%
+Grizzlies,7,0.146,Play-in,2,15%
+Grizzlies,8,0.1386,Play-in,2,14%
+Grizzlies,9,0.1146,Play-in,2,11%
+Grizzlies,10,0.0831,Play-in,2,8%
+Grizzlies,11,0.0442,Season over,3,4%
+Grizzlies,12,0.0065,Season over,3,<1%
+Grizzlies,13,0.0002,Season over,3,<1%
+Grizzlies,14,0.0,Season over,3,<1%
+Grizzlies,15,0.0,Season over,3,<1%
+Hawks,1,0.0553,Straight into the playoffs,1,6%
+Hawks,2,0.2268,Straight into the playoffs,1,23%
+Hawks,3,0.1986,Straight into the playoffs,1,20%
+Hawks,4,0.1521,Straight into the playoffs,1,15%
+Hawks,5,0.1198,Straight into the playoffs,1,12%
+Hawks,6,0.0856,Straight into the playoffs,1,9%
+Hawks,7,0.063,Play-in,2,6%
+Hawks,8,0.0436,Play-in,2,4%
+Hawks,9,0.0264,Play-in,2,3%
+Hawks,10,0.0148,Play-in,2,1%
+Hawks,11,0.0091,Season over,3,<1%
+Hawks,12,0.0037,Season over,3,<1%
+Hawks,13,0.001,Season over,3,<1%
+Hawks,14,0.0002,Season over,3,<1%
+Hawks,15,0.0,Season over,3,<1%
+Heat,1,0.0629,Straight into the playoffs,1,6%
+Heat,2,0.253,Straight into the playoffs,1,25%
+Heat,3,0.2044,Straight into the playoffs,1,20%
+Heat,4,0.1508,Straight into the playoffs,1,15%
+Heat,5,0.115,Straight into the playoffs,1,12%
+Heat,6,0.0816,Straight into the playoffs,1,8%
+Heat,7,0.055,Play-in,2,6%
+Heat,8,0.0338,Play-in,2,3%
+Heat,9,0.0224,Play-in,2,2%
+Heat,10,0.0116,Play-in,2,1%
+Heat,11,0.0056,Season over,3,<1%
+Heat,12,0.0032,Season over,3,<1%
+Heat,13,0.0006,Season over,3,<1%
+Heat,14,0.0002,Season over,3,<1%
+Heat,15,0.0,Season over,3,<1%
+Hornets,1,0.0003,Straight into the playoffs,1,<1%
+Hornets,2,0.002,Straight into the playoffs,1,<1%
+Hornets,3,0.0059,Straight into the playoffs,1,<1%
+Hornets,4,0.0132,Straight into the playoffs,1,1%
+Hornets,5,0.0235,Straight into the playoffs,1,2%
+Hornets,6,0.0387,Straight into the playoffs,1,4%
+Hornets,7,0.058,Play-in,2,6%
+Hornets,8,0.08,Play-in,2,8%
+Hornets,9,0.1105,Play-in,2,11%
+Hornets,10,0.1425,Play-in,2,14%
+Hornets,11,0.176,Season over,3,18%
+Hornets,12,0.1764,Season over,3,18%
+Hornets,13,0.12,Season over,3,12%
+Hornets,14,0.0475,Season over,3,5%
+Hornets,15,0.0054,Season over,3,<1%
+Jazz,1,0.0,Straight into the playoffs,1,<1%
+Jazz,2,0.0,Straight into the playoffs,1,<1%
+Jazz,3,0.0,Straight into the playoffs,1,<1%
+Jazz,4,0.0,Straight into the playoffs,1,<1%
+Jazz,5,0.0002,Straight into the playoffs,1,<1%
+Jazz,6,0.0006,Straight into the playoffs,1,<1%
+Jazz,7,0.0018,Play-in,2,<1%
+Jazz,8,0.0047,Play-in,2,<1%
+Jazz,9,0.0122,Play-in,2,1%
+Jazz,10,0.0332,Play-in,2,3%
+Jazz,11,0.1062,Season over,3,11%
+Jazz,12,0.4586,Season over,3,46%
+Jazz,13,0.2522,Season over,3,25%
+Jazz,14,0.1011,Season over,3,10%
+Jazz,15,0.029,Season over,3,3%
+Kings,1,0.0,Straight into the playoffs,1,<1%
+Kings,2,0.0,Straight into the playoffs,1,<1%
+Kings,3,0.0,Straight into the playoffs,1,<1%
+Kings,4,0.0,Straight into the playoffs,1,<1%
+Kings,5,0.0,Straight into the playoffs,1,<1%
+Kings,6,0.0,Straight into the playoffs,1,<1%
+Kings,7,0.0,Play-in,2,<1%
+Kings,8,0.0,Play-in,2,<1%
+Kings,9,0.0,Play-in,2,<1%
+Kings,10,0.0002,Play-in,2,<1%
+Kings,11,0.0014,Season over,3,<1%
+Kings,12,0.0259,Season over,3,3%
+Kings,13,0.0922,Season over,3,9%
+Kings,14,0.22,Season over,3,22%
+Kings,15,0.6602,Season over,3,66%
+Knicks,1,0.0153,Straight into the playoffs,1,2%
+Knicks,2,0.0942,Straight into the playoffs,1,9%
+Knicks,3,0.1312,Straight into the playoffs,1,13%
+Knicks,4,0.1498,Straight into the playoffs,1,15%
+Knicks,5,0.1489,Straight into the playoffs,1,15%
+Knicks,6,0.1342,Straight into the playoffs,1,13%
+Knicks,7,0.1088,Play-in,2,11%
+Knicks,8,0.0843,Play-in,2,8%
+Knicks,9,0.0592,Play-in,2,6%
+Knicks,10,0.0388,Play-in,2,4%
+Knicks,11,0.0199,Season over,3,2%
+Knicks,12,0.0112,Season over,3,1%
+Knicks,13,0.0038,Season over,3,<1%
+Knicks,14,0.0004,Season over,3,<1%
+Knicks,15,0.0,Season over,3,<1%
+Lakers,1,0.1759,Straight into the playoffs,1,18%
+Lakers,2,0.301,Straight into the playoffs,1,30%
+Lakers,3,0.2751,Straight into the playoffs,1,28%
+Lakers,4,0.1252,Straight into the playoffs,1,13%
+Lakers,5,0.0628,Straight into the playoffs,1,6%
+Lakers,6,0.0318,Straight into the playoffs,1,3%
+Lakers,7,0.0162,Play-in,2,2%
+Lakers,8,0.0077,Play-in,2,<1%
+Lakers,9,0.0028,Play-in,2,<1%
+Lakers,10,0.0014,Play-in,2,<1%
+Lakers,11,0.0002,Season over,3,<1%
+Lakers,12,0.0,Season over,3,<1%
+Lakers,13,0.0,Season over,3,<1%
+Lakers,14,0.0,Season over,3,<1%
+Lakers,15,0.0,Season over,3,<1%
+Magic,1,0.0022,Straight into the playoffs,1,<1%
+Magic,2,0.021,Straight into the playoffs,1,2%
+Magic,3,0.0385,Straight into the playoffs,1,4%
+Magic,4,0.0634,Straight into the playoffs,1,6%
+Magic,5,0.0839,Straight into the playoffs,1,8%
+Magic,6,0.107,Straight into the playoffs,1,11%
+Magic,7,0.1253,Play-in,2,13%
+Magic,8,0.13,Play-in,2,13%
+Magic,9,0.1305,Play-in,2,13%
+Magic,10,0.1128,Play-in,2,11%
+Magic,11,0.088,Season over,3,9%
+Magic,12,0.063,Season over,3,6%
+Magic,13,0.0283,Season over,3,3%
+Magic,14,0.006,Season over,3,<1%
+Magic,15,0.0003,Season over,3,<1%
+Mavericks,1,0.0019,Straight into the playoffs,1,<1%
+Mavericks,2,0.0136,Straight into the playoffs,1,1%
+Mavericks,3,0.0393,Straight into the playoffs,1,4%
+Mavericks,4,0.0911,Straight into the playoffs,1,9%
+Mavericks,5,0.1254,Straight into the playoffs,1,13%
+Mavericks,6,0.1464,Straight into the playoffs,1,15%
+Mavericks,7,0.1464,Play-in,2,15%
+Mavericks,8,0.1383,Play-in,2,14%
+Mavericks,9,0.1195,Play-in,2,12%
+Mavericks,10,0.1042,Play-in,2,10%
+Mavericks,11,0.0639,Season over,3,6%
+Mavericks,12,0.0088,Season over,3,<1%
+Mavericks,13,0.001,Season over,3,<1%
+Mavericks,14,0.0,Season over,3,<1%
+Mavericks,15,0.0,Season over,3,<1%
+Nets,1,0.0,Straight into the playoffs,1,<1%
+Nets,2,0.0,Straight into the playoffs,1,<1%
+Nets,3,0.0004,Straight into the playoffs,1,<1%
+Nets,4,0.001,Straight into the playoffs,1,<1%
+Nets,5,0.0028,Straight into the playoffs,1,<1%
+Nets,6,0.0054,Straight into the playoffs,1,<1%
+Nets,7,0.009,Play-in,2,<1%
+Nets,8,0.0198,Play-in,2,2%
+Nets,9,0.0342,Play-in,2,3%
+Nets,10,0.0654,Play-in,2,7%
+Nets,11,0.1086,Season over,3,11%
+Nets,12,0.1863,Season over,3,19%
+Nets,13,0.3016,Season over,3,30%
+Nets,14,0.2311,Season over,3,23%
+Nets,15,0.0344,Season over,3,3%
+Nuggets,1,0.0052,Straight into the playoffs,1,<1%
+Nuggets,2,0.0314,Straight into the playoffs,1,3%
+Nuggets,3,0.0836,Straight into the playoffs,1,8%
+Nuggets,4,0.1622,Straight into the playoffs,1,16%
+Nuggets,5,0.1694,Straight into the playoffs,1,17%
+Nuggets,6,0.1551,Straight into the playoffs,1,16%
+Nuggets,7,0.133,Play-in,2,13%
+Nuggets,8,0.1006,Play-in,2,10%
+Nuggets,9,0.0761,Play-in,2,8%
+Nuggets,10,0.0507,Play-in,2,5%
+Nuggets,11,0.0284,Season over,3,3%
+Nuggets,12,0.0038,Season over,3,<1%
+Nuggets,13,0.0005,Season over,3,<1%
+Nuggets,14,0.0,Season over,3,<1%
+Nuggets,15,0.0,Season over,3,<1%
+Pacers,1,0.0006,Straight into the playoffs,1,<1%
+Pacers,2,0.0044,Straight into the playoffs,1,<1%
+Pacers,3,0.0134,Straight into the playoffs,1,1%
+Pacers,4,0.0264,Straight into the playoffs,1,3%
+Pacers,5,0.0428,Straight into the playoffs,1,4%
+Pacers,6,0.064,Straight into the playoffs,1,6%
+Pacers,7,0.0876,Play-in,2,9%
+Pacers,8,0.1135,Play-in,2,11%
+Pacers,9,0.141,Play-in,2,14%
+Pacers,10,0.1526,Play-in,2,15%
+Pacers,11,0.1482,Season over,3,15%
+Pacers,12,0.1142,Season over,3,11%
+Pacers,13,0.0668,Season over,3,7%
+Pacers,14,0.0232,Season over,3,2%
+Pacers,15,0.0014,Season over,3,<1%
+Pelicans,1,0.0,Straight into the playoffs,1,<1%
+Pelicans,2,0.0,Straight into the playoffs,1,<1%
+Pelicans,3,0.0,Straight into the playoffs,1,<1%
+Pelicans,4,0.0,Straight into the playoffs,1,<1%
+Pelicans,5,0.0,Straight into the playoffs,1,<1%
+Pelicans,6,0.0,Straight into the playoffs,1,<1%
+Pelicans,7,0.0,Play-in,2,<1%
+Pelicans,8,0.0002,Play-in,2,<1%
+Pelicans,9,0.0006,Play-in,2,<1%
+Pelicans,10,0.0017,Play-in,2,<1%
+Pelicans,11,0.0095,Season over,3,<1%
+Pelicans,12,0.0967,Season over,3,10%
+Pelicans,13,0.2568,Season over,3,26%
+Pelicans,14,0.4296,Season over,3,43%
+Pelicans,15,0.205,Season over,3,20%
+Pistons,1,0.0294,Straight into the playoffs,1,3%
+Pistons,2,0.1566,Straight into the playoffs,1,16%
+Pistons,3,0.1784,Straight into the playoffs,1,18%
+Pistons,4,0.1674,Straight into the playoffs,1,17%
+Pistons,5,0.1376,Straight into the playoffs,1,14%
+Pistons,6,0.1064,Straight into the playoffs,1,11%
+Pistons,7,0.0827,Play-in,2,8%
+Pistons,8,0.057,Play-in,2,6%
+Pistons,9,0.0403,Play-in,2,4%
+Pistons,10,0.0236,Play-in,2,2%
+Pistons,11,0.0134,Season over,3,1%
+Pistons,12,0.0055,Season over,3,<1%
+Pistons,13,0.0016,Season over,3,<1%
+Pistons,14,0.0001,Season over,3,<1%
+Pistons,15,0.0,Season over,3,<1%
+Raptors,1,0.0,Straight into the playoffs,1,<1%
+Raptors,2,0.0016,Straight into the playoffs,1,<1%
+Raptors,3,0.0045,Straight into the playoffs,1,<1%
+Raptors,4,0.0104,Straight into the playoffs,1,1%
+Raptors,5,0.0168,Straight into the playoffs,1,2%
+Raptors,6,0.0316,Straight into the playoffs,1,3%
+Raptors,7,0.0456,Play-in,2,5%
+Raptors,8,0.0706,Play-in,2,7%
+Raptors,9,0.0952,Play-in,2,10%
+Raptors,10,0.1339,Play-in,2,13%
+Raptors,11,0.1736,Season over,3,17%
+Raptors,12,0.189,Season over,3,19%
+Raptors,13,0.153,Season over,3,15%
+Raptors,14,0.0688,Season over,3,7%
+Raptors,15,0.0052,Season over,3,<1%
+Rockets,1,0.1916,Straight into the playoffs,1,19%
+Rockets,2,0.3188,Straight into the playoffs,1,32%
+Rockets,3,0.2653,Straight into the playoffs,1,27%
+Rockets,4,0.1206,Straight into the playoffs,1,12%
+Rockets,5,0.0549,Straight into the playoffs,1,5%
+Rockets,6,0.026,Straight into the playoffs,1,3%
+Rockets,7,0.0123,Play-in,2,1%
+Rockets,8,0.0064,Play-in,2,<1%
+Rockets,9,0.0025,Play-in,2,<1%
+Rockets,10,0.0012,Play-in,2,<1%
+Rockets,11,0.0004,Season over,3,<1%
+Rockets,12,0.0,Season over,3,<1%
+Rockets,13,0.0,Season over,3,<1%
+Rockets,14,0.0,Season over,3,<1%
+Rockets,15,0.0,Season over,3,<1%
+Sixers,1,0.0168,Straight into the playoffs,1,2%
+Sixers,2,0.0889,Straight into the playoffs,1,9%
+Sixers,3,0.1179,Straight into the playoffs,1,12%
+Sixers,4,0.138,Straight into the playoffs,1,14%
+Sixers,5,0.147,Straight into the playoffs,1,15%
+Sixers,6,0.1346,Straight into the playoffs,1,13%
+Sixers,7,0.116,Play-in,2,12%
+Sixers,8,0.0906,Play-in,2,9%
+Sixers,9,0.0644,Play-in,2,6%
+Sixers,10,0.0458,Play-in,2,5%
+Sixers,11,0.0236,Season over,3,2%
+Sixers,12,0.012,Season over,3,1%
+Sixers,13,0.0033,Season over,3,<1%
+Sixers,14,0.0011,Season over,3,<1%
+Sixers,15,0.0,Season over,3,<1%
+Spurs,1,0.6012,Straight into the playoffs,1,60%
+Spurs,2,0.2432,Straight into the playoffs,1,24%
+Spurs,3,0.1016,Straight into the playoffs,1,10%
+Spurs,4,0.0344,Straight into the playoffs,1,3%
+Spurs,5,0.0131,Straight into the playoffs,1,1%
+Spurs,6,0.0046,Straight into the playoffs,1,<1%
+Spurs,7,0.0015,Play-in,2,<1%
+Spurs,8,0.0002,Play-in,2,<1%
+Spurs,9,0.0001,Play-in,2,<1%
+Spurs,10,0.0,Play-in,2,<1%
+Spurs,11,0.0,Season over,3,<1%
+Spurs,12,0.0,Season over,3,<1%
+Spurs,13,0.0,Season over,3,<1%
+Spurs,14,0.0,Season over,3,<1%
+Spurs,15,0.0,Season over,3,<1%
+Suns,1,0.0,Straight into the playoffs,1,<1%
+Suns,2,0.001,Straight into the playoffs,1,<1%
+Suns,3,0.005,Straight into the playoffs,1,<1%
+Suns,4,0.019,Straight into the playoffs,1,2%
+Suns,5,0.0412,Straight into the playoffs,1,4%
+Suns,6,0.065,Straight into the playoffs,1,6%
+Suns,7,0.0936,Play-in,2,9%
+Suns,8,0.1246,Play-in,2,12%
+Suns,9,0.166,Play-in,2,17%
+Suns,10,0.2044,Play-in,2,20%
+Suns,11,0.2138,Season over,3,21%
+Suns,12,0.0557,Season over,3,6%
+Suns,13,0.009,Season over,3,<1%
+Suns,14,0.0013,Season over,3,<1%
+Suns,15,0.0002,Season over,3,<1%
+Thunder,1,0.0004,Straight into the playoffs,1,<1%
+Thunder,2,0.006,Straight into the playoffs,1,<1%
+Thunder,3,0.0266,Straight into the playoffs,1,3%
+Thunder,4,0.066,Straight into the playoffs,1,7%
+Thunder,5,0.0989,Straight into the playoffs,1,10%
+Thunder,6,0.123,Straight into the playoffs,1,12%
+Thunder,7,0.144,Play-in,2,14%
+Thunder,8,0.1516,Play-in,2,15%
+Thunder,9,0.1503,Play-in,2,15%
+Thunder,10,0.1249,Play-in,2,12%
+Thunder,11,0.088,Season over,3,9%
+Thunder,12,0.0187,Season over,3,2%
+Thunder,13,0.0018,Season over,3,<1%
+Thunder,14,0.0001,Season over,3,<1%
+Thunder,15,0.0,Season over,3,<1%
+Timberwolves,1,0.0188,Straight into the playoffs,1,2%
+Timberwolves,2,0.0638,Straight into the playoffs,1,6%
+Timberwolves,3,0.1357,Straight into the playoffs,1,14%
+Timberwolves,4,0.2168,Straight into the playoffs,1,22%
+Timberwolves,5,0.1825,Straight into the playoffs,1,18%
+Timberwolves,6,0.1343,Straight into the playoffs,1,13%
+Timberwolves,7,0.099,Play-in,2,10%
+Timberwolves,8,0.0669,Play-in,2,7%
+Timberwolves,9,0.0443,Play-in,2,4%
+Timberwolves,10,0.0252,Play-in,2,3%
+Timberwolves,11,0.0114,Season over,3,1%
+Timberwolves,12,0.0012,Season over,3,<1%
+Timberwolves,13,0.0,Season over,3,<1%
+Timberwolves,14,0.0,Season over,3,<1%
+Timberwolves,15,0.0,Season over,3,<1%
+Trail Blazers,1,0.0008,Straight into the playoffs,1,<1%
+Trail Blazers,2,0.0048,Straight into the playoffs,1,<1%
+Trail Blazers,3,0.0195,Straight into the playoffs,1,2%
+Trail Blazers,4,0.0464,Straight into the playoffs,1,5%
+Trail Blazers,5,0.0834,Straight into the playoffs,1,8%
+Trail Blazers,6,0.114,Straight into the playoffs,1,11%
+Trail Blazers,7,0.133,Play-in,2,13%
+Trail Blazers,8,0.1582,Play-in,2,16%
+Trail Blazers,9,0.1589,Play-in,2,16%
+Trail Blazers,10,0.1481,Play-in,2,15%
+Trail Blazers,11,0.1092,Season over,3,11%
+Trail Blazers,12,0.0211,Season over,3,2%
+Trail Blazers,13,0.0024,Season over,3,<1%
+Trail Blazers,14,0.0001,Season over,3,<1%
+Trail Blazers,15,0.0,Season over,3,<1%
+Warriors,1,0.0,Straight into the playoffs,1,<1%
+Warriors,2,0.0006,Straight into the playoffs,1,<1%
+Warriors,3,0.0028,Straight into the playoffs,1,<1%
+Warriors,4,0.0118,Straight into the playoffs,1,1%
+Warriors,5,0.026,Straight into the playoffs,1,3%
+Warriors,6,0.046,Straight into the playoffs,1,5%
+Warriors,7,0.0728,Play-in,2,7%
+Warriors,8,0.101,Play-in,2,10%
+Warriors,9,0.1488,Play-in,2,15%
+Warriors,10,0.2126,Play-in,2,21%
+Warriors,11,0.2842,Season over,3,28%
+Warriors,12,0.0788,Season over,3,8%
+Warriors,13,0.0125,Season over,3,1%
+Warriors,14,0.0018,Season over,3,<1%
+Warriors,15,0.0001,Season over,3,<1%
+Wizards,1,0.0,Straight into the playoffs,1,<1%
+Wizards,2,0.0,Straight into the playoffs,1,<1%
+Wizards,3,0.0,Straight into the playoffs,1,<1%
+Wizards,4,0.0,Straight into the playoffs,1,<1%
+Wizards,5,0.0002,Straight into the playoffs,1,<1%
+Wizards,6,0.0006,Straight into the playoffs,1,<1%
+Wizards,7,0.0012,Play-in,2,<1%
+Wizards,8,0.0048,Play-in,2,<1%
+Wizards,9,0.0089,Play-in,2,<1%
+Wizards,10,0.02,Play-in,2,2%
+Wizards,11,0.0428,Season over,3,4%
+Wizards,12,0.0992,Season over,3,10%
+Wizards,13,0.229,Season over,3,23%
+Wizards,14,0.48,Season over,3,48%
+Wizards,15,0.1132,Season over,3,11%

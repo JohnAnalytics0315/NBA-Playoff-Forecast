@@ -1,0 +1,39 @@
+table 'Model notes'
+	lineageTag: 82a26968-acfa-5886-8722-ba5992178c4e
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ac57d91b-f0fe-559b-8225-e84b415be5a4
+		summarizeBy: none
+		sourceColumn: Order
+
+	column Side
+		dataType: string
+		lineageTag: c5a4c3f2-69be-5ea9-8a9d-196f060c0f06
+		summarizeBy: none
+		sourceColumn: Side
+
+	column Topic
+		dataType: string
+		lineageTag: 3531da31-ea91-5c41-8058-b8b062db649e
+		summarizeBy: none
+		sourceColumn: Topic
+		sortByColumn: Order
+
+	column Note
+		dataType: string
+		lineageTag: be1fc00f-ba77-59c1-9bf1-5f29e202d999
+		summarizeBy: none
+		sourceColumn: Note
+
+	partition 'Model notes' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("model_notes.csv"),
+				    Named = Table.RenameColumns(Source, {{"order", "Order"}, {"side", "Side"}, {"topic", "Topic"}, {"note", "Note"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Order", Int64.Type}, {"Side", type text}, {"Topic", type text}, {"Note", type text}}, "en-US")
+				in
+				    Typed

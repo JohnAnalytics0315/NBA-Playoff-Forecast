@@ -1,0 +1,59 @@
+table 'League stats'
+	lineageTag: a1fa01e1-d00c-5f33-8238-4335ca1793e8
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: d4a586e7-01b1-548f-ab4a-b7deab0a6696
+		summarizeBy: none
+		sourceColumn: Season
+
+	column Statistic
+		dataType: string
+		lineageTag: ee5b40a1-101b-5232-8953-ac06be61c841
+		summarizeBy: none
+		sourceColumn: Statistic
+		sortByColumn: Order
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c7e4cd26-2671-5078-9c31-5156ca0e5fa0
+		summarizeBy: none
+		sourceColumn: Order
+
+	column Value
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6f34b264-b0a4-5733-b26e-a05f5361b8a4
+		summarizeBy: none
+		sourceColumn: Value
+
+	column 'Value text'
+		dataType: string
+		lineageTag: 6642ddcf-961b-5695-abd0-52e9307df1de
+		summarizeBy: none
+		sourceColumn: Value text
+
+	column 'Rank text'
+		dataType: string
+		lineageTag: 5ed7b125-c109-5939-ab0c-30f0e8d2a446
+		summarizeBy: none
+		sourceColumn: Rank text
+
+	column 'Change text'
+		dataType: string
+		lineageTag: 330fb780-f8dd-53f8-87f1-94fc420132b5
+		summarizeBy: none
+		sourceColumn: Change text
+
+	partition 'League stats' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("league_stats.csv"),
+				    Named = Table.RenameColumns(Source, {{"season", "Season"}, {"statistic", "Statistic"}, {"order", "Order"}, {"value", "Value"}, {"value_text", "Value text"}, {"rank_text", "Rank text"}, {"change_text", "Change text"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Order", Int64.Type}, {"Value", type number}, {"Value text", type text}, {"Rank text", type text}, {"Change text", type text}}, "en-US")
+				in
+				    Typed

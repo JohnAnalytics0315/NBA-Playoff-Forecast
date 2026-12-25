@@ -1,0 +1,48 @@
+table 'Star absence'
+	lineageTag: 99a4373a-2716-589e-83ab-1ae591a43178
+
+	column Situation
+		dataType: string
+		lineageTag: 6f38b689-8bdd-5700-b906-fe84d033b0fb
+		summarizeBy: none
+		sourceColumn: Situation
+		sortByColumn: Order
+
+	column 'Win rate'
+		dataType: double
+		formatString: 0%
+		lineageTag: 975834de-2336-5a73-a26d-afe7439f4207
+		summarizeBy: none
+		sourceColumn: Win rate
+
+	column Expected
+		dataType: double
+		formatString: 0%
+		lineageTag: cb0d2590-a86b-53f7-ad94-2141c208f513
+		summarizeBy: none
+		sourceColumn: Expected
+
+	column 'Team games'
+		dataType: int64
+		formatString: 0
+		lineageTag: dc25eb76-49e6-5307-ba92-a5d7c8cbbd14
+		summarizeBy: none
+		sourceColumn: Team games
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d3faa7fa-9676-537e-b6f5-b8480eda3bfa
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Star absence' = m
+		mode: import
+		source =
+				let
+				    Source = LoadTable("star_absence.csv"),
+				    Named = Table.RenameColumns(Source, {{"situation", "Situation"}, {"win_rate", "Win rate"}, {"expected", "Expected"}, {"team_games", "Team games"}, {"order", "Order"}}),
+				    Typed = Table.TransformColumnTypes(Named, {{"Situation", type text}, {"Win rate", type number}, {"Expected", type number}, {"Team games", Int64.Type}, {"Order", Int64.Type}}, "en-US")
+				in
+				    Typed
