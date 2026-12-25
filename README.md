@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/emblem.svg" width="96" alt="A basketball crossed by a rising forecast line"></p>
+<p align="center"><img src="assets/nba_logo.png" width="180" alt="NBA logo"></p>
 <h1 align="center">NBA Playoff Forecast</h1>
 <p align="center">Which teams will make this season's playoffs? A forecast that updates itself every day, with a Power BI dashboard.</p>
 <p align="center"><a href="https://github.com/JohnAnalytics0315/nba-playoff-forecast/actions/workflows/update-forecast.yml"><img src="https://github.com/JohnAnalytics0315/nba-playoff-forecast/actions/workflows/update-forecast.yml/badge.svg" alt="Daily update status"></a></p>
@@ -153,4 +153,4 @@ Results and box scores come from ESPN through
 [SportsDataverse](https://github.com/sportsdataverse/sportsdataverse-data). Results before 2015-16 come from
 [FiveThirtyEight](https://github.com/fivethirtyeight/data).
 
-The code is under the [MIT licence](LICENSE); the data belongs to its sources. This is an independent portfolio project. It is not affiliated with or endorsed by the NBA. The emblem above is original; the NBA logo in the dashboard is a trademark of its owner and is not covered by the licence.
+The code is under the [MIT licence](LICENSE); the data belongs to its sources. This is an independent portfolio project. It is not affiliated with or endorsed by the NBA. The NBA logo, here and in the dashboard, is a trademark of its owner and is not covered by the licence.
