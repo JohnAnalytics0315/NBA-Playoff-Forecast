@@ -19,6 +19,30 @@ ESPN results and box scores → Python: clean, rate, simulate → CSV tables →
 
 **Built with:** Python (pandas, NumPy, scikit-learn), GitHub Actions, Power BI (DAX, Power Query, PBIP)
 
+## The model
+An **Elo rating model with a Monte Carlo simulation**, adjusted for missing players. Every step can be read and checked:
+
+| Step | Method | What it does |
+|---|---|---|
+| 1. Team strength | Elo rating | Goes up after wins and down after losses, more for big margins. It allows for missing players and back-to-back games, so losing without your stars costs little. 75% carries over to the next season |
+| 2. Missing players | Linear regression | Each player's value comes from his recent box scores. Absences so far predict how much a team will miss later |
+| 3. Chance to win a game | Logistic regression | Learns from the previous 10 seasons how much rating, home court, missing players and rest count |
+| 4. Rest of the season | Monte Carlo simulation | Plays every remaining game 20,000 times against the real opponent, then the play-in |
+| 5. Forecast | Counting | A team that reaches the playoffs in 12,600 of 20,000 seasons has a 63% chance. The 8 most likely teams per conference are "In" |
+
+The home team's chance to win a game:
+
+$$P(\text{home win}) = \frac{1}{1 + 10^{-d/400}}$$
+
+$$d = 0.90\,(R_{home} - R_{away}) + 45\,H + 5.8\,(M_{away} - M_{home}) + 40\,(B_{away} - B_{home})$$
+
+*R* is the Elo rating, *H* is 1 unless the game is on neutral ground, *M* is the value of the missing players, and *B* is 1 for a team
+that also played the day before. These are the 2026-27 weights; they are learned again each season. How good a team
+really is stays uncertain, so each simulated season also shifts every team's strength at random (standard deviation 60 points).
+
+- **Only what was known at the time:** a forecast for a date uses results up to that date and the published schedule, nothing later.
+- **Real rules:** the top 6 qualify, and 7th to 10th play the play-in. NBA Cup finals are left out because they do not count in the standings.
+
 ## Results
 The model was tested on 11 past seasons, 2015-16 to 2025-26. Each season was forecast using only
 earlier seasons and the results up to that date, exactly as in live use.
@@ -116,14 +140,6 @@ known, the real result replaces the chances.
 The weekly history in the dashboard is worked out again on every run. Two log files are not: `outputs/forecast_log.csv`
 and `outputs/game_log.csv` keep every forecast as it was first published, from 23 December 2026 on. They will show how
 good the model really was.
-
-## Method
-- **Only what was known at the time:** a forecast for a date uses results up to that date and the published schedule, nothing later.
-- **Team strength:** an Elo rating that allows for missing players and back-to-back games, so losing without your stars costs little.
-- **Missing players:** each player's value comes from his recent box scores. Absences so far this season predict how much a team will miss later.
-- **Simulation:** every remaining game is played 20,000 times against the real opponent, with home court, rest and
-  missing players. The top 6 qualify, and 7th to 10th play the play-in. NBA Cup finals are left out because they do not count in the standings.
-- **In or out:** 8 teams per conference qualify, so the 8 most likely are "In".
 
 ## Files
 | Path | What it is |
