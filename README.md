@@ -32,9 +32,13 @@ An **Elo rating model with a Monte Carlo simulation**, adjusted for missing play
 
 The home team's chance to win a game:
 
-$$P(\text{home win}) = \frac{1}{1 + 10^{-d/400}}$$
+```math
+P(\text{home win}) = \frac{1}{1 + 10^{-d/400}}
+```
 
-$$d = 0.90\,(R_{home} - R_{away}) + 45\,H + 5.8\,(M_{away} - M_{home}) + 40\,(B_{away} - B_{home})$$
+```math
+d = 0.90 \, (R_{\text{home}} - R_{\text{away}}) + 45 \, H + 5.8 \, (M_{\text{away}} - M_{\text{home}}) + 40 \, (B_{\text{away}} - B_{\text{home}})
+```
 
 *R* is the Elo rating, *H* is 1 unless the game is on neutral ground, *M* is the value of the missing players, and *B* is 1 for a team
 that also played the day before. These are the 2026-27 weights; they are learned again each season. How good a team
