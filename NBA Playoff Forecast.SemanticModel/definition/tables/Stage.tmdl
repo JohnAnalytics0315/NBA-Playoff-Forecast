@@ -31,3 +31,4 @@ table Stage
 				    Typed = Table.TransformColumnTypes(Named, {{"Stage", Int64.Type}, {"Stage label", type text}, {"Is now", Int64.Type}}, "en-US")
 				in
 				    Typed
+

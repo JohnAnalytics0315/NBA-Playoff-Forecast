@@ -11,6 +11,8 @@ annotation PBI_QueryOrder = ["DataSource", "LoadTable", "Forecast", "Team", "Sea
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table 'Key measures'
 ref table Forecast
 ref table Team
@@ -30,3 +32,6 @@ ref table Backtest
 ref table 'Team facts'
 ref table 'Model notes'
 ref table Info
+
+ref cultureInfo en-US
+

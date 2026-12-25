@@ -46,3 +46,4 @@ table 'Star absence'
 				    Typed = Table.TransformColumnTypes(Named, {{"Situation", type text}, {"Win rate", type number}, {"Expected", type number}, {"Team games", Int64.Type}, {"Order", Int64.Type}}, "en-US")
 				in
 				    Typed
+

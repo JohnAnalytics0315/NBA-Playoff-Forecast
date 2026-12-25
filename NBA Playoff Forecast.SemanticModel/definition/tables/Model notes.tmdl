@@ -37,3 +37,4 @@ table 'Model notes'
 				    Typed = Table.TransformColumnTypes(Named, {{"Order", Int64.Type}, {"Side", type text}, {"Topic", type text}, {"Note", type text}}, "en-US")
 				in
 				    Typed
+

@@ -54,3 +54,4 @@ table Team
 				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Conference", type text}, {"Players missing", type text}, {"Chance now text", type text}, {"Chance back text", type text}, {"Gain if back", type number}, {"Gain rank", Int64.Type}}, "en-US")
 				in
 				    Typed
+

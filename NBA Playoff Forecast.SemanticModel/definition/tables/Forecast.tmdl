@@ -8,6 +8,8 @@ table Forecast
 		summarizeBy: none
 		sourceColumn: Date
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column 'Date label'
 		dataType: string
 		lineageTag: 6fc4c59d-6a0f-5361-8529-0406be317564
@@ -214,3 +216,4 @@ table Forecast
 				    Typed = Table.TransformColumnTypes(Named, {{"Date", type date}, {"Date label", type text}, {"Recent week", Int64.Type}, {"Is latest", Int64.Type}, {"Team", type text}, {"Conference", type text}, {"Order", Int64.Type}, {"Place", Int64.Type}, {"Record", type text}, {"Projected wins", type number}, {"Likely range", type text}, {"Playoff chance", type number}, {"Top 6 chance", type number}, {"Play in chance", type number}, {"Change 7 days", type number}, {"Last 10 wins", Int64.Type}, {"Games left", Int64.Type}, {"Forecast", type text}, {"Chance if back", type number}, {"Week", type text}, {"Place text", type text}, {"Chance text", type text}, {"Top 6 text", type text}, {"Play in text", type text}, {"Back text", type text}, {"Change text", type text}, {"Court kind", type text}, {"Court x", Int64.Type}, {"Court y", Int64.Type}, {"Court width", Int64.Type}}, "en-US")
 				in
 				    Typed
+

@@ -57,3 +57,4 @@ table 'League stats'
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Order", Int64.Type}, {"Value", type number}, {"Value text", type text}, {"Rank text", type text}, {"Change text", type text}}, "en-US")
 				in
 				    Typed
+

@@ -46,3 +46,4 @@ table 'Record odds'
 				    Typed = Table.TransformColumnTypes(Named, {{"After games", Int64.Type}, {"Wins", type text}, {"Playoff rate", type number}, {"Teams", Int64.Type}, {"Order", Int64.Type}}, "en-US")
 				in
 				    Typed
+

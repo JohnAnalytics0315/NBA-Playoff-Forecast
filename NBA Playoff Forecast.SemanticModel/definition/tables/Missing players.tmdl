@@ -20,6 +20,8 @@ table 'Missing players'
 		summarizeBy: none
 		sourceColumn: Last played
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column 'Last played text'
 		dataType: string
 		lineageTag: 0f51075d-b119-528c-9a7b-4c156a1e34fe
@@ -56,3 +58,4 @@ table 'Missing players'
 				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Player", type text}, {"Last played", type date}, {"Last played text", type text}, {"Games missed", Int64.Type}, {"Value", type number}, {"Is star", Int64.Type}}, "en-US")
 				in
 				    Typed
+

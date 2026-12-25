@@ -1,0 +1,924 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "forecast.order": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Order"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "#": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "forecast.team": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Team"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Team": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "forecast.record": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Record"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "W-L": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "forecast.projected_wins": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Projected wins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Proj": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "forecast.chance_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Chance text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Chance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "forecast.change_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Forecast",
+			          "ConceptualProperty": "Change text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "7d": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.chance_bar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Chance bar"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "key_measures.last_team_in_chance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Last team in, chance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Last team in": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.first_team_out_chance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "First team out, chance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "First team out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.current_top_8_accuracy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Current top 8 accuracy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Current top 8": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.model_accuracy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Model accuracy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Model": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Model, all calls": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.accuracy_at_this_point": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Accuracy at this point"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Now": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.team_chance_shown": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Team chance shown"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Playoff chance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.team_fact": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Team fact"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "key_measures.league_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "League value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "League": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.this_season_so_far": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "This season so far"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "This season": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.team_chance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Team chance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Playoffs": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.team_top_6_chance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Team top 6 chance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Top 6": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.strength_bar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Strength bar"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "key_measures.win_chance_bar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Win chance bar"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "key_measures.forecast_said": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Forecast said"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Perfect": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.came_true": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Came true"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Came true": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.current_top_8": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Current top 8"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Current top 8": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.model": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Model"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Model": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.confident_call_accuracy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Confident call accuracy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Confident calls": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.expected_win_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Expected win rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Expected": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.actual_win_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Actual win rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Actual": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team.team": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team",
+			          "ConceptualProperty": "Team"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Team": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team.players_missing": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team",
+			          "ConceptualProperty": "Players missing"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team.chance_now_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team",
+			          "ConceptualProperty": "Chance now text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Now": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team.chance_back_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team",
+			          "ConceptualProperty": "Chance back text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "If back": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team_facts.fact": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team facts",
+			          "ConceptualProperty": "Fact"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "league_stats.statistic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "League stats",
+			          "ConceptualProperty": "Statistic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Statistic": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "league_stats.value_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "League stats",
+			          "ConceptualProperty": "Value text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Level": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "league_stats.change_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "League stats",
+			          "ConceptualProperty": "Change text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Change": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "league_stats.rank_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "League stats",
+			          "ConceptualProperty": "Rank text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Highest": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "season_leaders.statistic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Season leaders",
+			          "ConceptualProperty": "Statistic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Statistic": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "season_leaders.best_team": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Season leaders",
+			          "ConceptualProperty": "Best team"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Team": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "season_leaders.value_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Season leaders",
+			          "ConceptualProperty": "Value text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Level": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "team_strengths.statistic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team strengths",
+			          "ConceptualProperty": "Statistic"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "team_strengths.value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team strengths",
+			          "ConceptualProperty": "Value"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "team_strengths.rank_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Team strengths",
+			          "ConceptualProperty": "Rank text"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "missing_players.player": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Missing players",
+			          "ConceptualProperty": "Player"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Player": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "missing_players.last_played_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Missing players",
+			          "ConceptualProperty": "Last played text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Last played": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "missing_players.games_missed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Missing players",
+			          "ConceptualProperty": "Games missed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "In a row": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "games.date_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Games",
+			          "ConceptualProperty": "Date text"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "games.opponent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Games",
+			          "ConceptualProperty": "Opponent"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "games.score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Games",
+			          "ConceptualProperty": "Score"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "games.win_chance_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Games",
+			          "ConceptualProperty": "Win chance text"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "model_notes.topic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Model notes",
+			          "ConceptualProperty": "Topic"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "model_notes.note": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Model notes",
+			          "ConceptualProperty": "Note"
+			        }
+			      },
+			      "State": "Generated"
+			    }
+			  }
+			}
+		contentType: json
+

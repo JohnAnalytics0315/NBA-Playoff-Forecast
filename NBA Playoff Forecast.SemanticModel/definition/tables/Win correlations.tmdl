@@ -39,3 +39,4 @@ table 'Win correlations'
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Correlation", type number}, {"Order", Int64.Type}}, "en-US")
 				in
 				    Typed
+

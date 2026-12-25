@@ -41,3 +41,4 @@ table 'Team facts'
 				    Typed = Table.TransformColumnTypes(Named, {{"Order", Int64.Type}, {"Fact", type text}, {"On first page", Int64.Type}, {"On team page", Int64.Type}}, "en-US")
 				in
 				    Typed
+

@@ -14,6 +14,8 @@ table Info
 		summarizeBy: none
 		sourceColumn: As of
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column 'As of text'
 		dataType: string
 		lineageTag: 8a011186-4b50-538a-93c1-d49e5a4fae8d
@@ -82,3 +84,4 @@ table Info
 				    Typed = Table.TransformColumnTypes(Named, {{"Season label", type text}, {"As of", type date}, {"As of text", type text}, {"Games played", Int64.Type}, {"Nearest stage", Int64.Type}, {"Record games", Int64.Type}, {"Seasons compared", Int64.Type}, {"First season", type text}, {"Tested seasons", Int64.Type}, {"Tested from", type text}, {"Tested to", type text}}, "en-US")
 				in
 				    Typed
+

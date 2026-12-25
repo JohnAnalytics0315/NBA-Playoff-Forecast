@@ -44,3 +44,4 @@ table 'Season leaders'
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Statistic", type text}, {"Order", Int64.Type}, {"Best team", type text}, {"Value text", type text}}, "en-US")
 				in
 				    Typed
+

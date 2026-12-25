@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "v06",
   "position": {
     "x": 354,
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Team profiles.Team",
-              "nativeQueryRef": "Team"
+              "nativeQueryRef": "Team",
+              "active": true
             }
           ]
         },
@@ -63,7 +64,8 @@
                 }
               },
               "queryRef": "Key measures.Points scored per 100",
-              "nativeQueryRef": "Points scored per 100"
+              "nativeQueryRef": "Points scored per 100",
+              "active": true
             }
           ]
         },

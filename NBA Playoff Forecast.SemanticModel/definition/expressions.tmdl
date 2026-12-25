@@ -1,4 +1,4 @@
-expression DataSource = "https://raw.githubusercontent.com/JohnAnalytics0315/nba-playoff-forecast/main/outputs/dashboard/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DataSource = "https://raw.githubusercontent.com/JohnAnalytics0315/NBA-Playoff-Forecast/main/outputs/dashboard/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 5a19dd79-ba1b-543c-9153-d8352d20e7ab
 
 	annotation PBI_ResultType = Text
@@ -14,3 +14,4 @@ expression LoadTable =
 	lineageTag: d9d7478f-e0ca-5bd5-a573-5fc87c38de7e
 
 	annotation PBI_ResultType = Function
+

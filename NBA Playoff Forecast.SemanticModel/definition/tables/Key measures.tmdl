@@ -2,27 +2,23 @@ table 'Key measures'
 	lineageTag: 825960b7-39c6-52d9-8cec-5f68b2bc427c
 
 	/// Heading text: the season and the date of the latest results.
-	measure 'Season subtitle' =
-			SELECTEDVALUE ( Info[Season label] ) & " season, results up to " & SELECTEDVALUE ( Info[As of text] )
+	measure 'Season subtitle' = SELECTEDVALUE ( Info[Season label] ) & " season, results up to " & SELECTEDVALUE ( Info[As of text] )
 		displayFolder: Text
 		lineageTag: 695935e7-7375-5b68-b45c-ee8bce2f186c
 
 	/// The current season, for example 2026-27.
-	measure 'Season text' =
-			SELECTEDVALUE ( Info[Season label] )
+	measure 'Season text' = SELECTEDVALUE ( Info[Season label] )
 		displayFolder: Text
 		lineageTag: f5b12321-8ca0-5222-84fb-9f115955421d
 
 	/// The forecast date chosen on the first page. Other pages show the latest date.
-	measure 'Shown date' =
-			MAX ( Forecast[Date] )
+	measure 'Shown date' = MAX ( Forecast[Date] )
 		formatString: d mmm yyyy
 		displayFolder: Forecast
 		lineageTag: d3921e40-aed2-5b3b-8ba7-fbfc321d6d33
 
 	/// Chance to make the playoffs, from the simulations. Meant for one team and date; otherwise an average.
-	measure 'Chance' =
-			AVERAGE ( Forecast[Playoff chance] )
+	measure Chance = AVERAGE ( Forecast[Playoff chance] )
 		formatString: 0%
 		displayFolder: Forecast
 		lineageTag: a0578243-1f59-5be5-a699-908b12e5c864
@@ -51,14 +47,12 @@ table 'Key measures'
 		lineageTag: 1978140e-f68e-5576-aedd-3d2cc1553b16
 
 	/// Highlights the chosen team in the standings.
-	measure 'Row colour' =
-			IF ( SELECTEDVALUE ( Forecast[Team] ) = [Chosen team], "#3B2418", "#10151F" )
+	measure 'Row colour' = IF ( SELECTEDVALUE ( Forecast[Team] ) = [Chosen team], "#3B2418", "#10151F" )
 		displayFolder: Colours
 		lineageTag: 5f941f3d-5495-53a1-a123-8c3274e76b12
 
 	/// Bright for teams forecast in, muted for teams forecast out.
-	measure 'Team name colour' =
-			IF ( SELECTEDVALUE ( Forecast[Forecast] ) = "In", "#F3F5F9", "#A4AEC0" )
+	measure 'Team name colour' = IF ( SELECTEDVALUE ( Forecast[Forecast] ) = "In", "#F3F5F9", "#A4AEC0" )
 		displayFolder: Colours
 		lineageTag: 1c054ea9-589e-5bfd-ab60-c9f6ed445722
 
@@ -101,44 +95,37 @@ table 'Key measures'
 		lineageTag: 1ea8e0e1-8445-543c-a370-24dcb7822017
 
 	/// The team under the pointer in the standings.
-	measure 'Hovered team' =
-			SELECTEDVALUE ( Forecast[Team] )
+	measure 'Hovered team' = SELECTEDVALUE ( Forecast[Team] )
 		displayFolder: Pop-up
 		lineageTag: 3cf390d9-90d8-59c6-a65d-52a4e4bf1b23
 
 	/// Pop-up heading: team and playoff chance.
-	measure 'Hovered title' =
-			SELECTEDVALUE ( Forecast[Team] ) & "  " & SELECTEDVALUE ( Forecast[Chance text] )
+	measure 'Hovered title' = SELECTEDVALUE ( Forecast[Team] ) & "  " & SELECTEDVALUE ( Forecast[Chance text] )
 		displayFolder: Pop-up
 		lineageTag: b80788a9-f28d-59c8-b0cb-0d0e21a064c7
 
 	/// Pop-up text: conference, place, date and record.
-	measure 'Hovered subtitle' =
-			SELECTEDVALUE ( Forecast[Conference] ) & ", " & SELECTEDVALUE ( Forecast[Place text] ) & " on " & SELECTEDVALUE ( Forecast[Week] ) & ", record " & SELECTEDVALUE ( Forecast[Record] )
+	measure 'Hovered subtitle' = SELECTEDVALUE ( Forecast[Conference] ) & ", " & SELECTEDVALUE ( Forecast[Place text] ) & " on " & SELECTEDVALUE ( Forecast[Week] ) & ", record " & SELECTEDVALUE ( Forecast[Record] )
 		displayFolder: Pop-up
 		lineageTag: a186c9be-ac29-526c-a8f6-7cd7664a41f7
 
 	/// Pop-up: projected wins and the range that holds 80% of simulations.
-	measure 'Hovered wins' =
-			FORMAT ( SELECTEDVALUE ( Forecast[Projected wins] ), "0" ) & " (" & SELECTEDVALUE ( Forecast[Likely range] ) & ")"
+	measure 'Hovered wins' = FORMAT ( SELECTEDVALUE ( Forecast[Projected wins] ), "0" ) & " (" & SELECTEDVALUE ( Forecast[Likely range] ) & ")"
 		displayFolder: Pop-up
 		lineageTag: 04e40a08-2683-59bc-8bc6-030c8c7ddf90
 
 	/// Pop-up: chance to finish in the top 6 and skip the play-in.
-	measure 'Hovered top 6' =
-			SELECTEDVALUE ( Forecast[Top 6 text] )
+	measure 'Hovered top 6' = SELECTEDVALUE ( Forecast[Top 6 text] )
 		displayFolder: Pop-up
 		lineageTag: f2a00cfa-53d2-5811-b89e-160b2475ac53
 
 	/// Pop-up: chance to finish 7th to 10th.
-	measure 'Hovered play-in' =
-			SELECTEDVALUE ( Forecast[Play in text] )
+	measure 'Hovered play-in' = SELECTEDVALUE ( Forecast[Play in text] )
 		displayFolder: Pop-up
 		lineageTag: fd2795b2-35a3-54c1-b20a-3dc32c280b7e
 
 	/// Pop-up: playoff chance if all missing key players returned now. Latest date only.
-	measure 'Hovered if back' =
-			SELECTEDVALUE ( Forecast[Back text] )
+	measure 'Hovered if back' = SELECTEDVALUE ( Forecast[Back text] )
 		displayFolder: Pop-up
 		lineageTag: 4a707384-89cb-5fed-a62a-f43f6c14a6a9
 
@@ -151,14 +138,12 @@ table 'Key measures'
 		lineageTag: 40b8bfd2-2363-57e0-a562-feafbbdfc075
 
 	/// The team picked in the slicer. Thunder when nothing is picked.
-	measure 'Chosen team' =
-			SELECTEDVALUE ( Team[Team], "Thunder" )
+	measure 'Chosen team' = SELECTEDVALUE ( Team[Team], "Thunder" )
 		displayFolder: Team
 		lineageTag: 9d8d3efc-5337-58dd-b5bd-d330cdd53949
 
 	/// Conference of the chosen team.
-	measure 'Chosen conference' =
-			LOOKUPVALUE ( Team[Conference], Team[Team], [Chosen team] )
+	measure 'Chosen conference' = LOOKUPVALUE ( Team[Conference], Team[Team], [Chosen team] )
 		displayFolder: Team
 		lineageTag: cfbc02f7-0dc3-5154-8f47-68de2ee9907d
 
@@ -184,8 +169,7 @@ table 'Key measures'
 		lineageTag: c032ad62-2c8a-5594-9f4b-c061ff8dfc9c
 
 	/// The same chance, but never shown as exactly 0% or 100%.
-	measure 'Team chance shown' =
-			[Team chance]
+	measure 'Team chance shown' = [Team chance]
 		displayFolder: Team
 		lineageTag: be035f71-489a-558c-b764-f259ab735af4
 
@@ -284,14 +268,12 @@ table 'Key measures'
 		lineageTag: 4e13ee8c-e07a-5e34-a481-8d03f6424772
 
 	/// Heading for the last spot chart.
-	measure 'Last spot title' =
-			"Fight for the last " & [Chosen conference] & " spot"
+	measure 'Last spot title' = "Fight for the last " & [Chosen conference] & " spot"
 		displayFolder: Last spot
 		lineageTag: 98d69e25-4887-503f-83a4-1c98cf317255
 
 	/// Names the two teams in the last spot chart.
-	measure 'Last spot subtitle' =
-			"Playoff chance by week: " & [Last team in] & " (orange) and " & [First team out] & " (blue)"
+	measure 'Last spot subtitle' = "Playoff chance by week: " & [Last team in] & " (orange) and " & [First team out] & " (blue)"
 		displayFolder: Last spot
 		lineageTag: ec11b0be-ab00-5ff1-9fce-6314a9262e08
 
@@ -334,16 +316,14 @@ table 'Key measures'
 		dataCategory: ImageUrl
 
 	/// Share of simulated seasons in which the team ends in this place.
-	measure 'Finish chance' =
-			SUM ( 'Final places'[Probability] )
+	measure 'Finish chance' = SUM ( 'Final places'[Probability] )
 		displayFolder: Team
 		lineageTag: 07bf11ac-d9be-5dd2-9d00-44b7a6bb805a
 
 		formatStringDefinition = VAR p = [Finish chance] RETURN IF ( p > 0.995, """>99%""", IF ( p < 0.01, """<1%""", "0%" ) )
 
 	/// Heading for the final place chart.
-	measure 'Finish title' =
-			"Where will they finish in the " & [Chosen conference] & "?"
+	measure 'Finish title' = "Where will they finish in the " & [Chosen conference] & "?"
 		displayFolder: Team
 		lineageTag: 31cbf504-a891-5e8c-a79d-84979e981eb5
 
@@ -360,22 +340,19 @@ table 'Key measures'
 		lineageTag: 7e51b2f5-9a42-504d-b888-bdba057cd854
 
 	/// Point margin in games won.
-	measure 'Won by' =
-			CALCULATE ( SUM ( Games[Margin] ), Games[Margin] > 0 )
+	measure 'Won by' = CALCULATE ( SUM ( Games[Margin] ), Games[Margin] > 0 )
 		formatString: +0;-0;0
 		displayFolder: Team
 		lineageTag: ad0f4789-d5bd-5245-8ece-136b1f899349
 
 	/// Point margin in games lost, shown below zero.
-	measure 'Lost by' =
-			CALCULATE ( SUM ( Games[Margin] ), Games[Margin] < 0 )
+	measure 'Lost by' = CALCULATE ( SUM ( Games[Margin] ), Games[Margin] < 0 )
 		formatString: +0;-0;0
 		displayFolder: Team
 		lineageTag: 764017a4-b51a-5f43-ad2f-b936300f61d3
 
 	/// Green for a win, red for a loss.
-	measure 'Score colour' =
-			SWITCH ( SELECTEDVALUE ( Games[Result] ), "W", "#46D186", "L", "#FF7B7B" )
+	measure 'Score colour' = SWITCH ( SELECTEDVALUE ( Games[Result] ), "W", "#46D186", "L", "#FF7B7B" )
 		displayFolder: Colours
 		lineageTag: 02660c10-4c4b-5490-a7cd-b54e36770294
 
@@ -410,20 +387,17 @@ table 'Key measures'
 		dataCategory: ImageUrl
 
 	/// Says whether any key player missed the latest game.
-	measure 'Missing players subtitle' =
-			IF ( COUNTROWS ( 'Missing players' ) > 0, "Did not play in the latest game", "No key player missed the latest game" )
+	measure 'Missing players subtitle' = IF ( COUNTROWS ( 'Missing players' ) > 0, "Did not play in the latest game", "No key player missed the latest game" )
 		displayFolder: Team
 		lineageTag: 5f0300e5-6fb8-5346-87d3-578b1b6c48b1
 
 	/// Playoff chance now, and if all missing key players returned.
-	measure 'Chance now and if back' =
-			SELECTEDVALUE ( Team[Chance now text] ) & "  →  " & SELECTEDVALUE ( Team[Chance back text] )
+	measure 'Chance now and if back' = SELECTEDVALUE ( Team[Chance now text] ) & "  →  " & SELECTEDVALUE ( Team[Chance back text] )
 		displayFolder: Team
 		lineageTag: c737e4b1-4bdc-513f-9914-00e066ae6f89
 
 	/// The season picked in the slicer, or the current one.
-	measure 'Season choice' =
-			SELECTEDVALUE ( Season[Season label], [Season text] )
+	measure 'Season choice' = SELECTEDVALUE ( Season[Season label], [Season text] )
 		displayFolder: Text
 		lineageTag: d712bbec-5abb-5ce1-a8a4-c50c406993a1
 
@@ -436,29 +410,25 @@ table 'Key measures'
 		lineageTag: 463e9027-558b-5d23-b608-a6835acbbb7e
 
 	/// Points scored per 100 possessions.
-	measure 'Points scored per 100' =
-			AVERAGE ( 'Team profiles'[Offence] )
+	measure 'Points scored per 100' = AVERAGE ( 'Team profiles'[Offence] )
 		formatString: 0.0
 		displayFolder: Season
 		lineageTag: 8e5362ba-0ff9-5786-bfbf-298968f14e8d
 
 	/// Points allowed per 100 possessions. Lower is better.
-	measure 'Points allowed per 100' =
-			AVERAGE ( 'Team profiles'[Defence] )
+	measure 'Points allowed per 100' = AVERAGE ( 'Team profiles'[Defence] )
 		formatString: 0.0
 		displayFolder: Season
 		lineageTag: cb6321a6-6d79-53e0-b854-6f9891b65e91
 
 	/// League average of points per 100 possessions. The same for offence and defence.
-	measure 'League average' =
-			CALCULATE ( [Points scored per 100], ALLSELECTED ( 'Team profiles' ) )
+	measure 'League average' = CALCULATE ( [Points scored per 100], ALLSELECTED ( 'Team profiles' ) )
 		formatString: 0.0
 		displayFolder: Season
 		lineageTag: 75984c6c-66f6-5b27-87d6-ce4c9be4bef7
 
 	/// Correlation of a statistic with win% across the 30 teams in the chosen season.
-	measure 'Chosen season' =
-			AVERAGE ( 'Win correlations'[Correlation] )
+	measure 'Chosen season' = AVERAGE ( 'Win correlations'[Correlation] )
 		formatString: 0.00
 		displayFolder: Season
 		lineageTag: 7a77f9a0-c43c-5443-85f6-76678a48cc36
@@ -473,119 +443,101 @@ table 'Key measures'
 		lineageTag: 95eee02f-3313-5c94-b25b-55589e1d0bb5
 
 	/// League average of a statistic in one season.
-	measure 'League value' =
-			AVERAGE ( 'League stats'[Value] )
+	measure 'League value' = AVERAGE ( 'League stats'[Value] )
 		formatString: 0.0
 		displayFolder: Season
 		lineageTag: c6c11fee-098a-5a8b-bd3e-22cc2288073f
 
 	/// League average of a statistic in the current season.
-	measure 'This season so far' =
-			CALCULATE ( [League value], Season[Is current] = 1 )
+	measure 'This season so far' = CALCULATE ( [League value], Season[Is current] = 1 )
 		formatString: 0.0
 		displayFolder: Season
 		lineageTag: ab6535fd-7d1a-5888-953b-8fa8e5263d05
 
 	/// Says which season the league leaders belong to.
-	measure 'Leaders subtitle' =
-			"Best team in " & [Season choice] & IF ( [Season choice] = [Season text], " so far" )
+	measure 'Leaders subtitle' = "Best team in " & [Season choice] & IF ( [Season choice] = [Season text], " so far" )
 		displayFolder: Text
 		lineageTag: b1b21a67-766b-56cd-8a97-76641e30bc4c
 
 	/// Share of past teams with this number of wins that made the playoffs.
-	measure 'Made the playoffs' =
-			AVERAGE ( 'Record odds'[Playoff rate] )
+	measure 'Made the playoffs' = AVERAGE ( 'Record odds'[Playoff rate] )
 		formatString: 0%
 		displayFolder: Season
 		lineageTag: 8dcf12bb-0776-5c20-8750-e5f4e8fe3aa7
 
 	/// Heading for the record chart, with the number of games played.
-	measure 'Record title' =
-			"What does a record after " & SELECTEDVALUE ( Info[Record games] ) & " games mean?"
+	measure 'Record title' = "What does a record after " & SELECTEDVALUE ( Info[Record games] ) & " games mean?"
 		displayFolder: Text
 		lineageTag: dc1c7d3f-149f-535b-af03-9c73c79efe17
 
 	/// Heading for the league trend charts, with the first season.
-	measure 'Change since title' =
-			"How the game has changed since " & SELECTEDVALUE ( Info[First season] )
+	measure 'Change since title' = "How the game has changed since " & SELECTEDVALUE ( Info[First season] )
 		displayFolder: Text
 		lineageTag: e1f7b617-756c-5457-a3bf-cb1fbe8811d4
 
 	/// Number and range of the seasons the model was tested on.
-	measure 'Tested subtitle' =
-			"Tested on " & SELECTEDVALUE ( Info[Tested seasons] ) & " past seasons, " & SELECTEDVALUE ( Info[Tested from] ) & " to " & SELECTEDVALUE ( Info[Tested to] )
+	measure 'Tested subtitle' = "Tested on " & SELECTEDVALUE ( Info[Tested seasons] ) & " past seasons, " & SELECTEDVALUE ( Info[Tested from] ) & " to " & SELECTEDVALUE ( Info[Tested to] )
 		displayFolder: Text
 		lineageTag: d8eb62dc-a1e2-5b33-ae50-e3aa4bfd2f20
 
 	/// Share of teams the model called correctly, in or out, in the test seasons.
-	measure 'Model accuracy' =
-			AVERAGE ( Backtest[Correct] )
+	measure 'Model accuracy' = AVERAGE ( Backtest[Correct] )
 		formatString: 0.0%
 		displayFolder: Model
 		lineageTag: 764de216-b158-55d5-be9d-897052d628e8
 
 	/// Baseline: share of correct calls from simply picking the current top 8 in each conference.
-	measure 'Current top 8 accuracy' =
-			AVERAGE ( Backtest[Standings correct] )
+	measure 'Current top 8 accuracy' = AVERAGE ( Backtest[Standings correct] )
 		formatString: 0.0%
 		displayFolder: Model
 		lineageTag: d5f699b2-bd4e-5549-a283-99dc9c677767
 
 	/// Accuracy when the model gave a team at least 85% or at most 15%.
-	measure 'Confident call accuracy' =
-			CALCULATE ( [Model accuracy], Backtest[Confident] = 1 )
+	measure 'Confident call accuracy' = CALCULATE ( [Model accuracy], Backtest[Confident] = 1 )
 		formatString: 0.0%
 		displayFolder: Model
 		lineageTag: 55992c93-7587-5287-9dd6-32069585d0dc
 
 	/// Share of teams given at least 85% or at most 15%.
-	measure 'Share of confident calls' =
-			AVERAGE ( Backtest[Confident] )
+	measure 'Share of confident calls' = AVERAGE ( Backtest[Confident] )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: efb4727c-6d62-5b28-a89f-0becdc243c53
 
 	/// Model accuracy in past seasons at the current stage of the season.
-	measure 'Accuracy at this point' =
-			CALCULATE ( [Model accuracy], Stage[Is now] = 1 )
+	measure 'Accuracy at this point' = CALCULATE ( [Model accuracy], Stage[Is now] = 1 )
 		formatString: 0.0%
 		displayFolder: Model
 		lineageTag: 94bfd1c7-3f12-5ca2-b70b-991779ecbc11
 
 	/// Accuracy of confident calls in past seasons at the current stage of the season.
-	measure 'Confident accuracy at this point' =
-			CALCULATE ( [Confident call accuracy], Stage[Is now] = 1 )
+	measure 'Confident accuracy at this point' = CALCULATE ( [Confident call accuracy], Stage[Is now] = 1 )
 		formatString: 0.0%
 		displayFolder: Model
 		lineageTag: 19738d05-12a9-5300-b365-e8d14f1f7068
 
 	/// Seasons tested and the stage shown.
-	measure 'Trust subtitle' =
-			SELECTEDVALUE ( Info[Tested seasons] ) & " past seasons, after " & SELECTEDVALUE ( Info[Nearest stage] ) & " games"
+	measure 'Trust subtitle' = SELECTEDVALUE ( Info[Tested seasons] ) & " past seasons, after " & SELECTEDVALUE ( Info[Nearest stage] ) & " games"
 		displayFolder: Text
 		lineageTag: 8166b6c6-fd62-5d71-b5f6-a9aa1670101f
 
 	/// Says which stage of the season is chosen.
-	measure 'Stage text' =
-			IF ( HASONEVALUE ( Stage[Stage] ), "after " & SELECTEDVALUE ( Stage[Stage] ) & " games", "at all stages" )
+	measure 'Stage text' = IF ( HASONEVALUE ( Stage[Stage] ), "after " & SELECTEDVALUE ( Stage[Stage] ) & " games", "at all stages" )
 		displayFolder: Text
 		lineageTag: dfa15009-48fc-5937-8031-1c60ee5811ae
 
 	/// Heading of the model accuracy card.
-	measure 'Model card title' =
-			"Model accuracy " & [Stage text]
+	measure 'Model card title' = "Model accuracy " & [Stage text]
 		displayFolder: Text
 		lineageTag: 1ab4ba7f-6479-5fa1-8c71-9a85afaaf1c2
 
 	/// Heading of the baseline card.
-	measure 'Baseline card title' =
-			"Baseline " & [Stage text]
+	measure 'Baseline card title' = "Baseline " & [Stage text]
 		displayFolder: Text
 		lineageTag: 31520297-dd24-5f41-aad7-45d839915582
 
 	/// What counts as confident, and how often that happens.
-	measure 'Confident card note' =
-			"85%+ or under 15%: " & FORMAT ( [Share of confident calls], "0%" ) & " of teams"
+	measure 'Confident card note' = "85%+ or under 15%: " & FORMAT ( [Share of confident calls], "0%" ) & " of teams"
 		displayFolder: Text
 		lineageTag: 4956ebbb-9628-5d33-aece-2d1718a42333
 
@@ -607,43 +559,37 @@ table 'Key measures'
 		lineageTag: 6a6a5cc2-9fa9-51f2-a0c2-266be126f6bc
 
 	/// Model accuracy after 20, 40 and 60 games together.
-	measure 'Model' =
-			CALCULATE ( [Model accuracy], Stage[Stage] IN { 20, 40, 60 } )
+	measure Model = CALCULATE ( [Model accuracy], Stage[Stage] IN { 20, 40, 60 } )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: a44001a1-e1da-575d-b040-4bf111bf688d
 
 	/// Baseline accuracy after 20, 40 and 60 games together.
-	measure 'Current top 8' =
-			CALCULATE ( [Current top 8 accuracy], Stage[Stage] IN { 20, 40, 60 } )
+	measure 'Current top 8' = CALCULATE ( [Current top 8 accuracy], Stage[Stage] IN { 20, 40, 60 } )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: 2b7a4813-58d1-568d-8818-59a5a03151ca
 
 	/// Share of teams that made the playoffs, for each group of forecast chances.
-	measure 'Came true' =
-			CALCULATE ( AVERAGE ( Backtest[Made] ), Stage[Stage] IN { 20, 40, 60 } )
+	measure 'Came true' = CALCULATE ( AVERAGE ( Backtest[Made] ), Stage[Stage] IN { 20, 40, 60 } )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: 1642a39e-ecc4-5b2d-aba7-fb35d71e5807
 
 	/// Average forecast chance in each group. The dashed line in the chart.
-	measure 'Forecast said' =
-			CALCULATE ( AVERAGE ( Backtest[Playoff prob] ), Stage[Stage] IN { 20, 40, 60 } )
+	measure 'Forecast said' = CALCULATE ( AVERAGE ( Backtest[Playoff prob] ), Stage[Stage] IN { 20, 40, 60 } )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: 7125a9cd-c3d5-5afa-b426-7c4520c74817
 
 	/// Win rate of teams with star players playing or missing.
-	measure 'Actual win rate' =
-			AVERAGE ( 'Star absence'[Win rate] )
+	measure 'Actual win rate' = AVERAGE ( 'Star absence'[Win rate] )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: f675a12d-bbdb-5d5a-872a-41183968f437
 
 	/// Win rate expected from team ratings alone.
-	measure 'Expected win rate' =
-			AVERAGE ( 'Star absence'[Expected] )
+	measure 'Expected win rate' = AVERAGE ( 'Star absence'[Expected] )
 		formatString: 0%
 		displayFolder: Model
 		lineageTag: e8a90fe1-3dbd-59fa-9e4c-e52e2a974168
@@ -658,3 +604,4 @@ table 'Key measures'
 	partition 'Key measures' = m
 		mode: import
 		source = #table(type table [Column = text], {})
+

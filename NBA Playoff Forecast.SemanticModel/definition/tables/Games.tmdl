@@ -21,6 +21,8 @@ table Games
 		summarizeBy: none
 		sourceColumn: Date
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column 'Date text'
 		dataType: string
 		lineageTag: 30df67bb-7d80-5f7b-b1b1-ea0da13fc91e
@@ -89,3 +91,4 @@ table Games
 				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Game", Int64.Type}, {"Date", type date}, {"Date text", type text}, {"Opponent", type text}, {"Score", type text}, {"Result", type text}, {"Margin", Int64.Type}, {"Win chance", type number}, {"Win chance text", type text}, {"Games ago", Int64.Type}, {"Games ahead", Int64.Type}}, "en-US")
 				in
 				    Typed
+

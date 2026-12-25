@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 NAME = "NBA Playoff Forecast"
 SM, RP = ROOT / f"{NAME}.SemanticModel", ROOT / f"{NAME}.Report"
-GITHUB = "https://raw.githubusercontent.com/JohnAnalytics0315/nba-playoff-forecast/main/outputs/dashboard/"
+GITHUB = "https://raw.githubusercontent.com/JohnAnalytics0315/NBA-Playoff-Forecast/main/outputs/dashboard/"
 LOCAL = "--local" in sys.argv
 MEASURE_TABLE = "Key measures"          # "Measures" itself is a reserved name in Power BI
 SOURCE = next((a for a in sys.argv[1:] if not a.startswith("--")), str(ROOT / "outputs" / "dashboard") if LOCAL else GITHUB)

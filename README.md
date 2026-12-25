@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/nba_logo.png" width="180" alt="NBA logo"></p>
 <h1 align="center">NBA Playoff Forecast</h1>
 <p align="center">Which teams will make this season's playoffs? A forecast that updates itself every day, with a Power BI dashboard.</p>
-<p align="center"><a href="https://github.com/JohnAnalytics0315/nba-playoff-forecast/actions/workflows/update-forecast.yml"><img src="https://github.com/JohnAnalytics0315/nba-playoff-forecast/actions/workflows/update-forecast.yml/badge.svg" alt="Daily update status"></a></p>
+<p align="center"><a href="https://github.com/JohnAnalytics0315/NBA-Playoff-Forecast/actions/workflows/update-forecast.yml"><img src="https://github.com/JohnAnalytics0315/NBA-Playoff-Forecast/actions/workflows/update-forecast.yml/badge.svg" alt="Daily update status"></a></p>
 
 ![Playoff picture page: both conferences on a court, with each team's playoff chance](docs/playoff-picture.jpg)
 

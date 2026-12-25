@@ -60,3 +60,4 @@ table Season
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Season label", type text}, {"Short label", type text}, {"Choice", type text}, {"Is current", Int64.Type}, {"Is tested", Int64.Type}, {"Newest first", Int64.Type}}, "en-US")
 				in
 				    Typed
+

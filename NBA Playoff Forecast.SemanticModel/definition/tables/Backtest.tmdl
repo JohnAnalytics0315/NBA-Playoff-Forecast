@@ -92,3 +92,4 @@ table Backtest
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Games stage", Int64.Type}, {"Team", type text}, {"Conference", type text}, {"Playoff prob", type number}, {"Pick", Int64.Type}, {"Standings pick", Int64.Type}, {"Made", Int64.Type}, {"Correct", Int64.Type}, {"Standings correct", Int64.Type}, {"Confident", Int64.Type}, {"Chance band", type number}}, "en-US")
 				in
 				    Typed
+

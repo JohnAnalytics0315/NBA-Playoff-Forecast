@@ -51,3 +51,4 @@ table 'Final places'
 				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Place", Int64.Type}, {"Probability", type number}, {"Zone", type text}, {"Probability text", type text}, {"Zone order", Int64.Type}}, "en-US")
 				in
 				    Typed
+

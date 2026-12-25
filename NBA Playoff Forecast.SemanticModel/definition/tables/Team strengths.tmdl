@@ -57,3 +57,4 @@ table 'Team strengths'
 				    Typed = Table.TransformColumnTypes(Named, {{"Team", type text}, {"Statistic", type text}, {"Order", Int64.Type}, {"Value", type number}, {"Rank", Int64.Type}, {"Rank text", type text}, {"Band", type text}}, "en-US")
 				in
 				    Typed
+

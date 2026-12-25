@@ -56,3 +56,4 @@ table 'Team profiles'
 				    Typed = Table.TransformColumnTypes(Named, {{"Season", Int64.Type}, {"Team", type text}, {"Status", type text}, {"Offence", type number}, {"Defence", type number}, {"Win pct", type number}, {"In or out", type text}}, "en-US")
 				in
 				    Typed
+
