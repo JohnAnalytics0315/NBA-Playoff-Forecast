@@ -1,31 +1,31 @@
 team,conference,players_missing,chance_now_text,chance_back_text,gain_if_back,gain_rank
-Bucks,East,Herro,<1%,<1%,0.0009,14
-Bulls,East,,49%,49%,0.0,20
-Cavaliers,East,,61%,61%,0.0,19
-Celtics,East,,>99%,>99%,0.0,16
+Bucks,East,Herro,<1%,<1%,0.0011,15
+Bulls,East,,49%,49%,0.0,21
+Cavaliers,East,,60%,60%,0.0,20
+Celtics,East,,>99%,>99%,0.0,17
 Clippers,West,,<1%,<1%,0.0,29
-Grizzlies,West,Jerome,73%,83%,0.0987,8
-Hawks,East,"Johnson, McCollum",93%,98%,0.0493,11
-Heat,East,,94%,94%,0.0,17
-Hornets,East,,26%,26%,0.0,21
+Grizzlies,West,Jerome,73%,83%,0.0978,8
+Hawks,East,"Johnson, McCollum",93%,98%,0.049,11
+Heat,East,,92%,92%,0.0,18
+Hornets,East,,25%,25%,0.0,22
 Jazz,West,,2%,2%,0.0,28
 Kings,West,,<1%,<1%,0.0,30
-Knicks,East,,86%,86%,0.0,18
-Lakers,West,,99%,99%,0.0,24
-Magic,East,"Banchero, Wagner",57%,87%,0.3023,2
-Mavericks,West,Irving,68%,79%,0.1158,7
-Nets,East,,5%,5%,0.0,22
-Nuggets,West,,83%,83%,0.0,25
-Pacers,East,Haliburton,37%,63%,0.2604,3
-Pelicans,West,Williamson,<1%,<1%,0.002,13
-Pistons,East,"Cunningham, Duren",90%,99%,0.089,9
-Raptors,East,"Barnes, Leonard",20%,60%,0.4023,1
-Rockets,West,,99%,99%,0.0,23
-Sixers,East,"Embiid, James",82%,93%,0.116,6
-Spurs,West,Fox,>99%,>99%,0.0004,15
+Knicks,East,,83%,83%,0.0,19
+Lakers,West,Doncic,97%,99%,0.0152,13
+Magic,East,"Banchero, Wagner",57%,87%,0.3047,2
+Mavericks,West,Irving,68%,80%,0.119,6
+Nets,East,,5%,5%,0.0,23
+Nuggets,West,,87%,87%,0.0,25
+Pacers,East,Haliburton,36%,62%,0.2597,3
+Pelicans,West,Williamson,<1%,<1%,0.0021,14
+Pistons,East,"Cunningham, Duren",90%,99%,0.0882,9
+Raptors,East,"Barnes, Leonard",19%,58%,0.3922,1
+Rockets,West,,99%,99%,0.0,24
+Sixers,East,Embiid,90%,97%,0.0681,10
+Spurs,West,Fox,>99%,>99%,0.0003,16
 Suns,West,,38%,38%,0.0,26
-Thunder,West,"Williams, Holmgren",63%,89%,0.26,4
-Timberwolves,West,Edwards,90%,98%,0.0749,10
-Trail Blazers,West,"Lillard, Morant",55%,80%,0.2464,5
-Warriors,West,,29%,29%,0.0,27
-Wizards,East,Davis,<1%,3%,0.0218,12
+Thunder,West,"Williams, Holmgren",71%,92%,0.2143,5
+Timberwolves,West,Edwards,85%,96%,0.1054,7
+Trail Blazers,West,"Lillard, Morant",55%,80%,0.2453,4
+Warriors,West,,24%,24%,0.0,27
+Wizards,East,Davis,<1%,3%,0.0209,12
