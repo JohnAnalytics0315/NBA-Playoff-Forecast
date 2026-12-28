@@ -186,11 +186,12 @@ def model_notes(bt, comparison):
     g = head.groupby(np.minimum(head["playoff_prob"] * 10, 9).astype(int)).agg(said=("playoff_prob", "mean"), came=("made", "mean"), n=("made", "size"))
     off = (g["said"] - g["came"]).abs()
     worst = g.loc[off.idxmax()]
+    near = max(1, round(100 * np.average(off, weights=g['n'])))
     by = bt.groupby("games_stage")[["correct", "standings_correct"]].mean()
     late = by.index[by["standings_correct"] >= by["correct"] - .0005]
     c = comparison[(comparison["stages"] == "all") & (comparison["model"] == "Without missing players")].iloc[0]
     notes = [("Trust", "Confident calls", f"Right {right(sure)} of the time after 20, 40 and 60 games."),
-             ("Trust", "The percentages", f"Within {max(1, round(100 * np.average(off, weights=g['n'])))} points of what happened, on average."),
+             ("Trust", "The percentages", f"Within {near} point{'s' * (near > 1)} of what happened, on average."),
              ("Trust", "Early forecasts", f"After 10 games: model {right(ten)}, standings {ten['standings_correct'].mean():.0%}.")]
     if c["extra_low"] > 0:
         notes.append(("Trust", "Who is missing", "Leaving this out makes the forecasts worse."))

@@ -34,7 +34,7 @@ MISSING_ELO, BACK_TO_BACK_ELO = 5.69, 40.4
 CONFIDENT = 0.85
 SEED = 42
 N_SIMS_TUNE, N_SIMS = 1500, 20000
-MODEL_VERSION = "1.0"           # written to the forecast log; raise it whenever the method changes
+MODEL_VERSION = "1.1"           # written to the forecast log; raise it whenever the method changes
 
 EAST_ALWAYS = {"Celtics", "Knicks", "Sixers", "Nets", "Wizards", "Cavaliers",
                "Hawks", "Pacers", "Pistons", "Bulls", "Bucks", "Raptors", "Hornets"}

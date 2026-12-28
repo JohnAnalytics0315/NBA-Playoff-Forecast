@@ -26,6 +26,12 @@ def franchise(names, season):
     return names.map(lambda t: old.get(t, t))
 
 
+def player_ids(ids, names):
+    """The same text for a player in every season. Some files store 3192 as 3192.0; without an id the name is used."""
+    n = pd.to_numeric(ids, errors="coerce").astype("Int64")
+    return n.astype("string").fillna(names.astype("string")).astype(object)
+
+
 def load_players():
     out = []
     for s in range(C.BOX_FROM, C.CURRENT_SEASON + 1):
@@ -37,7 +43,7 @@ def load_players():
                  + .3 * n("defensive_rebounds") + n("steals") + .7 * n("assists") + .7 * n("blocks")
                  - .4 * n("fouls") - n("turnovers"))
         out.append(pd.DataFrame({"season": s, "date": pd.to_datetime(d["game_date"].astype(str)),
-                                 "player_id": d["athlete_id"].astype(str), "player": d["athlete_display_name"],
+                                 "player_id": player_ids(d["athlete_id"], d["athlete_display_name"]), "player": d["athlete_display_name"],
                                  "team": franchise(d["team_name"], s), "opp": franchise(d["opponent_team_name"], s),
                                  "minutes": n("minutes"), "score": score}))
     p = pd.concat(out, ignore_index=True)

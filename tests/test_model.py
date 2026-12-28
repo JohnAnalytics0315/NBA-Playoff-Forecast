@@ -7,6 +7,7 @@ import pytest
 
 import config as C
 import forecast
+from availability import player_ids
 from backtest import logistic, season_interval
 from features import add_elo, snapshot, srs, team_rows
 from simulate import expected_missing, simulate, win_prob
@@ -111,6 +112,12 @@ def test_the_log_never_changes_a_published_forecast(tmp_path):
     forecast.append_log(pd.DataFrame({"as_of": ["2026-12-23"], "team": ["Heat"], "p": [.9]}), f, keys)
     forecast.append_log(pd.DataFrame({"as_of": ["2026-12-23", "2026-12-24"], "team": ["Heat", "Heat"], "p": [.1, .8]}), f, keys)
     assert pd.read_csv(f)["p"].tolist() == [.9, .8]
+
+
+def test_a_player_keeps_his_id_in_every_season():
+    names = pd.Series(["LeBron James", "No Id"])
+    whole, decimal = player_ids(pd.Series(["1966", None]), names), player_ids(pd.Series([1966.0, np.nan]), names)
+    assert whole.tolist() == decimal.tolist() == ["1966", "No Id"]
 
 
 def test_old_settings_are_refused(monkeypatch):

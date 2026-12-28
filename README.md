@@ -37,7 +37,7 @@ P(\text{home win}) = \frac{1}{1 + 10^{-d/400}}
 ```
 
 ```math
-d = 0.90 \, (R_{\text{home}} - R_{\text{away}}) + 45 \, H + 5.8 \, (M_{\text{away}} - M_{\text{home}}) + 40 \, (B_{\text{away}} - B_{\text{home}})
+d = 0.90 \, (R_{\text{home}} - R_{\text{away}}) + 45 \, H + 5.7 \, (M_{\text{away}} - M_{\text{home}}) + 40 \, (B_{\text{away}} - B_{\text{home}})
 ```
 
 *R* is the Elo rating, *H* is 1 unless the game is on neutral ground, *M* is the value of the missing players, and *B* is 1 for a team
@@ -57,7 +57,7 @@ earlier seasons and the results up to that date, exactly as in live use.
 | 20 | **81.8%** | 79.4% | +2.4 (−1.2 to +6.7) | 93.9% |
 | 30 | **84.8%** | 81.2% | +3.6 (0.0 to +7.3) | 95.8% |
 | 40 | 86.7% | 86.7% | 0.0 (−3.0 to +3.6) | 96.7% |
-| 50 | 88.5% | **89.1%** | −0.6 (−2.4 to +1.2) | 98.3% |
+| 50 | 89.1% | 89.1% | 0.0 (−1.8 to +1.8) | 98.3% |
 | 60 | 89.7% | **92.1%** | −2.4 (−5.5 to +0.6) | 98.4% |
 | 70 | **93.3%** | 92.7% | +0.6 (−1.2 to +2.4) | 100.0% |
 
@@ -67,7 +67,7 @@ earlier seasons and the results up to that date, exactly as in live use.
 - **It helps most early on.** After 10 games it clearly beats simply picking the current top 8. After 20 and 30 games
   it is ahead, but 11 seasons are too few to be sure. From about 40 games the standings are just as good.
 - **The percentages are close to what happened.** On average they were within 2 points. The weakest group is around 35%,
-  where 54% of teams made it, though that is only 24 cases.
+  where 50% of teams made it, though that is only 26 cases.
 - **It is not better everywhere.** Over 20, 40 and 60 games together, model and standings are level at 86.1%.
   In the last three seasons the standings did better: 89.6% against 84.4%.
 - **It does not reach 95% overall at any stage.** One reason is the play-in tournament, where a few
@@ -78,7 +78,7 @@ The same test for simpler and alternative models, over all stages. Log loss scor
 
 | Model | Correct calls | Log loss | Against the live model (95% interval) |
 |---|---|---|---|
-| **Live model:** Elo + missing players | **86.9%** | **0.264** | |
+| **Live model:** Elo + missing players | **87.0%** | **0.264** | |
 | Without missing players | 86.6% | 0.269 | worse by 0.005 (0.001 to 0.009) |
 | Tuned alternative: Elo + point margin | 86.4% | 0.269 | worse by 0.005 (−0.002 to 0.013) |
 | Point margin only | 84.8% | 0.300 | worse by 0.036 (0.012 to 0.061) |
@@ -88,7 +88,7 @@ The tuned alternative was clearly better on 2007-08 to 2014-15, the seasons it w
 seasons. So it is **not** used: `src/compare.py` keeps the evidence.
 
 **What the data shows**
-- Teams missing two or more top-30 players won 36% of their games, when 55% was expected. That is why the
+- Teams missing two or more top-30 players won 37% of their games, when 55% was expected. That is why the
   model tracks missing players.
 - As of 23 December 2026, home teams had won 50.3% of games, the lowest share in 25 seasons.
 - After 30 games, 57% of teams with 15 or 16 wins went on to make the playoffs.
