@@ -719,8 +719,8 @@ season,team,status,offence,defence,win_pct,in_or_out
 2026,Wizards,Missed the playoffs,108.1,119.6,0.2073,Out
 2027,Bucks,Forecast out,106.9,117.7,0.1515,Out
 2027,Bulls,Forecast out,111.0,114.1,0.4194,Out
-2027,Cavaliers,Forecast in,113.6,114.5,0.4688,In
-2027,Celtics,Forecast in,114.2,103.9,0.7419,In
+2027,Cavaliers,Forecast in,113.7,115.0,0.4545,In
+2027,Celtics,Forecast in,114.7,104.3,0.75,In
 2027,Clippers,Forecast out,106.5,114.2,0.1935,Out
 2027,Grizzlies,Forecast in,114.6,108.0,0.6471,In
 2027,Hawks,Forecast in,110.3,109.0,0.5806,In
@@ -733,17 +733,17 @@ season,team,status,offence,defence,win_pct,in_or_out
 2027,Magic,Forecast in,110.6,109.3,0.5484,In
 2027,Mavericks,Forecast in,113.8,111.2,0.6333,In
 2027,Nets,Forecast out,109.6,113.8,0.375,Out
-2027,Nuggets,Forecast in,114.2,112.1,0.6,In
+2027,Nuggets,Forecast in,113.6,111.9,0.5806,In
 2027,Pacers,Forecast out,111.6,111.2,0.4375,Out
-2027,Pelicans,Forecast out,108.3,114.3,0.2424,Out
+2027,Pelicans,Forecast out,107.9,114.1,0.2353,Out
 2027,Pistons,Forecast in,111.8,108.5,0.5938,In
-2027,Raptors,Forecast out,110.7,112.0,0.3871,Out
+2027,Raptors,Forecast out,110.6,111.5,0.4062,Out
 2027,Rockets,Forecast in,117.7,109.4,0.7097,In
 2027,Sixers,Forecast in,111.2,112.4,0.6562,In
 2027,Spurs,Forecast in,114.3,104.0,0.8235,In
-2027,Suns,Forecast out,111.9,113.6,0.4839,Out
+2027,Suns,Forecast out,111.8,113.5,0.5,Out
 2027,Thunder,Forecast in,113.3,110.3,0.5625,In
-2027,Timberwolves,Forecast in,112.2,106.0,0.6364,In
+2027,Timberwolves,Forecast in,112.1,105.6,0.6471,In
 2027,Trail Blazers,Forecast out,109.4,107.6,0.5312,Out
-2027,Warriors,Forecast out,111.4,112.1,0.5,Out
+2027,Warriors,Forecast out,111.3,112.1,0.4848,Out
 2027,Wizards,Forecast out,108.0,114.0,0.3636,Out
