@@ -1,31 +1,31 @@
 team,conference,players_missing,chance_now_text,chance_back_text,gain_if_back,gain_rank
-Bucks,East,,<1%,<1%,0.0,24
-Bulls,East,,41%,41%,0.0,21
-Cavaliers,East,,60%,60%,0.0,20
-Celtics,East,,>99%,>99%,0.0,17
-Clippers,West,"Garland, Ingram",<1%,<1%,0.0005,15
-Grizzlies,West,Jerome,76%,86%,0.0991,9
-Hawks,East,"Johnson, McCollum",87%,96%,0.0887,10
-Heat,East,,89%,89%,0.0,18
-Hornets,East,Knueppel,33%,47%,0.1347,7
+Bucks,East,,<1%,<1%,0.0,22
+Bulls,East,,37%,37%,0.0,19
+Cavaliers,East,,61%,61%,0.0,18
+Celtics,East,,>99%,>99%,0.0,15
+Clippers,West,Garland,<1%,<1%,0.0002,13
+Grizzlies,West,Jerome,70%,81%,0.1143,7
+Hawks,East,Johnson,90%,96%,0.0592,10
+Heat,East,,85%,85%,0.0,17
+Hornets,East,Knueppel,41%,55%,0.1407,6
 Jazz,West,,1%,1%,0.0,28
-Kings,West,,<1%,<1%,0.0,30
-Knicks,East,,85%,85%,0.0,19
-Lakers,West,Doncic,98%,99%,0.0146,14
-Magic,East,"Wagner, Banchero",65%,91%,0.2617,3
-Mavericks,West,Irving,74%,85%,0.1079,8
-Nets,East,,5%,5%,0.0,22
-Nuggets,West,,82%,82%,0.0,26
-Pacers,East,"Haliburton, Siakam",31%,67%,0.356,2
-Pelicans,West,,<1%,<1%,0.0,29
-Pistons,East,"Cunningham, Duren",94%,>99%,0.058,12
-Raptors,East,"Leonard, Barnes",16%,61%,0.4489,1
-Rockets,West,,98%,98%,0.0,25
-Sixers,East,James,92%,98%,0.0578,13
-Spurs,West,"Wembanyama, Fox",>99%,>99%,0.0003,16
-Suns,West,,36%,36%,0.0,27
-Thunder,West,"Gilgeous-Alexander, Holmgren, Williams",81%,99%,0.1712,5
-Timberwolves,West,Edwards,88%,97%,0.0842,11
-Trail Blazers,West,Lillard,40%,62%,0.223,4
-Warriors,West,Curry,24%,40%,0.1561,6
-Wizards,East,,1%,1%,0.0,23
+Kings,West,,<1%,<1%,0.0,29
+Knicks,East,,85%,85%,0.0,16
+Lakers,West,,99%,99%,0.0,23
+Magic,East,"Wagner, Banchero",56%,87%,0.3128,2
+Mavericks,West,Irving,79%,89%,0.0941,8
+Nets,East,,4%,4%,0.0,20
+Nuggets,West,,82%,82%,0.0,25
+Pacers,East,Haliburton,35%,62%,0.2627,3
+Pelicans,West,,<1%,<1%,0.0,30
+Pistons,East,"Cunningham, Duren",94%,>99%,0.0584,11
+Raptors,East,"Leonard, Barnes",16%,61%,0.4544,1
+Rockets,West,,97%,97%,0.0,24
+Sixers,East,Brown,94%,98%,0.0402,12
+Spurs,West,Fox,>99%,>99%,0.0001,14
+Suns,West,,35%,35%,0.0,27
+Thunder,West,"Holmgren, Williams",82%,96%,0.145,5
+Timberwolves,West,Edwards,87%,96%,0.0915,9
+Trail Blazers,West,,45%,45%,0.0,26
+Warriors,West,Curry,23%,39%,0.1557,4
+Wizards,East,,1%,1%,0.0,21
